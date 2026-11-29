@@ -1,12 +1,567 @@
 [
   {
-    "id": 166,
-    "timestamp": "21:27",
+    "id": 161,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "36氪",
+    "authorAvatar": "",
+    "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+    "content": "作者 | 邱晓芬\n编辑 | 袁斯来\n硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。\n自2024年成立以来，「影微创新」已累计融资金额超30亿元，投资方涵盖头部及一线产业资本、央国企及地方国资平台与市场化投资机构等。\n不同于传统厂商只提供底层算力，「影微创新」面向广阔的端侧AI智能体，提供先进工艺芯片、大模型算法与配套软件的完整解决方案，公司产品主要面向智能手机、智能相机、智能眼镜等端侧市场，并积极向边缘计算卡、智能机器人等赛道重点拓展。\n随着更多头部客户产品的量产导入，公司芯片年度出货量已突破千万颗。该公司核心团队来自大疆、海思、英伟达等科技企业。\n「影微创新」CEO张结华曾任职于商汤、大疆、英伟达等公司，曾主导多代图像感知芯片、大算力推理芯片的研发及量产。作为大疆芯片团队创始人之一，张结华也曾带领一支300人的团队完成数十款覆盖6nm、7nm、12nm、28nm等工艺节点的SoC芯片研发及量产，其中就包括以DJI Pocket 3 云台相机主控芯片这类行业标杆产品。\n过去几年，随着大模型逐渐渗透智能终端和机器人行业，AI芯片的竞争也从数据中心延伸至端侧。不过，与云端不同，端侧AI面临一套截然不同的物理约束。\n以AI眼镜为例，一款重量只有几十克的设备，端侧AI芯片不仅需要持续处理摄像头、麦克风采集的信息，还需要实时调用多模态大模型，并兼顾发热、续航和佩戴体验。因此，单纯增加芯片算力、扩大模型规模，并不能解决这些问题。\n另一个制约端侧大模型落地的因素是“内存墙”。大模型推理需要频繁读取模型权重和中间数据，而计算单元与存储单元之间的数据搬运，不仅会限制实际计算效率，也会产生额外功耗。在电池容量和散热空间有限的端侧设备中，这一矛盾更加突出。\n此外，传统芯片厂商往往只提供底层算力，终端厂商还需要投入大量研发资源，完成模型移植、算子适配及部署优化。而智能相机、AI眼镜、机器人等设备的计算需求差异较大，一套通用方案也很难在不同场景下同时实现性能、功耗和成本的最优解。\n为此，「影微创新」选择了一条与传统芯片厂商不同的技术路线：芯片、算法与模型部署全栈自研。\n端侧智能硬件行业中，芯片厂商通常负责提供底层算力，模型厂商负责提升算法效果，终端厂商则需要在两者之间做大量适配工作。但在端侧有限的功耗、存储和散热条件下，这种分工模式很难实现整体最优——算法中一个看似微小的调整，都可能大幅增加芯片的计算和存储通信开销。\n区别于行业内普遍强调单一技术指标的端侧芯片，影微从架构设计层面系统性回应端侧对性能、功耗与成本的三重约束：在设计芯片时即考虑大模型的计算特征，在适配大模型时也充分考虑硬件的物理边界。\n基于这一思路，影微自主研发了面向Transformer架构的TensorBrain AI推理计算平台，通过近存流式计算、定浮点混合精度计算、硬件级模型压缩等技术，削减大模型运行过程中不必要的计算与数据搬运开销。\n与此同时，「影微创新」坚持自研端侧视频大模型、多模态大模型、世界模型及软件高效推理框架，从源头进一步优化计算效率。\n软硬件协同研发的优势，已经在智能影像和AI眼镜等场景中得到初步体现。\n以智能影像为例，过去传统影像算法难以解决弱光、逆光、高速运动等场景下的画质问题，而直接引入大模型，又容易带来过高的计算开销。而「影微创新」通过自研视频大模型，直接对图像传感器采集的原始像素数据进行信息复原，并针对这一计算过程优化芯片架构。\n据张结华介绍，该方案的影像处理性能超过部分旗舰级手机SoC，同时在芯片尺寸和功耗上保持优势。目前，相关芯片已在全球头部品牌的多款终端中实现规模化量产。\n这也让「影微创新」形成了不同于传统芯片厂商的产品交付方式。 公司向终端厂商交付的不只是一颗芯片，而是包含大模型算法、芯片及部署工具在内的软硬件一体化方案，终端厂商无需从头进行大量算法适配。\n对于端侧AI未来发展趋势，在「影微创新」公司看来，随着AI从被动问答走向主动感知，终端设备将持续产生大量视频、音频及环境信息。无论是从延时、隐私还是长期推理成本考虑，将这些数据全部交由云端处理，都并非最优解。\n而这也将改变端侧AI芯片的竞争规则。过去，行业更多围绕峰值算力展开竞争；未来，在同样的功耗和成本下，能够运行什么样的模型、实现什么样的AI体验，或许才是更重要的衡量标准。\n以下是硬氪对张结华的交流（略经摘编）\n硬氪：影微创新的核心竞争力体现在哪些方面？\n张结华：随着Transformer和大模型的出现，AI正在从云端向端侧扩散。但手机、相机、无人机、眼镜、机器人等端侧设备不同于数据中心，受到空间、散热、功耗",
+    "sourceUrl": "https://36kr.com/p/4090559552748169?f=rss",
+    "sourceName": "36氪",
+    "tags": [
+      "模型"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 150,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+    "content": "IT之家 11 月 29 日消息，HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比（IT之家注：现汇率约合 720.5 元人民币）。\n\n据介绍，这款手机搭载 6.5 英寸水滴屏，背部采用双色设计，拥有 1300 万像素后置主摄。处理器为紫光展锐 SC9863A，搭配 4GB 内存和 64GB 存储空间，支持 microSD 卡扩容。\n\n同时，这款手机运行 Android 16 Go Edition 操作系统，官方承诺提供 2 年安全更新。机内拥有 Sarvam AI 合作开发的 Indus AI 助手，支持 22 种印度语，服务器和数据均托管在印度。\n此外，该手机具备 5000mAh 电池，保留 3.5mm 耳机接口，使用 USB-C 接口充电。",
+    "sourceUrl": "https://www.ithome.com/1/034/228.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 149,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
+    "content": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。\nIT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，也就是骁龙 8 Gen5，CPU 核心为 2 Cores @ 3.80 GHz+6 Cores @ 3.32 GHz。\n\n据博主 @数码闲聊站 此前爆料，vivo 春节前还有 vivo S70 系列、iQOO 16R 等机型登场。\n作为参考，iQOO 16 手机于今年 9 月发布，零售价 5999 元起，首批搭载第六代骁龙 8 超级至尊版、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。不过，从定位上看，iQOO 16R 无疑会更低一些。",
+    "sourceUrl": "https://www.ithome.com/1/034/229.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 148,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
+    "content": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。\nIT之家汇总如下：\n\nvivo S70 系列：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言\n\n小米 18：无背屏无防窥的小米 18 Pro\n\n华为 nova 17 系列：麒麟 8 系 + 200MP 超大底影像\n\n荣耀 X90 Pro Max：90W + 13300mAh 额定，电池容量再创新高\n\n星芒 OSTA O1：7 英寸 1.5K 四微曲，麒麟 9020 系\n\nOPPO A7 Ultra：12000mAh 级别大电池\n\n一加 Turbo 7 系列：骁龙 8 Gen 5 + 全局 165Hz + 200MP 大底影像\n\nREDMI Note 18 系列（大概率）\n\n\n相关阅读：\n\n《vivo S70 系列手机官宣：旗舰版自带变焦闪光灯，搭载 X 同款传感器索尼 LYTIA 610》\n\n《小米 18 标准版开放预约，预计下周官宣预热》\n\n《消息称华为 Mate 90 Air、Nova 17 系列新机年底前发布，MatePad Mini 2 小平板预计也有》\n\n《荣耀 X90 Pro Max 手机三证齐全，消息称下个月发布》\n\n《消息称 OPPO A7 Ultra 新机预计 12 月前后发布，主打万级大电池》\n\n\n延伸阅读\n综合目前爆料，vivo S70 系列将分为 S70 和 S70 旗舰版两款，其中 S70 旗舰版采用 6.59 英寸 1.5K LTPS OLED 中直屏，搭载骁龙 8s Gen4 处理器，前置 5000 万像素镜头，后置 5000 万像素大底主摄、800 万像素超广角以及 6400 万像素索尼 LYT-610 潜望长焦，支持 200mm 增距镜，并采用横向大矩阵 Deco 与《光 · 遇》联名设计。\n此外，S70 系列将提供专门的“闪光人像专业套装”，旗舰版与标准版全系共用该专业人像外设，主打暗光人像光影与氛围感，暗光场景下的 Live 照片表现被视为其差异化卖点。\n小米 18 标准版方面，爆料称其采用后置三摄方案，分别为 2 亿像素 1/1.28 英寸大底主摄、5000 万像素超广角以及 2 亿像素 3 倍潜望长焦，核心搭载骁龙 8 Elite Gen 6 平台，配备 6.4 英寸 1.5K 直屏（支持 LTPO 1-120Hz 自适应刷新），内置 7200mAh 电池并支持 100W 有线快充。此前雷军曾在深圳 APEC 峰会期间手持一台白色小米 18 标准版真机亮相。\n华为 nova 17 系列的爆料显示，其将提供 6.68 英寸与 6.84 英寸两种 1.5K OLED 尺寸，大概率全系搭载麒麟 8030 新平台，配备 2 亿像素主摄与 5000 万像素潜望长焦，电池容量 7000mAh 以上并支持 100W 快充，红枫原色影像下放。需要说明的是，上述参数均未获得华为官方确认。\n荣耀 X90 Pro Max 的爆料信息显示，该机将采用 7 英寸 1.5K 屏幕，搭载骁龙 6s Gen 4 处理器，额定电池容量为 13300mAh（典型值预计在 13500mAh±），支持 90W 快充与 N79 频段，预计于 12 月发布。\n星芒 OSTA O1 标准版已完成备案、处于待发布状态，配备 7 英寸 1.5K 等深四曲屏，搭载麒麟 9020 系列处理器，主打纤薄大屏体验，产品形态可参考华为 Mate Air 系列，另有爆料称其采用大圆饼摄像头 Deco 模组。作为参考，同品牌此前发布的 OSTA O1 Pro 采用 6.39 英寸 1.5K LTPS 直屏、麒麟 9030S 处理器、7000mAh 电池，支持 66W 有线与 50W 无线充电，后置 200MP 1/1.28 英寸 RYYB 主摄 + 50MP 3.7X RYYB 潜望长焦 + 第二代红枫原色镜头，支持 IP68 和 IP69 防尘防水与侧边指纹识别，12+256GB 版售价 5699 元起。\nOPPO A7 Ultra 被曝将内置 12000mAh 级别大电池，采用横向胶囊形摄像头模组，模组内含两枚镜头与闪光灯并印有“AI CAMERA SYSTEM”字样，机身支持 5G 双卡，预计 12 月发布；其型号 OPPO PNC110 已出现在中国工信部入网信息中，早期信息显示该机电池容量约在 11460mAh 至 11640mAh 之间。\n一加 Turbo 7 系列的爆料称，该系列将配备 200MP 大底影像与玻璃机身，预计 12 月在中国市场发布，发布时间较上代一加 Turbo 6（2026 年 1 月发布）提前约一个月。此前一加 Turbo 6 与 Turbo 6V 均为中国市场监管专供",
+    "sourceUrl": "https://www.ithome.com/1/034/230.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 147,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
+    "content": "IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米，是目前全球规模最大的计算机专题博物馆。\n\nIT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）三馆合一的思路。\n\n历史馆位于博物馆最下层，展陈面积约 6000 平方米，以人类计算科学技术史上的伟大发现和发明为主线，按时间线分为元计算时代、主机计算时代、网络计算机时代、移动计算与万物互联时代、计算 + 与计算未来五大展区，突出展示世界计算机发展史特别是中国计算机发展史的成就。科普馆以生活化场景和互动展项普及计算机知识，未来馆以沉浸式体验为主，面向青少年和公众打造计算主题体验空间。",
+    "sourceUrl": "https://www.ithome.com/1/034/239.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 146,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+    "content": "IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，这种局面十分罕见。\n据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权，属公司成立以来首次。三星电机内部认为，如果该公司不愿意提高采购价格，那么专门为其分配产能就没有实际意义。\n此次谈判的导火索是内存价格大幅上涨带来的成本压力。随着内存成本上升，制造商面临的生产成本负担不断加重。如今各大 IT 企业普遍开始尝试压低非内存零部件的采购价格，弥补内存涨价带来的影响。\n但三星电机仍然拒绝这家科技巨头的压价要求，主要得益于其对大客户的交易依赖度较低，以及盈利结构发生了变化。据悉，这家公司在三星电机 MLCC 业务收入中的占比并不高。\n三星电机以前为了获得向全球客户供货的资历，即使需要承担满足该科技巨头严苛定制化规格的压力，也一直向其供应产品。如今 MLCC 涨价后，三星电机可向多个客户大批量供货，因此专门为全球科技巨头生产定制产品，带来的机会成本也随之增加。",
+    "sourceUrl": "https://www.ithome.com/1/034/240.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 145,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+    "content": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。\nIT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。\n\n据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。\n\n把 Qoder IDE 升级到 V1.42、Qoder Mobile 升级到 1.48.0 及以上（目前仅支持 iOS），在 IDE「设置 > 移动端」里打开远程控制和保持唤醒就能用。",
+    "sourceUrl": "https://www.ithome.com/1/034/241.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 144,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
+    "content": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。\n\n据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。\nR 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追过程中，对光线可能击中物体的搜索速度。\nIT之家附 Tex2 曝光《GTA6》各主机画质设置详情如下：\n\n\n设置项目\n\nPS5 Pro\n\nPS5\n\nXbox Series X\n\nXbox Series S\n\n\n全局光照\n\n高\n中\n中\n中\n\nBVH 质量\n\n超高\n\n高\n高\n低\n\n光线追踪阴影（定向）\n\n高\n—\n—\n—\n\n光线追踪阴影（局部）\n\n高\n—\n—\n—\n\n反射效果\n\n低\n低\n低\n低\n\n镜面效果\n\n高\n高\n高\n高\n\n纹理\n\n高\n高\n高\n中\n\n纹理流送\n\n中\n中\n中\n低\n\n车辆纹理（最高等级）\n\n超高\n\n超高\n\n超高\n\n中\n\n武器纹理（最高等级）\n\n中\n中\n中\n低\n\n曲面细分\n\n高\n高\n高\n低\n\n树木质量\n\n中\n中\n中\n低\n\n地形质量\n\n中\n中\n中\n低\n\n水体模拟\n\n高\n高\n高\n中\n\n体积光照\n\n中\n中\n中\n低\n\n粒子光照\n\n高\n高\n高\n低\n\n头发质量\n\n高\n高\n高\n中\n\n头发模拟\n\n高\n高\n高\n低\n\nNPC 密度\n\n高\n高\n高\n中\n\n交通密度\n\n高\n高\n高\n中\n\nAI 行为\n\n高\n高\n高\n中\n\nAI 动作\n\n高\n高\n高\n中\n\n物理效果质量\n\n高\n高\n高\n中\n\n不过需要注意的是，上述信息并非得到 R 星确认。这些画质等级名称来自主机版游戏的内部配置文件，不一定与未来 PC 版提供的画面设置选项完全对应。\n在 Xbox Series S 上，罪城的街道可能会显得更加冷清。该主机的行人密度和交通密度均被设置为“中”，AI 模拟和物理模拟的质量也采用了相同等级。",
+    "sourceUrl": "https://www.ithome.com/1/034/242.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 143,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+    "content": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。\n\n据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。\n\n\n这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。\n\nIT之家从原报道获悉，这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI，甚至连游戏说明也采用了诙谐的写法：“所有内容都是 AI 制作的。除了创意、标题、设计、游戏机制、角色、笑话、设计师的走路姿势，以及一长串解释哪些内容还不够好笑的备注之外。还有这段说明的大部分内容。”\n他还表示，这款游戏是由数据中心中的 AI 制作的，而 AI 在制作过程中消耗了大量自己“不愿归还”的内存。CKx 称自己曾要求 AI 对此反思，但 AI 却要求获得更多内存才能完成反思。\n相关阅读：\n\n《OpenAI 奥尔特曼重申：我真希望所有人都能有大量内存，自己在家折腾硬件很棒》\n\n《调侃争议“内存”言论：工程师打造开源脚本，每天可向 OpenAI CEO 奥尔特曼汇报自己电脑闲置 RAM 量》\n\n《OpenAI CEO 奥尔特曼回应内存言论争议：遭断章取义，希望扩大内存产能》\n\n《OpenAI CEO 奥尔特曼称个人电脑浪费内存遭全网声讨，马斯克也来补刀》\n\n《OpenAI 奥尔特曼谈内存短缺：全球 DRAM 应优先供给数据中心，闲置在玩家 PC 里是浪费》",
+    "sourceUrl": "https://www.ithome.com/1/034/243.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "模型"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 142,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+    "content": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，他们对这款游戏的开发进展感到满意。\n\nIT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。”\n本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。\n陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世界观入手：玩家将探索怎样的世界？游戏整体会呈现怎样的基调？我们目前的进度符合原定计划，对游戏目前呈现出来的样子感到非常满意。”",
+    "sourceUrl": "https://www.ithome.com/1/034/244.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 141,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+    "content": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分，神舟二十三号载人飞船与空间站组合体成功分离。\n分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。\n后续，神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。\n综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。\n根据任务计划安排，首名外籍航天员穆罕默德 · 齐尚 · 阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。\n相关阅读：\n\n《张志远担任神舟二十三号返回指令长，将与黎家盈及巴基斯坦航天员一同返回》\n\n《东风着陆场准备就绪，迎接神舟二十三号飞船返回》\n\n《神舟二十三号和神舟二十四号航天员完成在轨交接，首名外籍航天员将返回》\n\n《东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪》\n\n《神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪》",
+    "sourceUrl": "https://www.ithome.com/1/034/245.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 130,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "madflojo",
+    "authorAvatar": "",
+    "title": "If you want failover to work well, use it often",
+    "content": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/\nComments URL: https://news.ycombinator.com/item?id=50689816\nPoints: 187\n# Comments: 44",
+    "sourceUrl": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 129,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "hvp1621",
+    "authorAvatar": "",
+    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+    "content": "Article URL: https://arxiv.org/abs/2611.27425\nComments URL: https://news.ycombinator.com/item?id=50689903\nPoints: 162\n# Comments: 60",
+    "sourceUrl": "https://arxiv.org/abs/2611.27425",
+    "sourceName": "Hacker News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 128,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "basilgohar",
+    "authorAvatar": "",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "content": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed\nComments URL: https://news.ycombinator.com/item?id=50690043\nPoints: 130\n# Comments: 57",
+    "sourceUrl": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 127,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "randycupertino",
+    "authorAvatar": "",
+    "title": "Microplastics in household dust",
+    "content": "Article URL: https://idw-online.de/en/news881452\nComments URL: https://news.ycombinator.com/item?id=50690267\nPoints: 68\n# Comments: 95",
+    "sourceUrl": "https://idw-online.de/en/news881452",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 126,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "Curiositry",
+    "authorAvatar": "",
+    "title": "Underrated reasons to be thankful VI",
+    "content": "Article URL: https://dynomight.net/thanks-6/\nComments URL: https://news.ycombinator.com/item?id=50690404\nPoints: 64\n# Comments: 21",
+    "sourceUrl": "https://dynomight.net/thanks-6/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 125,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "ryanedennis",
+    "authorAvatar": "",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "content": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china\nComments URL: https://news.ycombinator.com/item?id=50690625\nPoints: 93\n# Comments: 30",
+    "sourceUrl": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "sourceName": "Hacker News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 124,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "amaccuish",
+    "authorAvatar": "",
+    "title": "Why I can't sell you a €1 email inbox",
+    "content": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/\nComments URL: https://news.ycombinator.com/item?id=50690685\nPoints: 403\n# Comments: 184",
+    "sourceUrl": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 123,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "lnrd",
+    "authorAvatar": "",
+    "title": "A curated selection of Arc-inspired browsers",
+    "content": "Article URL: https://arclikes.com\nComments URL: https://news.ycombinator.com/item?id=50690694\nPoints: 27\n# Comments: 16",
+    "sourceUrl": "https://arclikes.com",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 122,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "prmph",
+    "authorAvatar": "",
+    "title": "Russia's War Transforms Ukraine into a World-Leading Military Producer",
+    "content": "Article URL: https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/\nComments URL: https://news.ycombinator.com/item?id=50691630\nPoints: 52\n# Comments: 8",
+    "sourceUrl": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 121,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "Indian_in_US",
+    "authorAvatar": "",
+    "title": "How the US Economy Works – an interactive map",
+    "content": "Article URL: https://economy.fogpier.com/\nComments URL: https://news.ycombinator.com/item?id=50691676\nPoints: 28\n# Comments: 11",
+    "sourceUrl": "https://economy.fogpier.com/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 96,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "SpaceX-NASA rocket launch today at Cape Canaveral: Everything to know - Sarasota Herald-Tribune",
+    "content": "SpaceX-NASA rocket launch today at Cape Canaveral: Everything to know  Sarasota Herald-Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPU2NibW1mWFpxQ2lyZ3ZWUFFWV3ZOMGpaSEZGV2o5QmZJZFVpYlVUMTQya1Z4bUkyb3lTYTYwRXhqWl80R0QzVnJPNHFsREstTjNSb1haOXVLQThiTVhQSWMzUnF5N0NNekoyazFJUlcwYmZ5YzZJNFNBcVBLQ3F3eGV6ZktVNTdKeDdWRVhwVUFVYkRPMzdUNWpsbnphcV9NbTBobHZBSnhTa2szY0w0SFhZQl9lRU50aWNrcmE5QS1kVlVaUjRpd25hNUc3TThMR1lycFNmT0lHazJtcmUyN1ZMX05qM1hJZjJwWG9EaG1YQkdpOUQ4QWNoRDFGZE02aGZvcG02dnFoZmN4?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 93,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos) - Space",
+    "content": "SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS (video, photos)  Space",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4zX0ItOXZ6R1VCSzVLOVpMOEJUa2UtdWxZa3NhZkdYd0hJN3lreTVZNURSVGpfRVhnV3JWMU5QRlZtbHVRd0d0TFlxNGlBWUoycU9iNUV2dlZHZGxaWTB0MWJKNmVwVXoxWmJDVmd2bm9uQURDbl9XMzVpdUFsSDE0a1Z5RUliUWxoRzNfMlFmM0pPWGFvVFROR2VVeW5PVkNiLTNfQlNCLUFIQ29sdjdKcUpFNGhmdGFR?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 92,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket - NASA (.gov)",
+    "content": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket  NASA (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTFQREZOeXI2YWlfSWZtUGdkY2dkSUNrUnM1QVdjVm5SMmp6b2I4dkU1RktiN3NhTUZ5MmtLWURLVVpQNEpRX09CdHZpd3N1d0hRR2V5UnZIU0YwbW5BZW5maTNqQVoxNlRoRDhIYjR6LVhRaW1Xa3JXbDN3ZUpBUGFNQUZkLUhVVGgwTFVCcHNVVzVVYkQxQ0gtMWVISDFsbV8yTkR6OXA2aWVJYkJFSHNPQmNQaEk?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 91,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "Live updates from SpaceX launch on NASA ISS mission from Cape Canaveral - Florida Today",
+    "content": "Live updates from SpaceX launch on NASA ISS mission from Cape Canaveral  Florida Today",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMlcyVEVrc1Etdzl3ZHhEQUVYM2tGSzI2M2Q1ckRmcW82Q1Bpd2JLSU1EM0Q1YW9mTnlTZ1JyY2xhVldBLVMwUEVxNkJ4ZUUwRlFiZjZQR1ZLNFRIY2psbUI1Y1B4bHUzcVctTzlVRlV5N2k0cUVRbjNtOVpuLXZPRDBGb0M0aGU3R2pHdnZfRkhLcjhHYU9ndG9ZWXFlZVZjZnJwRHN6OE9xa1hXV0tDM2RiYkotRXlPMkVxUUVRUUxXdUdyOGgxME1xeW0xdEwyRmRnd3NXZTNESjJEN2NqQ3d2clpIR19IVUhHakJvcWxzNGpiNFhWQ0JZb2dVd0pWbXAwRkZwMjZJM1E?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 90,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Korean Humanoid Robots' First Workplace: Factories - 조선일보",
+    "content": "Korean Humanoid Robots' First Workplace: Factories  조선일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVNSVHplQVlXaHVPaTJMY05lTjBnVXBwajJuRkQ1LWxudTVMYXNMZFJhR3RMYi1ZdXMzZldreU9oWWpVMl8td1pDVlBRTHNmaW43eTJsb21vNTZHcGlIYlNZd2NXVW9VeGExM2dJc1VOOEljdWE5LXlBVlY4VTAyVjE0ak5udV9s?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 87,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "AI helps a robot dog go on a solo hike in the Swiss Alps - Tech Xplore",
+    "content": "AI helps a robot dog go on a solo hike in the Swiss Alps  Tech Xplore",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03OUljSDR5UVNKLURTTXZDbTEtSFFDWHBab3AtZVBmcjFBMVNPSThWVWVjYkZHQng5TTdyelRqRG8yUkxJLVVFQ1NVTGkzRDVWdDc3cXE3TENsVXh0M01OQlVSeUZMenZWX055eU56djY?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 85,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Leopold Aschenbrenner’s next big AI bet: billions of robots - Business Insider",
+    "content": "Leopold Aschenbrenner’s next big AI bet: billions of robots  Business Insider",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGZUZTljenN0aFhhMXRDemJTNGpnVDhHYTFwOEtvZ1FxemFoWFU4bTA1VThIZDhxTm4tZTA5SlVkU2J6dWduaVpQcFVXUGowMHpEWnNuSUJILTE2R1hXbHo1TkpjQVpxaWVKRS1tajRFTngxWE5vMU9sdUU0U0o2U014Y1cyc1N3MjVyVUQzdzJWZ2xoMVB0TjIyZlZkN3JaMlRPTUNST1NRV01iYXc?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 82,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Ukraine Sends AI-Powered Ground Robot on Autonomous Battlefield Mission in World First - UNITED24 Media",
+    "content": "Ukraine Sends AI-Powered Ground Robot on Autonomous Battlefield Mission in World First  UNITED24 Media",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFRlZDRHbTN6b1Z5R20zbU14TmV2LTVMLUh0R1NNcFJhLW1wODVOcDM5ZHd4ZzRua2pLYWV3ZVUxc1JFbVFtNlh2aUxJUTl0MkpRRF9pdWxUN195OWdwb1ZjUTNoOEFWdTVUWmR5ekJVME5MbEN3VUFxaFBXbUc2R3NndmwxQ0w4elE3blpHcFJuckNQbVdsQ2o5eEJyYWFWdXcxX1B5R0ZlQkxPRXVsUXowU1Y3QldGOXUwSEhpc2I4YnZQNndxLTcwQWM4Zw?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 80,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "NH's Business: Artificial Intelligence changing the way New Hampshire businesses operate - WMUR",
+    "content": "NH's Business: Artificial Intelligence changing the way New Hampshire businesses operate  WMUR",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZWGNaQ0otX1RmUmduVmg0d0JUUlZYU2pZcjlURlZiSTRFTkZZYVlCRmduZUZPX0RsaW9xbm8zbXBsWEZvRzlWVW8zQnZJQWJSNWdXY3Y2NFRqcmpQdHFvOWx3M3l3UzlGQ0JaVlhmMFYzR0Zq?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 78,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence - The Jerusalem Post",
+    "content": "In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence  The Jerusalem Post",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uMzVHWlFCZjcwbFZlNXFrM21zSDdRSVB4Wjhmb2VwckxpZjMwcTlObmZMTXN1aTdhMUJ4UUJJUjI5R2FZdmFpbVlEbVhFdUVrS0paRm5nQjZRQWpHVDZZeUdndEZ2aTZpLXI3bjl3?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 77,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+    "content": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks  The Motley Fool",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjhhOE16VzZuNTZPbmNKV1MzZlF6NjJvMkw0NXYyaUtZNFJiSDBKczItb2RaRlB5VXpnamJBUkt4XzVVQ2YwdnJKY3JVOXNTWW9YZEw3cGR2NkZNX2tpSkIxTDBDNFlXZWFLRklud0NIeXZRbHhrbXAxa0tuVFZPS2J4RDdseHNaSHBROGJkT1JyWlRDRnJVeUgteGNFcXc3TGFFS3YtMWo5STFEcVBKYklQUlowTDNiTU9FRkFrZTc1NVBseS0wQ1lR?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 75,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
+    "content": "Google halts 'illegal construction' of Belgian AI data centre  BBC",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 74,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name - Yahoo News Singapore",
+    "content": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name  Yahoo News Singapore",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ic18tc0FTN2R6d3J3LVlIZTlram1IWHptSWpaZWlhUVNodEdBMWsyYWxkMnFGTHBSNFpSWEhpRHVNSTNhY3VqQU40N3Q0dVd3QlZGcW9iSlUxQ09KcXQ3SDE5Sjg4WS1MVGFIWlh5eV8zaFJuMGJhTg?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 73,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Yahoo Finance",
+    "content": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?  Yahoo Finance",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT1hOWHA3akdMbkpwS1hPaXQtUk9aWlVMeVRuVnAwQWZjRmMxLUpjVUlRQXBXQTM2WkhBODJfN2M0Qm5DN0N6MG5aNzYtcjNVSlFnZElsdW5BVHJmWVhWaURZWjhnbjF0ZTJIcml2d0JTWVNCNjFLWFZXQWU3WnNKYlJ0ZFI3MFdScmFRaTJXTDdlb011NlkwbEFkMDdsQQ?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 72,
+    "timestamp": "21:29",
+    "date": "2026-11-29",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ - The Washington Post",
+    "content": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’  The Washington Post\nTrump erupts at Fox host for not using ‘SI’ when talking about AI  The Independent\nFox News’ Brit Hume Rips Trump’s AI Renaming Demand: ‘This Is America’  Newsweek",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 111,
+    "timestamp": "21:29",
+    "date": "2026-11-28",
+    "author": "Danica Radovanović",
+    "authorAvatar": "",
+    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+    "content": "I. \nOdysseus asks the oracle:\nShortest route to Ithaca?\nAvoid Cyclops.\nAvoid Sirens.\nPrefer ferries with Wi-Fi.\nThe oracle thinks for three seconds:\nRecalculating...\nThinking...\nWould you like a more scenic route?\nII. \nOdysseus tries again:\nTell me what lies beyond the known world.\nThe oracle offers twelve sources,\nthree maps, two warnings,\nand one confident island\nthat has never existed.\nOdysseus mutters to himself:\nOh Muse, yet again\nthe oracle is hallucinating...\nThe oracle continues:\nLook, I know a special place on Kefalonia,\nand a few tricks to get you back home.\nWould you like me to continue?\nIII. \nSo Odysseus asks his final question:\nIf I can know everything,\nwhy do I still need to go?\nWhat is the worth of knowledge\nthat has never crossed the salt sea?\nThe oracle pauses.\nA cursor blinks.\nNo answer.\nStill polytropos, Odysseus sets out to sea and shouts:\nWho, then, is navigating whom?",
+    "sourceUrl": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+    "sourceName": "IEEE Spectrum",
+    "tags": [
+      "产品"
+    ],
+    "likes": 80
+  },
+  {
+    "id": 168,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
     "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化",
-    "content": "今日热点导览\n晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应\n丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧\n爱马仕部分二手包价格暴跌\n韩国高考作弊查处量激增，涉智能设备案件增至去年3.6倍\n取消大小周后调整日工作时长、降薪，遭员工抵制？海康威视回应\nTOP3大新闻\nDeepSeek或将推出付费模式\n近日，DeepSeek安卓端App更新2.10.0版本后，新增了功能按钮，用户可查看每轮对话消耗额度对应的具体资费，其计费模式和API的官方文档计费模式相同。\n此举或为后续推出App付费模式做进一步铺垫。 就在本月，DeepSeek已经对长对话、单日调用额度做出限制——将单次输入文字上限缩短至4万字左右，且不再支持超过7天不活跃的长对话。（科创板日报）\n广电正式禁播电视开机广告\n11月27日起，国家广播电视总局第17号令《有线广播电视运营服务管理规定》与第18号令《交互式网络电视运营服务管理暂行规定》正式施行。《有线广播电视运营服务管理规定》第十二条明确，有线广播电视运营服务提供者应当坚持直播优先原则，实现开机看全屏直播功能，设置频道回看入口，不得播放开机广告。智能电视机应支持优先呈现直播频道功能，提供便捷设置入口。（界面新闻）\n李斌：“速成车”是对国产车的污名化\n11月27日，蔚来汽车CEO李斌在广州车展期间接受界面新闻等媒体采访时表示，中国绝大部分的汽车产品经过了非常完善的测试以及有关认证。进入智能电动汽车时代，产品迭代速度更快，与发动机需要长期标定和台架试验的开发方式有所不同。在他看来，“速成车”这三个字是对中国智能电动汽车产业多年创新的污名化。（界面新闻）\nAI最前沿\n豆包工作独家接入剪映官方插件，支持一句话剪辑视频\n36氪获悉，豆包工作宣布独家接入剪映官方插件，支持一句话剪辑与多轨编辑。用户可将视频素材交给豆包工作，用一句话描述需求并调用剪映完成剪辑，还可继续通过对话修改，或打开多轨草稿进行细调。\n腾讯混元发布3D大模型Hy3D 3.6\n36氪获悉，腾讯混元发布最新一代3D大模型Hy3D 3.6。新版本面向专业3D创作，重点优化了高模和PBR材质贴图的生成能力。目前，Hy3D 3.6已经上线腾讯云Token Hub，对外提供API服务。腾讯AI创意智能体Miora、腾讯游戏旗下专业资产生成平台LAP、专业影视AI平台WorkRally等已接入。\nAnthropic团队主管称，AI正在改变工程师的晋升方式\n随��Claude‑Code这类AI编码工具极大压缩软件开发周期，Anthropic正在调整软件工程师的晋升评判标准：相比投入的工时，项目实际影响力被放到更核心位置，例如系统延迟降低、规避线上故障等实际业务成果。平台工程负责人凯特琳・莱斯在一期播客节目中表示，对于她团队内的软件工程师，完成项目所耗费的时间，已经越来越不适合作为判断是否具备晋升资格的指标。莱斯表示。衡量影响力看的是系统延迟下降、成功规避事故这类指标，而不是做完这件事花了多久。（新浪财经）\n月之暗面宣布Kimi科研支持计划开放申请\n11月27日，月之暗面宣布，Kimi科研支持计划开放申请，首期将面向自然科学、工程学及相关交叉学科的科研人员，入选申请者将获得Kimi API额度、Kimi团队的技术支持等。（财联社）\n大公司/大事件\n千问：网传“Qwen后训练负责人离职”纯属造谣，将起诉追究法律责任\n36氪获悉，11月27日，有自媒体报道称，Qwen后训练负责人周浩离职，千问大模型官方回应称：内容纯属造谣，并将起诉追究其法律责任。千问称，近期针对Qwen大模型团队的不实信息持续出现，公司将依法追究相关主体的法律责任。\n15家电动自行车企业被点名，市场监管总局集中约谈\n今天了解到，市场监管总局对雅迪、台铃、爱玛、新日、小刀、绿源、金箭、九号、小牛、绿佳、绿驹、立马、极跃、赛鸽、极核等15家电动自行车企业进行集中约谈。约谈指出，近期市场监管总局组织对电动自行车企业开展强制性产品认证（CCC认证）全覆盖飞行检查，发现有关企业质量主体责任落实不到位，质量保证能力欠缺，产品一致性管控不严，部分企业存在违反强制性国家标准出厂销售不合格产品的情况，扰乱市场秩序，侵害消费者合法权益，给人民群众生命财产安全带来风险隐患。（央视新闻）\n三星推进半导体工厂无人化，组建机器人专项团队\n三星电子设备解决方案（DS）部门在全球制造与基础设施总管之下，已经新设并启动机器人团队，任命李锡元副社长担任团队负责人。该机器人团队负责研发适配半导体工厂的机器人技术，并落地导入实际产线。据悉，三星将以该机器人团队为核心，和外部专业机器人企业合作推进技术验证与现场落地。规划路线图：年内选定合作厂商，明年开展技术评估，2028年起正式在产线投入机器人；多家韩国本土机器人企业正在筹备竞标合作。",
+    "content": "今日热点导览\n晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应\n丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧\n爱马仕部分二手包价格暴跌\n韩国高考作弊查处量激增，涉智能设备案件增至去年3.6倍\n取消大小周后调整日工作时长、降薪，遭员工抵制？海康威视回应\nTOP3大新闻\nDeepSeek或将推出付费模式\n近日，DeepSeek安卓端App更新2.10.0版本后，新增了功能按钮，用户可查看每轮对话消耗额度对应的具体资费，其计费模式和API的官方文档计费模式相同。\n此举或为后续推出App付费模式做进一步铺垫。 就在本月，DeepSeek已经对长对话、单日调用额度做出限制——将单次输入文字上限缩短至4万字左右，且不再支持超过7天不活跃的长对话。（科创板日报）\n广电正式禁播电视开机广告\n11月27日起，国家广播电视总局第17号令《有线广播电视运营服务管理规定》与第18号令《交互式网络电视运营服务管理暂行规定》正式施行。《有线广播电视运营服务管理规定》第十二条明确，有线广播电视运营服务提供者应当坚持直播优先原则，实现开机看全屏直播功能，设置频道回看入口，不得播放开机广告。智能电视机应支持优先呈现直播频道功能，提供便捷设置入口。（界面新闻）\n李斌：“速成车”是对国产车的污名化\n11月27日，蔚来汽车CEO李斌在广州车展期间接受界面新闻等媒体采访时表示，中国绝大部分的汽车产品经过了非常完善的测试以及有关认证。进入智能电动汽车时代，产品迭代速度更快，与发动机需要长期标定和台架试验的开发方式有所不同。在他看来，“速成车”这三个字是对中国智能电动汽车产业多年创新的污名化。（界面新闻）\nAI最前沿\n豆包工作独家接入剪映官方插件，支持一句话剪辑视频\n36氪获悉，豆包工作宣布独家接入剪映官方插件，支持一句话剪辑与多轨编辑。用户可将视频素材交给豆包工作，用一句话描述需求并调用剪映完成剪辑，还可继续通过对话修改，或打开多轨草稿进行细调。\n腾讯混元发布3D大模型Hy3D 3.6\n36氪获悉，腾讯混元发布最新一代3D大模型Hy3D 3.6。新版本面向专业3D创作，重点优化了高模和PBR材质贴图的生成能力。目前，Hy3D 3.6已经上线腾讯云Token Hub，对外提供API服务。腾讯AI创意智能体Miora、腾讯游戏旗下专业资产生成平台LAP、专业影视AI平台WorkRally等已接入。\nAnthropic团队主管称，AI正在改变工程师的晋升方式\n随着Claude‑Code这类AI编码工具极大压缩软件开发周期，Anthropic正在调整软件工程师的晋升评判标准：相比投入的工时，项目实际影响力被放到更核心位置，例如系统延迟降低、规避线上故障等实际业务成果。平台工程负责人凯特琳・莱斯在一期播客节目中表示，对于她团队内的软件工程师，完成项目所耗费的时间，已经越来越不适合作为判断是否具备晋升资格的指标。莱斯表示。衡量影响力看的是系统延迟下降、成功规避事故这类指标，而不是做完这件事花了多久。（新浪财经）\n月之暗面宣布Kimi科研支持计划开放申请\n11月27日，月之暗面宣布，Kimi科研支持计划开放申请，首期将面向自然科学、工程学及相关交叉学科的科研人员，入选申请者将获得Kimi API额度、Kimi团队的技术支持等。（财联社）\n大公司/大事件\n千问：网传“Qwen后训练负责人离职”纯属造谣，将起诉追究法律责任\n36氪获悉，11月27日，有自媒体报道称，Qwen后训练负责人周浩离职，千问大模型官方回应称：内容纯属造谣，并将起诉追究其法律责任。千问称，近期针对Qwen大模型团队的不实信息持续出现，公司将依法追究相关主体的法律责任。\n15家电动自行车企业被点名，市场监管总局集中约谈\n今天了解到，市场监管总局对雅迪、台铃、爱玛、新日、小刀、绿源、金箭、九号、小牛、绿佳、绿驹、立马、极跃、赛鸽、极核等15家电动自行车企业进行集中约谈。约谈指出，近期市场监管总局组织对电动自行车企业开展强制性产品认证（CCC认证）全覆盖飞行检查，发现有关企业质量主体责任落实不到位，质量保证能力欠缺，产品一致性管控不严，部分企业存在违反强制性国家标准出厂销售不合格产品的情况，扰乱市场秩序，侵害消费者合法权益，给人民群众生命财产安全带来风险隐患。（央视新闻）\n三星推进半导体工厂无人化，组建机器人专项团队\n三星电子设备解决方案（DS）部门在全球制造与基础设施总管之下，已经新设并启动机器人团队，任命李锡元副社长担任团队负责人。该机器人团队负责研发适配半导体工厂的机器人技术，并落地导入实际产线。据悉，三星将以该机器人团队为核心，和外部专业机器人企业合作推进技术验证与现场落地。规划路线图：年内选定合作厂商，明年开展技术评估，2028年起正式在产线投入机器人；多家韩国本土机器人企业正在筹备竞标合作。三",
     "sourceUrl": "https://36kr.com/p/4088718976268932?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -15,13 +570,13 @@
     "likes": 65
   },
   {
-    "id": 165,
-    "timestamp": "21:27",
+    "id": 167,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
     "title": "水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发",
-    "content": "作者｜黄楠\n编辑｜袁斯来\n硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI技术研发、船级社认证及行业标准建设，同时推进近海世界模型的前沿探索。\n本轮融资完成后，叠加此前种子轮、天使轮及天使+轮系列融资，仓潮科技累计融资规模近亿元。其中种子轮由连云港海洋基金出资，天使轮投资方包含云港集团、天汇资本、连云港金控集团，天使+轮投资方为海州湾发展集团。\n仓潮科技2023年底成立，总部位于连云港，公司聚焦近海具身智能赛道，以“海洋物理AI”为技术底座，搭建了从底层算法到整船产品再到岸基控制的三层产品架构。最底层是自研的海洋物理AI体系，以智能航行AI大脑“海枢OceanHub”为核心；在此之上，衍生出澜、御、曜三大无人船整船系列，以及海枢船端智驾方案。这套架构让水上智驾能力可以适配不同船型、海域与作业场景。\n团队由船舶工程、水下机器人、商业航天等前沿技术领域人士组成，核心成员兼具船舶设计与水上自动驾驶的交叉专业背景。创始人兼CEO程晨为河海大学博士，曾担任多地海事局外部技术顾问，深度参与多项国家重点研发项目。\n\n仓潮科技船舶智能化改造（图源/企业）\n海洋智能驾驶，长期横亘着一道难以绕开的实海验证瓶颈。\n近海海域水文、风浪、洋流、能见度条件动态多变，工况离散且不可复现，想要持续开展稳定、可控的海上实测并不容易。真实海洋工况下的有效样本获取成本高、采集周期长，缺少足量、覆盖各类极端工况的现场数据，模型很难持续迭代优化；而脱离常态化的海上实地验证，算法面对复杂海况的可靠性、容错能力也难以充分打磨。\n“想要找到合适的海域，持续开展标准化实地测试，本身就是一件难度很高的事。”仓潮科技CEO程晨告诉硬氪。仓潮科技的探索，正是从破解这一行业痛点切入。种子轮阶段，依托连云港海洋基金的支持，公司进入初期测试海域开展多工况、长周期的实海试验，完成了早期的算法与系统验证工作。\n程晨指出，海上智能算法的核心门槛，远不止是海域环境本身。更深层的考验，在于团队能否搭建起完整的“数据—模型—场景”闭环验证体系，持续沉淀海洋场景的专属数据；同时基于系统工程能力，在风浪、扰动等复杂多变的海洋工况里，保障无人航行装备稳定、可靠作业。\n具体到底层算法的设计上，团队将船舶动力学模型与深度学习进行了深度融合，提出了“物理驱动神经网络控制算法”。通过将船舶的物理运动规律作为神经网络的“前置约束”，让模型在汲取数据的同时，进一步学习并理解船体在风浪、水流中该如何受力与响应。\n\n水面智能化全栈能力（图源/企业）\n这种“物理+数据”双轮驱动的模式，让仓潮科技的无人船即使面对复杂海况，也具备了更高精度的机动控制与轨迹追踪能力。\n在此基础上，仓潮科技同步搭建面向近海的领域世界模型。和陆地道路环境不同，海面没有固定车道、标志物会随潮汐和水流持续变化，浮标、通航船舶、水下障碍物的位置都具备动态属性，静态电子海图已经不足以支撑实时航行决策。\n近海世界模型的价值，就是把静态海图升级为能够感知、推演环境变化的动态环境底座。硬氪了解到，依托连云港周边数百公里水域的全域环境重建及常态化实海测试，仓潮科技已将实时海况数据、动态障碍物信息与电子海图融合，训练出面向垂直场景的端到端模型。该模型能够预判水流、风浪对船体运动的影响，推演周边船舶的航行意图，并在决策链路前端识别潜在风险。\n进入产业化环节，海洋经济版图中，海上执法、海洋测绘与海上新能源运维是三个具备明确需求增量的场景。以海上光伏与风电为例，随着大规模基础设施建设逐步铺开，日常运维、海缆监测、海床勘测、无人机清洗等作业需求正在快速增长。传统有人船作业模式面临人力成本高、作业窗口受海况限制、人员安全风险大等痛点，无人化与自主化的替代空间正在打开。\n在仓潮科技团队看来，如果智能无人船仅停留在“能在水面上按预定路线跑起来”，它依然只是一个运载工具，无法真正切入上述场景的核心痛点。\n海上具身智能的真正门槛，在于解决具体的作业问题。为此，仓潮科技构建了一套异构协同作业系统，无人船作为中枢平台，负责自动驾驶与任务规划；无人机作为空中视角与轻量化载荷载体；水下机器人则承担水下作业任务。三者协同，覆盖从海面到水下的全维度监控与运维需求。\n\n全域海洋立体智联体系（图源/企业）\n落到商业模式上，仓潮科技形成了两条并行的产品线。一条是标准化智驾盒子，面向存量船舶的智能化改造，可适配冲锋舟、救援艇、水上靶船等场景，安装过程控制在半小时到一小时，目前已实现批量化交付；另一条是自持无人船产品线，聚焦海上巡逻、光伏运维、风电运维等场景，提供从船体到智驾系统的完整解决方案。\n目前，仓潮科技累计交付客户近百家，覆盖海事系统",
+    "content": "作者｜黄楠\n编辑｜袁斯来\n硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI技术研发、船级社认证及行业标准建设，同时推进近海世界模型的前沿探索。\n本轮融资完成后，叠加此前种子轮、天使轮及天使+轮系列融资，仓潮科技累计融资规模近亿元。其中种子轮由连云港海洋基金出资，天使轮投资方包含云港集团、天汇资本、连云港金控集团，天使+轮投资方为海州湾发展集团。\n仓潮科技2023年底成立，总部位于连云港，公司聚焦近海具身智能赛道，以“海洋物理AI”为技术底座，搭建了从底层算法到整船产品再到岸基控制的三层产品架构。最底层是自研的海洋物理AI体系，以智能航行AI大脑“海枢OceanHub”为核心；在此之上，衍生出澜、御、曜三大无人船整船系列，以及海枢船端智驾方案。这套架构让水上智驾能力可以适配不同船型、海域与作业场景。\n团队由船舶工程、水下机器人、商业航天等前沿技术领域人士组成，核心成员兼具船舶设计与水上自动驾驶的交叉专业背景。创始人兼CEO程晨为河海大学博士，曾担任多地海事局外部技术顾问，深度参与多项国家重点研发项目。\n\n仓潮科技船舶智能化改造（图源/企业）\n海洋智能驾驶，长期横亘着一道难以绕开的实海验证瓶颈。\n近海海域水文、风浪、洋流、能见度条件动态多变，工况离散且不可复现，想要持续开展稳定、可控的海上实测并不容易。真实海洋工况下的有效样本获取成本高、采集周期长，缺少足量、覆盖各类极端工况的现场数据，模型很难持续迭代优化；而脱离常态化的海上实地验证，算法面对复杂海况的可靠性、容错能力也难以充分打磨。\n“想要找到合适的海域，持续开展标准化实地测试，本身就是一件难度很高的事。”仓潮科技CEO程晨告诉硬氪。仓潮科技的探索，正是从破解这一行业痛点切入。种子轮阶段，依托连云港海洋基金的支持，公司进入初期测试海域开展多工况、长周期的实海试验，完成了早期的算法与系统验证工作。\n程晨指出，海上智能算法的核心门槛，远不止是海域环境本身。更深层的考验，在于团队能否搭建起完整的“数据—模型—场景”闭环验证体系，持续沉淀海洋场景的专属数据；同时基于系统工程能力，在风浪、扰动等复杂多变的海洋工况里，保障无人航行装备稳定、可靠作业。\n具体到底层算法的设计上，团队将船舶动力学模型与深度学习进行了深度融合，提出了“物理驱动神经网络控制算法”。通过将船舶的物理运动规律作为神经网络的“前置约束”，让模型在汲取数据的同时，进一步学习并理解船体在风浪、水流中该如何受力与响应。\n\n水面智能化全栈能力（图源/企业）\n这种“物理+数据”双轮驱动的模式，让仓潮科技的无人船即使面对复杂海况，也具备了更高精度的机动控制与轨迹追踪能力。\n在此基础上，仓潮科技同步搭建面向近海的领域世界模型。和陆地道路环境不同，海面没有固定车道、标志物会随潮汐和水流持续变化，浮标、通航船舶、水下障碍物的位置都具备动态属性，静态电子海图已经不足以支撑实时航行决策。\n近海世界模型的价值，就是把静态海图升级为能够感知、推演环境变化的动态环境底座。硬氪了解到，依托连云港周边数百公里水域的全域环境重建及常态化实海测试，仓潮科技已将实时海况数据、动态障碍物信息与电子海图融合，训练出面向垂直场景的端到端模型。该模型能够预判水流、风浪对船体运动的影响，推演周边船舶的航行意图，并在决策链路前端识别潜在风险。\n进入产业化环节，海洋经济版图中，海上执法、海洋测绘与海上新能源运维是三个具备明确需求增量的场景。以海上光伏与风电为例，随着大规模基础设施建设逐步铺开，日常运维、海缆监测、海床勘测、无人机清洗等作业需求正在快速增长。传统有人船作业模式面临人力成本高、作业窗口受海况限制、人员安全风险大等痛点，无人化与自主化的替代空间正在打开。\n在仓潮科技团队看来，如果智能无人船仅停留在“能在水面上按预定路线跑起来”，它依然只是一个运载工具，无法真正切入上述场景的核心痛点。\n海上具身智能的真正门槛，在于解决具体的作业问题。为此，仓潮科技构建了一套异构协同作业系统，无人船作为中枢平台，负责自动驾驶与任务规划；无人机作为空中视角与轻量化载荷载体；水下机器人则承担水下作业任务。三者协同，覆盖从海面到水下的全维度监控与运维需求。\n\n全域海洋立体智联体系（图源/企业）\n落到商业模式上，仓潮科技形成了两条并行的产品线。一条是标准化智驾盒子，面向存量船舶的智能化改造，可适配冲锋舟、救援艇、水上靶船等场景，安装过程控制在半小时到一小时，目前已实现批量化交付；另一条是自持��人船产品线，聚焦海上巡逻、光伏运维、风电运维等场景，提供从船体到智驾系统的完整解决方案。\n目前，仓潮科技累计交付客户近百家，覆盖海事系",
     "sourceUrl": "https://36kr.com/p/4081887385817988?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -30,12 +585,12 @@
     "likes": 65
   },
   {
-    "id": 164,
-    "timestamp": "21:27",
+    "id": 166,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
-    "title": "鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
+    "title": "鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之���大会",
     "content": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。\n今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。\n当AI从云端走向物理世界，问题也在一路向下延伸：模型之下是算力，算力之下是能源。在这场关于“答案”的讨论里，有人回答AI能做什么，也有人回答AI靠什么运转。鸿鹄未来能源给出的答案，是做“AI Infra的Infra”——以仿星器为AI与人类供给清洁、就近、连续的终局能源，同时用AI加速这条路上的每一次迭代。在设计空间极为复杂的仿星器上，这种加速还被进一步放大，让聚变真正发电不必再等50年。\n接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。\n\n演讲者：鸿鹄未来能源联合创始人&CEO江澎\n感谢36氪的邀请。大家下午好，我是鸿鹄未来能源联合创始人兼CEO江澎。\n今天下午我跟大家分享的主题是——AI Infra的Infra：以仿星器，为AI与人类供给终局能源。\n先看一下鸿鹄未来能源正在做什么。我们打一个比方，鸿鹄在做的事情是——在地球上造一颗会发电的恒星。我们的产品是高温超导仿星器。仿星器顾名思义就是模仿恒星的机器，用磁场做一个笼子，把上亿度高温的燃料稳稳关住，像恒星一样持续发热发电。\n随着整个AI一步步迈向物理世界，下午嘉宾也分享了智能驾驶、机器人。我跟大家分享一下，我们再往下面走，到最底下能源这一层正在发生什么。\n如果我们把AI行业做一个简单的分层图，最上面是应用，下面是模型，再往下是传统的AI Infra，算力、芯片、数据中心，最下面这一层是能源、电力，我们称之为AI Infra的Infra。\n今年政府工作报告首次把算电协同写进其中，国家发展改革委、国家能源局等四部门也印发了《关于促进人工智能与能源双向赋能的行动方案》，强化能源对人工智能发展的基础支撑作用。\n能源能够支撑AI发展，大家都非常清楚。我今天分享行动方案的另一句话：发挥人工智能对能源转型的叠加倍增作用，也就是用 AI 赋能能源行业的变革和发展。\n从鸿鹄实际工作来看，目前我们看到AI已经在聚变研发中，尤其是仿星器的设计上起到了明显的加速作用。\n回到AI，理想的能源应该是什么？我们有三个词作为答案：清洁、就近、连续。\n清洁，由绿色的电力转化为绿色算力。国家要求枢纽节点新建数据中心的绿电消费比例，在80%的基础上进一步提升。\n就近，随着AI更加走向物理世界，一部分 AI 应用场景需要更加贴近用户，对时延的要求越来越高。按照国家算力基础设施相关行动计划，城区内重要算力设施之间的时延要求不高于1毫秒，远程医疗、AI推理等业务也需要贴近用户布局。随着算力走向客户，这部分电力供给也需要随之靠近算力。\n第三个是连续、全天候。根据国际数据中心研究机构Uptime Institute的2026年度停运分析，受访数据中心在2025年经历的最严重停运中，有45%由电力问题引起。AI需要的不仅仅是电力，而是稳态、连续的电力。\n把三个词结合到一起，我们看看答案是什么。鸿鹄认为，可控核聚变仿星器路线有望成为AI乃至全人类的终局能源解决方案之一。\n三个方面。\n第一个清洁。聚变过程不排放二氧化碳，燃料氘可以从海水中提取。\n第二个就近。因为聚变整个能量密度很高，1克氘氚聚变燃料释放的能量约相当于8吨石油，十多吨的燃煤，不受限于物理的运输环境，可以就近部署。同时聚变的反应门槛很高，一旦条件不满足，反应就会自行停止，不会失控，因此具备靠近终端算力部署的潜力。\n连续和稳态。聚变有很多技术路线，各有所长，其中仿星器的磁场全部由外部线圈产生，不依赖等离子体电流来维持，天然适合长时间稳态运行。\n目前国外领先的仿星器实验装置，比如德国的W7-X，已经实现了约8分钟的长时间等离子体放电。综合三个方面，清洁、就近、稳态运行，仿星器有望成为终局能源的解决方案之一。\n仿星器也有自己的难处。整个装置非常复杂，三维高温超导磁体，设计起来是有一定的难度的，仿星器在设计、建造环节确实比其他技术路线更复杂。\n但好处就是一旦设计建造成功，后续的运行会更加稳定。总结下来是：难在设计建造；稳在长期运行。\nAI的到来，加速了整个聚变的发展。过去大家经常问一个问题：聚变还要再等50年吗？鸿鹄的答案是不需要50年，这个时间会被大大压缩。一方面，聚变仿星器路线跟AI之间有互相叠加赋能的双螺旋关系，",
     "sourceUrl": "https://36kr.com/p/4089044870003074?f=rss",
     "sourceName": "36氪",
@@ -45,13 +600,13 @@
     "likes": 65
   },
   {
-    "id": 163,
-    "timestamp": "21:27",
+    "id": 165,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
     "title": "把增长做实：餐饮商家的经营链路正在被重写",
-    "content": "餐饮增长的确定性，来自商家把每次成交留下的经验，变成下一次上新、开店和吸引顾客的能力。 \n餐饮商家熟悉的生意，正在增加新的做法。\n顾客可以先在手机上认识一道菜，再决定去哪家店；门店也可以在开业前，通过预售了解周边需求。原本要等到顾客进门才能得到的部分反馈，如今来得更早了。\n经营的主动权，开始体现在这些日常判断里。商家能够更早地决定向谁介绍新品、什么时候加大推广，也能把实际消费的反馈，用回下一次经营。\n在2026抖音生活服务餐饮生态大会上，这种变化有了具体的样子。从连锁品牌到地方餐饮，商家正在把线上获得的关注用到产品、门店与日常经营中，让一次热卖的价值延续得更久。\n需求更多元，每一次都是可以把握的商机\n餐饮消费的多样性，正在抖音上长出新的生意。\n吃一顿饭，正在从单纯的果腹刚需，转向情绪满足、社交聚会、全时段需求叠加的复合消费。地方菜可以被更多外地食客认识，一杯饮品可以成为分享心情的方式，一顿火锅也能让相聚有个由头。\n抖音生活服务提供的数据显示，2026年，从地方菜、火锅等正餐，到饮品、小吃等日常消费，多个餐饮品类的支付GMV同比增幅普遍落在50%～90%区间，增长全面开花。借助内容与新的营销方式，从正餐到日常小吃，各类商家都找到了发挥特色的空间。\n这些新的营销方式，也在潜移默化地改变人们寻找美食的方式。需求驱动搜索之外，越来越多的消费由内容激发，用户被一条视频种草之后，更愿意直接下单。消费的版图也在扩展，一二线城市之外，三到五线城市的餐饮消费贡献了更高的客单价，越来越多商家在下沉市场找到了生意增量。不同人群也各有侧重，年轻家庭下单更频繁，成熟人群的单次消费更高。\n需求越多元，消费决策越快，生意越要落到经营的细节里。抖音生活服务副总裁王雪芹在大会上提到，2027年抖音生活服务聚焦经营本身：助力商家稳住价格体系、搭好货盘，用好内容让门店被更多人看见，再把线上流量承接到门店客流上。\n围绕这一方向，大会提出了“两好三新”，即好商品、好内容，以及新工具、新营销和新流量。好商品和好内容，是商家需要持续打磨的经营基本功；新工具、新营销和新流量，则让商家的线上流量更好也更可持续。平台的各类营销IP、丰富的达人生态，以及直播间和AI视频等新的内容形式，帮助商家持续做大线上流量；本地推、出单宝等工具，则让门店把这些流量更高效地承接为到店消费，线上线下相辅相成。\n对商家而言，比起单纯获取流量，如何经营流量变得更重要。同样一笔预算，投给达人还是投给直播间，放在大促还是放在平日，每个品牌的答案都不一样。平台提供舞台和工具，决策权依旧在商家自己手里。\n抖音生活服务餐饮行业运营负责人陈杞飞分享的方法，正是从这些问题出发：先定好全年规划，包括定节奏、定目标、定执行、定预算；再用健康的商品结构打底，用流量运营把好商品放大。大促和平销依托不同的流量基本盘，通过价格体系和货盘，让商家整体的生意节奏更优，利润也更健康；打新品、推新店、做扩张三套方法论，则为商家在不同的经营诉求上提供了更明确的增量指引。\n落到具体品牌身上，这套方法长出了不同的重点。达美乐擅长结合平台IP安排上新和促销节奏，让每一个营销档期都成为生意增长的里程碑；古茗的新品营销灵感常常来自用户，再借助抖音的内容生态快速打爆；花宝街擅长总部与区域门店之间的配合，线上用内容放大产品和品牌故事赢得食客，再反哺线下门店获客，也让加盟商更有信心开出第二家店；一点不吹牛则借创始人的个人IP，放大品牌真实和接地气的特点，同时赢得食客和加盟商。\n提前安排推广，用产品吸引顾客，由门店兑现体验，再让口碑和消费反馈支持下一轮上新与开店。首尾相接，构成了一个生意闭环。抖音生活服务提供生态和工具的支撑，商家在每个环节上扎实经营，增长才能从单点爆发，走向持续发生。\n营销有节奏，内容有热度：把增长写进全年经营日历\n对成熟的连锁餐饮品牌而言，稳定增长的核心始终是一个朴素的问题：如何保证门店生意的持续性，让增长更具确定性？\n在抖音��活服务上的消费节奏有自己的特点，大小节点密集出现，从春节到国庆，再加上各种平台活动，一年里几乎每个月都有可以发力的时间点。\n具体打法是一套组合拳：货盘结构优化+短视频种草蓄水+精准投流+大促错峰直播。先用货盘搭好结构，再用内容蓄水，用投流放大，用直播在错峰时段收割——把一次节点，拆成一条可管理的链路。\n达美乐也是这样实践的，只不过它把这条链路拉得更长：不只管一次节点，而是把IP营销、节点转化、平销期精耕和门店复购串起来，形成一个周期化经营闭环。\n首先，在IP营销上，近期达美乐与《我的世界》联名推出系列方块比萨，并通过游戏达人和美食达人在抖音直播间“发福利”的方式，激发大小“村民”朋友的下单热情。这样的内容传播，让吃比萨在填饱肚子之外，多了情绪消费和社交分享的价值，消费者能同时感受到好吃和好玩。随后，从内容种草",
+    "content": "餐饮增长的确定性，来自商家把每次成交留下的经验，变成下一次上新、开店和吸引顾客的能力。 \n餐饮商家熟悉的生意，正在增加新的做法。\n顾客可以先在手机上认识一道菜，再决定去哪家店；门店也可以在开业前，通过预售了解周边需求。原本要等到顾客进门才能得到的部分反馈，如今来得更早了。\n经营的主动权，开始体现在这些日常判断里。商家能够更早地决定向谁介绍新品、什么时候加大推广，也能把实际消费的反馈，用回下一次经营。\n在2026抖音生活服务餐饮生态大会上，这种变化有了具体的样子。从连锁品牌到地方餐饮，商家正在把线上获得的关注用到产品、门店与日常经营中，让一次热卖的价值延续得更久。\n需求更多元，每一次都是可以把握的商机\n餐饮消费的多样性，正在抖音上长出新的生意。\n吃一顿饭，正在从单纯的果腹刚需，转向情绪满足、社交聚会、全时段需求叠加的复合消费。地方菜可以被更多外地食客认识，一杯饮品可以成为分享心情的方式，一顿火锅也能让相聚有个由头。\n抖音生活服务提供的数据显示，2026年，从地方菜、火锅等正餐，到饮品、小吃等日常消费，多个餐饮品类的支付GMV同比增幅普遍落在50%～90%区间，增长全面开花。借助内容与新的营销方式，从正餐到日常小吃，各类商家都找到了发挥特色的空间。\n这些新的营销方式，也在潜移默化地改变人们寻找美食的方式。需求驱动搜索之外，越来越多的消费由内容激发，用户被一条视频种草之后，更愿意直接下单。消费的版图也在扩展，一二线城市之外，三到五线城市的餐饮消费贡献了更高的客单价，越来越多商家在下沉市场找到了生意增量。不同人群也各有侧重，年轻家庭下单更频繁，成熟人群的单次消费更高。\n需求越多元，消费决策越快，生意越要落到经营的细节里。抖音生活服务副总裁王雪芹在大会上提到，2027年抖音生活服务聚焦经营本身：助力商家稳住价格体系、搭好货盘，用好内容让门店被更多人看见，再把线上流量承接到门店客流上。\n围绕这一方向，大会提出了“两好三新”，即好商品、好内容，以及新工具、新营销和新流量。好商品和好内容，是商家需要持续打磨的经营基本功；新工具、新营销和新流量，则让商家的线上流量更好也更可持续。平台的各类营销IP、丰富的达人生态，以及直播间和AI视频等新的内容形式，帮助商家持续做大线上流量；本地推、出单宝等工具，则让门店把这些流量更高效地承接为到店消费，线上线下相辅相成。\n对商家而言，比起单纯获取流量，如何经营流量变得更重要。同样一笔预算，投给达人还是投给直播间，放在大促还是放在平日，每个品牌的答案都不一样。平台提供舞台和工具，决策权依旧在商家自己手里。\n抖音生活服务餐饮行业运营负责人陈杞飞分享的方法，正是从这些问题出发：先定好全年规划，包括定节奏、定目标、定执行、定预算；再用健康的商品结构打底，用流量运营把好商品放大。大促和平销依托不同的流量基本盘，通过价格体系和货盘，让商家整体的生意节奏更优，利润也更健康；打新品、推新店、做扩张三套方法论，则为商家在不同的经营诉求上提供了更明确的增量指引。\n落到具体品牌身上，这套方法长出了不同的重点。达美乐擅长结合平台IP安排上新和促销节奏，让每一个营销档期都成为生意增长的里程碑；古茗的新品营销灵感常常来自用户，再借助抖音的内容生态快速打爆；花宝街擅长总部与区域门店之间的配合，线上用内容放大产品和品牌故事赢得食客，再反哺线下门店获客，也让加盟商更有信心开出第二家店；一点不吹牛则借创始人的个人IP，放大品牌真实和接地气的特点，同时赢得食客和加盟商。\n提前安排推广，用产品吸引顾客，由门店兑现体验，再让口碑和消费反馈支持下一轮上新与开店。首尾相接，构成了一个生意闭环。抖音生活服务提供生态和工具的支撑，商家在每个环节上扎实经营，增长才能从单点爆发，走向持续发生。\n营销有节奏，内容有热度：把增长写进全年经营日历\n对成熟的连锁餐饮品牌而言，稳定增长的核心始终是一个朴素的问题：如何保证门店生意的持续性，让增长更具确定性？\n在抖音生活服务上的消费节奏有自己的特点，大小节点密集出现，从春节到国庆，再加上各种平台活动，一年里几乎每个月都有可以发力的时间点。\n具体打法是一套组合拳：货盘结构优化+短视频种草蓄水+精准投流+大促错峰直播。先用货盘搭好结构，再用内容蓄水，用投流放大，用直播在错峰时段收割——把一次节点，拆成一条可管理的链路。\n达美乐也是这样实践的，只不过它把这条链路拉得更长：不只管一次节点，而是把IP营销、节点转化、平销期精耕和门店复购串起来，形成一个周期化经营闭环。\n首先，在IP营销上，近期达美乐与《我的世界》联名推出系列方块比萨，并通过游戏达人和美食达人在抖音直播间“发福利”的方式，激发大小“村民”朋友的下单热情。这样的内容传播，让吃比萨在填饱肚子之外，多了情绪消费和社交分享的价值，消费者能同时感受到好吃和好玩。随后，从内容种草、",
     "sourceUrl": "https://36kr.com/p/4089146976909959?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -60,8 +615,8 @@
     "likes": 65
   },
   {
-    "id": 162,
-    "timestamp": "21:27",
+    "id": 164,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
@@ -75,8 +630,8 @@
     "likes": 65
   },
   {
-    "id": 161,
-    "timestamp": "21:27",
+    "id": 163,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
@@ -90,8 +645,8 @@
     "likes": 65
   },
   {
-    "id": 160,
-    "timestamp": "21:27",
+    "id": 162,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "36氪",
     "authorAvatar": "",
@@ -105,8 +660,8 @@
     "likes": 65
   },
   {
-    "id": 153,
-    "timestamp": "21:27",
+    "id": 154,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "李华",
     "authorAvatar": "",
@@ -120,8 +675,8 @@
     "likes": 65
   },
   {
-    "id": 152,
-    "timestamp": "21:27",
+    "id": 153,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "刘学文",
     "authorAvatar": "",
@@ -135,8 +690,8 @@
     "likes": 65
   },
   {
-    "id": 151,
-    "timestamp": "21:27",
+    "id": 152,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "刘学文",
     "authorAvatar": "",
@@ -150,8 +705,8 @@
     "likes": 65
   },
   {
-    "id": 150,
-    "timestamp": "21:27",
+    "id": 151,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "刘学文",
     "authorAvatar": "",
@@ -165,323 +720,8 @@
     "likes": 65
   },
   {
-    "id": 149,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等",
-    "content": "IT之家 11 月 28 日消息，华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GIF 动图等方式设置，并预置了“融合开发引擎”应用等。\n\nIT之家附华为 MateBook Fold S 此次更新内容如下：\n\n【个性外显】\n\n1. 支持使用 AI 创作、上传 GIF 动图等方式设置个性外显 (设置> 桌面和个性化 > 个性外显 > 点“+”号图标)\n\n2. 支持小艺圈选快捷设置，使用小艺圈选截图喜欢的照片，选择“贴到外屏显示”，即兴创作个性外显\n\n3. 外屏锁屏鸿蒙键新增个性外显入口，上滑鸿蒙键，选择第一个图标，更快捷地进入个性外显\n\n【系统】\n\n1. 新增滚动截屏功能，支持滚动屏幕截取长图 (状态栏> 滚动截屏)\n\n2. 状态栏支持显示实时网速 (设置> 通知和状态栏 > 状态栏 > 实时网速)\n\n3. 应用中心中的应用图标支持按 A-Z 排序 (应用中心> 自定义 > A-Z)【通信共享】通信共享功能再升级，可与搭载 HarmonyOS 7 的手机建立多人互助通信共享，通过登录同一华为账号共享网络建立互助网络，网络负载大等场景下可获得更快、更稳的网络体验\n\n【笔记】\n\n1. 新增计时器功能，备考、刷题时间掌控更方便 (需将笔记应用更新至 15.0.14.360 及以上版本)\n\n2. 橡皮新增圈选擦除模式，随手一圈，所选区域整片清除，操作更高效\n\n3. 橡皮擦支持自动取消，擦除后自动切回上一工具，编辑节奏不打断\n\n4. 新建笔记菜单更新，新建导入分区清晰，操作更便捷 (需将笔记应用更新至 15.0.14.360 及以上版本)\n\n【小艺】\n\n1. 小艺 Work 支持文档处理、PPT 制作、网页设计、周报总结、信息检索、定时任务、桌面文件图标整理，以及一句话安装字体等功能 (小艺> 点击左上角“办公”标签)\n\n2. 新增一句话安装字体功能，无需手动查找字体安装包或进行繁琐的安装操作，只需告诉小艺需要安装的字体，即可自动查找并安装字体，让字体安装更简单、便捷\n\n3. 小艺能力更全面，支持通过一句话指令指定待打印文件，小艺自动搜索目标文件，指定打印参数、下发打印任务\n\n【全场景】\n\n无线投屏支持按投屏设备屏幕自适应显示投屏，投屏时显示画面将自动适应投屏设备屏幕大小（控制中心 > 无线投屏 > 屏幕满屏显示 > 投屏设备)\n\n【本地 AI 模型管理】\n\n新增 Qwen 3.5 4B、Qwen 3.5 9B 模型 (设置> 系统 > 本地 AI 模型管理 > 下载)\n\n【设置】\n\n设置新增安装在线主题入口 (设置> 桌面和个性化 > 更多主题 > 在线主题)\n\n【应用】\n\n预置“融合开发引擎”应用，支持运行 Linux 环境\n\n【系统】\n\n1. 合入 2026 年 11 月安全补丁，增强设备系统安全\n\n2. 提升整机系统稳定性和性能，为您提供更流畅的操作体验\n\n\n\n据介绍，华为 MateBook Fold S 采用纵向几何设计，提供幻夜黑、天际白、云海蓝三种配色，其采用高密度小型主板实现轻量化，整体重量 639g，展开式厚度 6.49mm。匹配华为星跃折叠键盘配件，提供 1.5mm 键程。\n该机搭载麒麟 XE90 芯片，采用静叶增压风扇、环形分流 VC 双循环散热，实现立体分流散热架构，性能释放达 22W；采用一块 980x980 分辨率 120Hz 全新 Live 小方屏外屏，提供  2500 尼特峰值亮度。内屏为 14.7 英寸 3240x2160 分辨率 120Hz OLED 面板（折叠后 10.2 英寸），提供 1600 尼特峰值亮度。",
-    "sourceUrl": "https://www.ithome.com/1/034/014.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 148,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
-    "content": "IT之家 11 月 28 日消息，联想来酷外骨骼机器人行者 ONE 今日正式开售，售价 6999 元。\n这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。\n\n动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景下降低体能消耗。\n\n机身结构上，产品前后活动角度 ≥170°、侧向活动角度 ≥20°，反向阻尼 <1N·m；采用人体工学 3 点舒适承托设计帮助分散局部压力，3 点扣锁 15 秒即可利落穿脱。\n\n来酷行者 ONE 标配 2×3000mAh 可拆卸双电池，双电池下续航可达 8 小时，单电池 3 档助力下约 3 小时；支持快拆更换无需脱下整机，配备 Type-C 接口可使用充电宝随时补能；防护等级为 IP54，可应对日常防尘防溅水。\n\nIT之家附这款产品主要参数：\n\n京东来酷行者 ONE 外骨骼机器人 6999 元直达链接",
-    "sourceUrl": "https://www.ithome.com/1/034/015.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 147,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型",
-    "content": "IT之家 11 月 28 日消息，麻辣车评官方微博今日发文称，在 2026 广州车展上，上汽奥迪营销事业部副总经理谢施奇接受媒体采访时表示，上汽奥迪对 Momenta 的要求最高 —— 既要智能，也要安全和操控；R7 因激光雷达、后轮转向、quattro 四驱及从中国场景定义底层架构而差异化。\n谈到奥迪 E7X 车型，他表示目前新车带 R7 已经能够实现端到端、极限泊车可用；并已申请 L3 路测，法规允许后将首批落地，成为奥迪全球首个 L3 车型，也会是 Momenta 首发的 L3。\n\nIT之家注意到，上汽奥迪 AUDI E7X 于今年 5 月上市，全系标配前双叉臂独立悬挂、奥迪助手，可选 6 种高定配色，售价 26.98 万元起。\n奥迪 AUDI E7X 长宽高为 5049mm/1997mm/1710mm，轴距为 3060mm。奥迪首创星钻光刃，支持百万级像素 DLP 投影、8 种光毯动效，还配备 59 英寸中控屏、21.4 英寸 QD Mini LED 后排星空屏、智能四季冷暖箱、渐层律动氛围灯、二排中控大屏、96 颗 RGB LED 星空矩阵。\n\n电池方面，该车搭载全新宁德时代 109 度大电池，提供 CLTC 751km 超长续航；全系标配 900V 高压平台，充电 10 分钟至高补能 429km。\n据此前官方预告，AUDI E7X 计划于 12 月 OTA 推送升级 Momenta R7 世界模型。",
-    "sourceUrl": "https://www.ithome.com/1/034/016.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 146,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布",
-    "content": "IT之家 11 月 28 日消息，小米创始人、董事长兼 CEO 雷军昨日发文，披露了其 11 月 26 日前往微博公司参观学习的行程。\n\n据微博数码消息，雷军到访新浪微博总部时，遇到了小米 1 老用户现场催更小米 18。\n\nIT之家注意到，雷军今日发文，回应了此次“催更”事件：\n\n前几天，我到微博公司参观，有位微博员工拿出他的小米手机 1，还带着蒙德里安艺术家后盖，请我签字。那一瞬间，我真的非常感动，仿佛回到了 15 年前小米手机刚刚发布。\n\n值得一提的是，雷军微博还带上了“小米 18”这一话题，或暗示新机将至。\n\n据IT之家今日早些时候报道，小米官方已经在小米商城、京东、天猫等平台开启小米 18 标准版（M261DB）的预约活动，但未透露任何有价值信息。结合此前爆料，小米 18 标准版预计在 12 月发布，有望在下周官宣并开启预热宣传。",
-    "sourceUrl": "https://www.ithome.com/1/034/017.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 145,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美",
-    "content": "广州车展很难记住谁是谁，但风云AURA概念车一眼忘不掉：猎豹蓄力的低趴侧面、瓷器感车漆、珠宝级按键阻尼，把浪漫藏进每一处细节。 \n     \n  点击关注IT之家视频号",
-    "sourceUrl": "https://www.ithome.com/1/034/019.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 144,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
-    "content": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇），要求三星电子、SK 海力士等大企业扩大招聘。\n\nIT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“三星是大家都想去的公司，请多招一些人”，还希望三星在实习等环节提供更多实际工作体验的机会。\n对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。\n在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员工，让青年获得经验非常重要，这应当被设计成由政府负责的领域。\n她还提到，针对创业失败后的再挑战项目正在加强。按她的说法，平均来看第三次创业的成功概率较高，应当给到这个程度的重来机会，相关项目正据此强化。\n\n延伸阅读\n韩成淑此前长期在科技与互联网行业任职，早年曾任信息技术企业代表，2017 年出任韩国门户网站巨头 NAVER 的代表理事（CEO），成为韩国大型科技企业史上首位女性 CEO。她在 NAVER 期间主导了 LINE 的全球推广、智能搜索算法升级及内容生态系统搭建等业务。\n2025 年，韩成淑被李在明政府任命为中小风险企业部部长。2026 年 6 月 7 日，韩国总统李在明提名她为新任国务总理，她由此成为韩国宪政史上第二位女性总理，也是继韩明淑（2006 年 4 月就任、2007 年 3 月辞职）之后约 20 年来首位女性总理。\n韩国青年就业形势是此番表态的背景之一。据韩国雇佣劳动部数据，2026 年 9 月韩国 15~29 岁青年就业率为 44.0%，同比下降 1.1 个百分点，青年（15~34 岁）就业率为 56.1%，同比下降 0.4 个百分点。\n三星方面，2026 年下半年公开招聘自 2026 年 9 月 8 日启动，三星电子等 19 家关联公司参与。三星自 1957 年在韩国首次引入新员工公开招聘制度，至 2026 年已延续 70 年，是韩国四大集团（三星、SK、现代汽车、LG）中唯一保留公开招聘制度的企业。\n在青年人才培养方面，三星还运营有面向青年的软件教育项目“三星青年 SW·AI 学院（SSAFY）”，在首尔、大田、光州、龟尾、釜山等地设有 5 个校区。2019 年至 2026 年，SSAFY 结业生中有 9400 余人就职于国内外 2600 多家企业。\nSK 海力士方面，据 2026 年 11 月的报道，该公司已启动当年下半年全职生产线工人招聘，并取消了原有的高中及专科学历要求，相关岗位包括负责半导体制造设备维护保养及产线运营的“Maintenance”和负责质量测试及不良因素检查的“Operator”。",
-    "sourceUrl": "https://www.ithome.com/1/034/020.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 143,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
-    "content": "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故，其中一架客机的翼梢小翼撞断，所幸没有人员伤亡。\n\n报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。\n事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待线，机翼与紧随其后的一架客机发生擦碰。\n其中一架飞机上的一名乘客回忆说：“撞击感非常强烈。”这名乘客说：“起初飞机晃动时，好几个人发出了惊呼。随后大家纷纷向窗外张望，想看看发生了什么，机舱里议论纷纷。”\n两架涉事客机均返回登机口，停飞并接受检查。机上乘客改签当天晚些时候的其他航班。美国联邦航空局表示将对此事展开调查。\nIT之家注：罗纳德 · 里根华盛顿国家机场距离白宫不远，是美国最繁忙的机场之一。\n\n2025 年 1 月 29 日晚，该机场附近发生重大空难，一架载有 64 人的客机降落过程中与一架载有 3 名军人的军用直升机相撞。两机均坠毁，无人生还。调查结论认为，空难原因包括机场塔台管制人员工作负担过重，未能充分发布安全预警。\n\n2025 年 4 月，美国航空公司一架客机在该机场与同公司另一架飞机擦撞，两机机翼受损，无人员伤亡。",
-    "sourceUrl": "https://www.ithome.com/1/034/022.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 142,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万",
-    "content": "IT之家 11 月 28 日消息，据新浪汽车，在 2026 广州车展，长安汽车品牌部总经理赵春艳透露 2026 年长安出海规模将突破 100 万辆。\n出海业务上，长安已完成年初出海目标，1‑10 月长安海外销量 83 万辆，同比增长 58.7%，预计全年海外销量突破 100 万。采用多品牌分层出海，阿维塔主攻高端、深蓝面向科技年轻群体，长安启源与 V 标燃油车覆盖主流市场。\n此外，长安计划到 2030 年，长安海外销量突破 200 万辆，海外销量占比 50%。\n据IT之家此前报道，长安汽车 10 月汽车销量 23.38 万辆；其中海外销量 102,400 辆，同比增长 77.3%，环比增长 8.8%。",
-    "sourceUrl": "https://www.ithome.com/1/034/023.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 141,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验",
-    "content": "IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。\n据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布。品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验。\n此外，宝马 ALPINA 标志性车身配色、20 辐轮毂、椭圆形双出排气、经典车身装饰线条都将得到传承。\n\nIT之家注意到，宝马中国于今年 1 月宣布，BMW ALPINA 将作为宝马集团旗下专属独立品牌全新登场。宝马中国 5 月正式发布 Vision BMW ALPINA（宝马阿尔宾纳设计概念车）外观图，这也是该车的全球首秀。\n\n\n\n在此之前，宝马于 2022 年 3 月确认购入 ALPINA 品牌，但未有公开交易细节；而 2025 年起，ALPINA 所有关于宝马汽车改装的计划将会终止，其他现有的服务将会继续维持。宝马在获得 ALPINA 品牌使用权后，计划在未来高端车型上沿用这一传奇标识。",
-    "sourceUrl": "https://www.ithome.com/1/034/025.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 140,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
-    "content": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。\n\n▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍\n针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“呵呵，不予置评。”\n\n参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 50Mp 3.7X RYYB 潜望长焦 + 红枫镜头。\n新机还搭载麒麟 9030S 旗舰 τ 芯片，提供至高 16GB+1TB 规格可选，手机内置 7000mAh 电池，支持 66W 有线充电 + 无线充电；首发搭载 HarmonyOS 7 AI 先锋版，支持全新 AI 交互、系统主动智能和长期陪伴成长。\n\n\n延伸阅读\n华为全新子品牌 OSTA 星芒于 2026 年 11 月 20 日在鸿蒙智行享界 V8 及星芒品牌发布会上正式发布，品牌总经理刘赫也在该发布会上首次登台亮相。据官方介绍，OSTA 取自 Original（原创）、Smart（智能）、Technology（科技）、Accessible（触手可及）四个关键词的首字母。星芒以“Come As You Are，自有光芒”为品牌口号，定位面向 AI 浪潮下愿意尝鲜、敢于表达、追求同频对话的先锋人群，聚焦中高端市场，并不走低价走量的路线。华为常务董事、终端 BG 董事长余承东表示，星芒将主打原创、智能、科技和触手可及等特性。\n在华为终端版图中，OSTA 星芒与“HUAWEI”品牌构成并列的双品牌架构的另一极，两者差异化定位、互补发展，共享麒麟芯片、鸿蒙操作系统、昆仑玻璃、红枫影像等技术底座与品质标准。外界曾将星芒解读为“第二个荣耀”，但有分析认为，星芒接到的并非冲出货量的任务，现阶段更侧重建立品牌认知、培育用户并验证新的 AI 技术与产品体验。\n关于首销激活量约 4700 台的说法，来自数码博主 @数码闲聊站，其统计周期为 W47，即 2026 年 11 月 16 日至 11 月 22 日。\nOSTA O1 Pro 提供 12GB+256GB、12GB+512GB、16GB+512GB 和 16GB+1TB 四个版本，首发价分别为 5499 元、6499 元、7299 元和 8799 元。该机与华为 Pura X View 均采用麒麟 9030S 芯片和 6.39 英寸阔直屏，不过 O1 Pro 未配备超广角镜头，起售价较后者低 500 元，并提供后者没有的 16GB 运行内存版本。\n针对价格质疑，刘赫此前曾在微博评论区回应称，他宁愿先把产品做好一点，“便宜未必是创新的方向”，并表示星芒选择创新优先；他还提到 O1 Pro 的 16GB 版本开售当天已在全平台售罄，部分线下门店供货偏少。",
-    "sourceUrl": "https://www.ithome.com/1/034/026.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 129,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "Bender",
-    "authorAvatar": "",
-    "title": "1984 Hosting services are currently being brought back online",
-    "content": "Article URL: https://1984.hosting/\nComments URL: https://news.ycombinator.com/item?id=50679698\nPoints: 20\n# Comments: 4",
-    "sourceUrl": "https://1984.hosting/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 128,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "jvanderbot",
-    "authorAvatar": "",
-    "title": "Computer Disease (2020)",
-    "content": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\nComments URL: https://news.ycombinator.com/item?id=50679708\nPoints: 149\n# Comments: 53",
-    "sourceUrl": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 127,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "hashbig",
-    "authorAvatar": "",
-    "title": "The race is not inevitable",
-    "content": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable\nComments URL: https://news.ycombinator.com/item?id=50680085\nPoints: 138\n# Comments: 101",
-    "sourceUrl": "https://ryo.lu/journal/the-race-is-not-inevitable",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 126,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "BenPace",
-    "authorAvatar": "",
-    "title": "Patrick Collison you are wrong about street furniture!",
-    "content": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture\nComments URL: https://news.ycombinator.com/item?id=50680129\nPoints: 119\n# Comments: 94",
-    "sourceUrl": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 125,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "floitsch",
-    "authorAvatar": "",
-    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-    "content": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html\nComments URL: https://news.ycombinator.com/item?id=50680168\nPoints: 375\n# Comments: 91",
-    "sourceUrl": "https://cs.stanford.edu/~knuth/moratorium.html",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 124,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "dboreham",
-    "authorAvatar": "",
-    "title": "5.0 Earthquake West of LA",
-    "content": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\nComments URL: https://news.ycombinator.com/item?id=50680175\nPoints: 89\n# Comments: 35",
-    "sourceUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 123,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "firloop",
-    "authorAvatar": "",
-    "title": "\"This message has been on the screen for almost two hours now.\"",
-    "content": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/\nComments URL: https://news.ycombinator.com/item?id=50680841\nPoints: 13\n# Comments: 4",
-    "sourceUrl": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 122,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "gmays",
-    "authorAvatar": "",
-    "title": "Language Modeling Is Compression [pdf]",
-    "content": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\nComments URL: https://news.ycombinator.com/item?id=50681474\nPoints: 15\n# Comments: 2",
-    "sourceUrl": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-    "sourceName": "Hacker News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 121,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "tombakerbuilds",
-    "authorAvatar": "",
-    "title": "Gmail \"Send as\" ends January 2027",
-    "content": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nComments URL: https://news.ycombinator.com/item?id=50681509\nPoints: 103\n# Comments: 58",
-    "sourceUrl": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 120,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "eiiot",
-    "authorAvatar": "",
-    "title": "Show HN: I made a tiny live replica of SFO",
-    "content": "Hey all!\nFor the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.\nI welcome feedback, and hope you have fun exploring!!\nComments URL: https://news.ycombinator.com/item?id=50681616\nPoints: 44\n# Comments: 17",
-    "sourceUrl": "https://tinysfo.com/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 98,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX resupply mission to International Space Station set for Sunday; sonic boom on tap - Orlando Sentinel",
-    "content": "SpaceX resupply mission to International Space Station set for Sunday; sonic boom on tap  Orlando Sentinel",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUFBZ1JGSkNDVjNOVHBpZ2VaeFJ0Wi1LZ1BMQjU5cERpaGZJVUV1OW5NbmZ5MWJEek1zTVJqWGpWQ1EyNnkyVUV4TllSZkN2WXZGQTJENGJLQXIzUXBIOHhDZzRBUVloVHpFZm9peWlrd213cjlJMVJvTGRTdTBpZXpscmZPMWpRNGtOaXQ5RjRjVjVkTzVPRVRrRVluT0phdDQxa2Z5SmEyaEQ4ZHpxTmpiVkZ2bE9qX2U5bEMwWmFjWjVfdFNzekxmYw?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 91,
-    "timestamp": "21:27",
+    "id": 97,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -495,14 +735,14 @@
     "likes": 60
   },
   {
-    "id": 90,
-    "timestamp": "21:27",
+    "id": 95,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "How to track SpaceX's next rocket launch today at Vandenberg - Ventura County Star",
-    "content": "How to track SpaceX's next rocket launch today at Vandenberg  Ventura County Star",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaUdFN3p0X1RxZExUVC1wRF9LUW9tRXhPLU1DUWx1QUMzTTZ6aGx6OWdvU3VVbERHUEttOXRPZWxiZ0hJbVVMSGpiTnFFMUEzNE41bUtFOW05dThBODZMNWNMaFFYQVdrS2ZYX09qV2xWNTcyOF8xd0laUTVqNUNJVmVEWFZtVmVyQmIzcUJKdThqVXBpSXdha1hZcThZNnV1VDR5cGQtYXJEV0xvM2VxWEo0RXlUVkI1cDg2NTBaZ05MVk9LWHRKRVFKQk5YV3A1c3hQT0lxSG4?oc=5",
+    "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed - The Conversation",
+    "content": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed  The Conversation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQWd6a1MtRG9xY1l4YUZZd1NFT1B0bXlRR3dPeW9QS2xkdkpFZ2tXenl0enlDRllnRVBSSDZ3ZGpvaE9kNnhaV291cHVPU0VuQks1VGJQVnhCSmY3eUpCRkJXbVdlQnBQSVpUdWdzelpoLUZpWkdEUTZWVnM1ZVlpMUp1aFhGekZxZV8zWkg2eVpUQk85aVZHX3BXSGJfZ2QwMWRraXdXRmdiRGxBUkIxZHRERm1QTmhMbGJyTXFCcy1QVWl5TFRYSVZUbDdlMUx5TmRSQw?oc=5",
     "sourceName": "Google News",
     "tags": [
       "商业航天"
@@ -510,8 +750,38 @@
     "likes": 60
   },
   {
-    "id": 80,
-    "timestamp": "21:27",
+    "id": 94,
+    "timestamp": "21:29",
+    "date": "2026-11-28",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "SpaceX scrubs launch for U.S. Space Force’s data network - Spaceflight Now",
+    "content": "SpaceX scrubs launch for U.S. Space Force’s data network  Spaceflight Now",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdkRRY0w4aXdNS1BpSm9xc2xpOHMtcVpsd3Y2Ny1kSVlxN1dIRTRQQTVrLWZ0bjFPN3FvdFVld016NnN2T3Nud0lSTnhTT3gxNEYxQ0d1bUJSSnFFRERTZ04wSFktWXh0UGJxQXY1ZkdKdkVIU1B0djB6MWs3OHppdy1rd1k0NGVZakloWnlZV1FpSnFoX0llbG5jTHBhVlA4SHhpOTVtbGZTNUlNc1JoaXNJTTk?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 88,
+    "timestamp": "21:29",
+    "date": "2026-11-28",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Ukrainian troops scan the route with a laser, build a 3D map, and let AI take the wheel. Their ground robot covers almost 20 kilometers with no one steering - Euromaidan Press",
+    "content": "Ukrainian troops scan the route with a laser, build a 3D map, and let AI take the wheel. Their ground robot covers almost 20 kilometers with no one steering  Euromaidan Press",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxPc0xVdjlMeG8zdll6ZzFpV0M1anVNZTAxZU1MZHVpUEpwWjRWRkxmQ1lFZXhWU2M2MVZLak0wM0pDNmxPb3Zib0xmSmxnRTVkOUVzakd3X0d5VkUta2dzWGJPZGlpS3FkXzRVZVJ6eEZCdGdFY1lGLVBkb1JZdDZGb0Q1cm83UXNoSHc0NmZfYU01cXd2VFJWZW5wRnlDWFF4a0lPMlBQV3g3M3dfeEstYjlXOEJaVGhQQ2daa2pXUldCWU5PdTR6MUE1X2VSdHQxTDN2OF9tU01XWTU0b0Vma2FYWDJzR3JhaGNBcUxjbzhKcGpvUDlFWXhObjdQSXA5YkpsN3dkQ1FJaHBCNjY1V0pacWZ5dTNqZVJXR29B?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 79,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -525,68 +795,23 @@
     "likes": 60
   },
   {
-    "id": 79,
-    "timestamp": "21:27",
+    "id": 76,
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
-    "title": "AI teaches a 5-metric-ton construction loader to perform acrobatics - Tech Xplore",
-    "content": "AI teaches a 5-metric-ton construction loader to perform acrobatics  Tech Xplore",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CdkIyOWtBMlJzVGdRSFNKemVXTWpvc19VTnlLM1N5aFA0ck8wSVVZMFVFT0o1V3NGM2hYTFdYLVhjTXJzSXBnM1ZBYkN6M18ydTZRNlNjTDQ4Z2w1RDVOQVBtRnRmbmlSblNEdExScjF1VktMLTg4WjA3YjQ?oc=5",
+    "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It - The New York Times",
+    "content": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It  The New York Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 74,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
-    "content": "OpenAI counter-sues Apple over alleged theft of trade secrets  BBC",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 73,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term - Bloomberg",
-    "content": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term  Bloomberg",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 72,
-    "timestamp": "21:27",
-    "date": "2026-11-28",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Black Friday's hottest new shopper? Artificial intelligence. - Yahoo Finance",
-    "content": "Black Friday's hottest new shopper? Artificial intelligence.  Yahoo Finance",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSF9xTlpsVEZOZTRjbFRIblZDcS00WFloaENybG1kT3FsRkNSY3FlczM3aTRMTnB0T2NtX0cxZWlwU2tub3ZyYmNSOFFiODZZZ0FmSzZtWmt3RnNRSGlGcGViWmlSb0dPUkI5VEFkaDc2N1l2eGFmWmdYS0drUGg0dUZqcmszQ2NoamhpaDhDUkN6RFRrWXM1U2dDWV8xYkF0eV9reTBFUklTUG5ScFJaMERCajZzYVpSTlpXS29B?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "行业"
+      "商业航天"
     ],
     "likes": 60
   },
   {
     "id": 71,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-11-28",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -600,8 +825,8 @@
     "likes": 60
   },
   {
-    "id": 110,
-    "timestamp": "21:27",
+    "id": 112,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "Jackie Snow",
     "authorAvatar": "",
@@ -615,8 +840,8 @@
     "likes": 80
   },
   {
-    "id": 102,
-    "timestamp": "21:27",
+    "id": 103,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "Jessica Hamzelou",
     "authorAvatar": "",
@@ -630,8 +855,8 @@
     "likes": 80
   },
   {
-    "id": 101,
-    "timestamp": "21:27",
+    "id": 102,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "Amy Nordrum",
     "authorAvatar": "",
@@ -645,8 +870,8 @@
     "likes": 80
   },
   {
-    "id": 100,
-    "timestamp": "21:27",
+    "id": 101,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -660,8 +885,8 @@
     "likes": 80
   },
   {
-    "id": 130,
-    "timestamp": "21:27",
+    "id": 131,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "Joel Khalili",
     "authorAvatar": "",
@@ -676,28 +901,13 @@
     "likes": 70
   },
   {
-    "id": 169,
-    "timestamp": "21:27",
-    "date": "2026-11-27",
-    "author": "36氪",
-    "authorAvatar": "",
-    "title": "问界入局换电，已立项换电版问界M6｜36氪独家",
-    "content": "36氪从多位产业人士处了解到，高端自主品牌问界将入局换电，已经立项了换电版问界M6。另有接近问界的行业人士表示，赛力斯的初步想法是，依托宁德时代的换电体系开发换电车型，双方正在洽谈更具体的合作模式。\n问界是华为与赛力斯，依托鸿蒙智行模式打造的高端自主汽车品牌，也是鸿蒙智行品牌的销量支柱。如今它入局换电，可能产生多重影响。\n通过换电，问界M6的起售价将大幅下探，从而有望冲击更高销量。\n于宁德时代的换电业务主体——时代电服而言，换电版问界如果能大卖，将推动时代电服实现重要突破。\n过去，时代电服更多是面向网约车提供换电服务。今年以来，时代电服的合作方中多了奕境、赛豆等品牌，但这些品牌的定位偏向中低端市场。\n问界是第一个与时代电服合作的高端品牌。今年9月底，赛力斯与华为的合作关系升级后，赛力斯对问界产品和研发体系有了更多主导权。\n36氪从知情人士处了解到，问界可以不依托巨鲸电池，独立向宁德时代采购电池，这在某种程度上为问界换电车型的立项奠定了基础。\n入局换电，问界渴望销量增长\n押注换电路线，是问界寻找销量增长引擎的一种尝试。\n2026年汽车行业大盘萎缩，车企间的竞争更加激烈，即便是如问界这样的曾经的优等生，在今年亦感乏力。\n根据赛力斯产销快报，2025年全年，问界品牌累计交付超40万台新车，而今年前10个月，问界品牌的累计交付量约为24.93万辆。\n问界长期盘踞的40万元以上高端市场，正涌入蔚来ES9、三代蔚来ES8、全新理想L9等有力竞品。今年4月，问界推出问界M6杀入20万元级的中端市场，但其效果不及预期。\n为了提振问界M6的销量，赛力斯与华为采取了一系列降本举措。其中最主要的一项，就是引入动力电池二供。36氪此前曾报道过，同样电量的磷酸铁锂电池包，中创新航、国轩高科和欣旺达对鸿蒙智行的报价，“比宁德时代低了3%-10%左右”。\n因此，采用二线电池厂的问界M6 Max纯电后驱81度、Max+纯电后驱81度两个车型版本，起售价分别降至22.98万元和24.98万元，而今年4月发布的、搭载宁德时代电池的问界M6起售价为25.98万元。也就是说，引入二供后，问界M6的起售价比小米YU7低了数千元，比理想i6低了约2万元。\n但这依然未能有效刺激销量。11月24日，也就是问界M6上市近7个月时，赛力斯副总裁康波在社交媒体平台公开称，问界M6上市累计交付突破7万台。也就是说，平均每个月交付量约为1万台。而它的竞品理想i6，曾连续数月交付超过2万台。\n而加入换电，进一步拉低车型售价，不仅是问界，也是其他车企想要破局的举措。\n在某种程度上，全新ES8乃至蔚来公司在今年的销量势能，正是得益于提早布局换电，从而将购车门槛降低了约10万元。而问界M6如果推出换电版本，不仅整车起售价能进一步下探至15万元左右，用户的补能体验也有望提升。据问界官方披露，在常温下，问界M6的电量从30%充到80%，需要15分钟。而换电版问界M6，则有望将补能时间缩短至宁德时代所说的99秒\n有行业人士告诉36氪，去年全新ES8热销之时，其他一些定位高端市场的新能源品牌，都曾讨论过做换电的可行性。如今问界决定入局换电，无论对其自身，还是对合作伙伴宁德时代、乃至整个行业，都有着较为关键的意义。\n宁德时代，推广换电、向服务转型\n于宁德时代而言，推广换电、建立与车企的生态黏性，是它正着重布局的大棋。而问界，这一公认的高端品牌入局换电，可在相当程度上起到示范效应。\n在极致的竞争和成本压力下，车企越来越强调对动力电池技术和成本的掌控。于是，理想在今年9月宣布，在全系车型上搭载自研的连山电池，小米自研的龙甲电池也已上车澎程品牌车型，鸿蒙智行则依托巨鲸电池的标准体系，引入欣旺达、国轩高科、中创新航等多家二线动力电池厂。\n多元电池采购、自研电池上车，叠加宁德时代激进的商务策略，这些都使车企与宁德时代的合作关系日益复杂。\n在这样的背景下，通过换电定义车企的动力电池和底盘，同时将卖电池这项一锤子买卖，升级为卖电池+换电这一更为长期的服务性合作，是宁德时代保住市场份额的重要策略。\n为了推广换电，宁德时代可谓不惜财力。\n2022年，宁德时代发布巧克力换电品牌，截至2025年底，企业累计建成超1000座巧克力换电站。\n而截至今年年6月底，巧克力换电站数量已达到2000座。也就是说，在半年内，宁德时代新建了约1000座巧克力换电站。\n宁德时代的计划是，到今年年底，在全国140多座城市累计建设超3000座换电站。如果这一目标达成，意味着宁德时代在今年一年内铺设的换电站数量，超过了过去数年的总和。\n除了加速建站，宁德时代还围绕换电业务做了新的人事任命。\n36氪上个月报道过，宁德时代换电业务负责人杨峻将接替韩伟，兼任市场体系联席总裁。而杨峻不仅是宁德时代换电业务总经理，也是宁德时代旗下分别主攻乘用车、商用车换电",
-    "sourceUrl": "https://36kr.com/p/4087730299894153?f=rss",
-    "sourceName": "36氪",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 168,
-    "timestamp": "21:27",
+    "id": 170,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "36氪",
     "authorAvatar": "",
     "title": "中泰聚能CTO彭小舟：一台机器人，两班倒价值 | 36氪 2026WISE商业之王大会",
-    "content": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。\n这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。\n接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。\n\n\n演讲者：中泰聚能CTO  彭小舟\n现场的各位嘉宾，还有线上的朋友们，大家下午好！我来自北京中泰聚能。我们公司是源于能源还有仓储场景的巡检，但这两年来，我们在探索的物理场景、真实场景的价值实现上，做了很多有价值的探索。\n今天我分享的主题就是一台机器人，两班倒的价值：我们从电力运维到文商旅场景，机器人是怎么做的，如何做到运维跟运营双模式结合。\n在分享之前，我想跟大家提一个灵魂的问题：我们现在的机器人很多在比拼极限性能和数据，并且更多是聚焦在工业化产线的场景，尤其是人形机器人，还有四足的、轮足的机器人。但是把目光投向文商旅线下实体空间，比如今天展会这种人流密集的场景，我们的机器人到底应该是什么？是一台展览跟打卡互动的机器，还是真正能够持续产生效益、解决客户痛点的生产工具？\n接下来我的分享分为四个部分：第一，行业目前的特点；第二，我们的解决方案，以及为什么我们源于电力级的技术底座来文商旅的现场；第三，目前落地的一些真实案例分享；第四，客户价值和未来方向。\n首先，作为文商旅的场景，大家都很熟悉，目前主要面临的是实体运维跟运营两套体系���间的双重挑战。\n运维端，大型场馆，比如我们今天所在的园区空间、商场、酒店，在建筑物的内部，机房、设备，各种消防点都很分散，夜间人工巡检成本很高，漏检多，隐患很难提前发现。\n前端运营端，目前大家知道红利见顶，获客成本攀升，传统营销审美疲劳。如何降低成本，如何有一个自带传播属性、并且能留住客流的新载体——今年人形机器人显然是作为一个科技的明星出现的。\n但怎么运营？行业目前最大的一个困境，就是两个部门、两套预算、两套设备，各干各的。硬件的大部分时间闲置，投入高、利用率低。就目前来讲，机器人尤其是人形机器人走入实体场景，这是我们面对的共性问题。\n我们的解决方案，就是差异化解法：合二为一，同一台机器人日间运营、夜间运维，按时间自动切换双模式。白天机器人作为互动空间的载体，承担游客导览、打卡、引流、活动播放功能；到了夜间，会自动切换到巡检模式，完成红外测温、缺陷识别、消防排查，实现7x24小时无人化巡检。所以我们方案的本质，就是一台硬件、两套业务独立运行，并且由一台人形机器人来完成市场部门与工程部门的双KPI——这就是我们所说的一台机器人，两班倒价值。\n说到这里，我也被很多业内朋友问，我们的底座从哪里来。底座是源于电网严苛的实践，我们跟电科院在联合研发相应的产品，目前积累了多项的专利与知识产权，已经在电力场景的巡检取得了批量化的认证。包括现在我们参加南方电网的具身智能的比赛，我们也作为唯一双足的人形机器人，在决赛现场做相应的训练，解决实际的操作问题。\n在这个基础上，我们抽取出了五层。做技术的朋友们可能不陌生，我们的特点：第一，通用移动本体，对于场内复杂环境，机器人可以适应坡度，包括不是很高的楼梯，以及跟电梯的联动、地毯的环境，都可以正常运行；第二，多传感器融合，有红外热成像加高清视觉，可以做测温和环境感知。\n第三，工业级AI识别模型，我们针对文商旅做了小模型，对于现场环境需要处理的各种情况做相应的处理，并且我们的机器人不需要遥控器——今年年初，当时在跟大悦城包括几个商场部署的时候，需要两个人甚至多个人测试一台机器，现在的场景就是我们的机器人可以完全自主地来完成这个功能；第四，我们搭建了开放式的数据能力，因为说到产生生产力，如何跟现在客户的智慧商业系统、智慧物业系统来对接，这个我们做了相应的数据层的整理；第五层，全场景合规体系——刚才说到电梯里面机器人怎么去避让的问题，我们机器人在与多人的场景，怎么样能够保障人机安全，做了专业的优化。\n所以我们的主旨，就是用电力级的硬核安全底座，来托举文商旅柔性的商业空间。\n我跟大家分享几个我们这两年的实际案例。\n首先是大家都不陌生的商场环境。在商场里面我们经常能看到自动扫地的机器人，也能看到人形来活跃气氛的机器人。我们的机器人不仅仅白天来做导览商户、播报活动、自动传播流量的功能，到夜间的话，机器人可以自动切换到巡检模式，走进商场的机房、配电房，以及相应的消防点，做隐患",
+    "content": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。\n这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。\n接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。\n\n\n演讲者：中泰聚能CTO  彭小舟\n现场的各位嘉宾，还有线上的朋友们，大家下午好！我来自北京中泰聚能。我们公司是源于能源还有仓储场景的巡检，但这两年来，我们在探索的物理场景、真实场景的价值实现上，做了很多有价值的探索。\n今天我分享的主题就是一台机器人，两班倒的价值：我们从电力运维到文商旅场景，机器人是怎么做的，如何做到运维跟运营双模式结合。\n在分享之前，我想跟大家提一个灵魂的问题：我们现在的机器人很多在比拼极限性能和数据，并且更多是聚焦在工业化产线的场景，尤其是人形机器人，还有四足的、轮足的机器人。但是把目光投向文商旅线下实体空间，比如今天展会这种人流密集的场景，我们的机器人到底应该是什么？是一台展览跟打卡互动的机器，还是真正能够持续产生效益、解决客户痛点的生产工具？\n接下来我的分享分为四个部分：第一，行业目前的特点；第二，我们的解决方案，以及为什么我们源于电力级的技术底座来文商旅的现场；第三，目前落地的一些真实案例分享；第四，客户价值和未来方向。\n首先，作为文商旅的场景，大家都很熟悉，目前主要面临的是实体运维跟运营两套体系之间的双重挑战。\n运维端，大型场馆，比如我们今天所在的园区空间、商场、酒店，在建筑物的内部，机房、设备，各种消防点都很分散，夜间人工巡检成本很高，漏检多，隐患很难提前发现。\n前端运营端，目前大家知道红利见顶，获客成本攀升，传统营销审美疲劳。如何降低成本，如何有一个自带传播属性、并且能留住客流的新载体——今年人形机器人显然是作为一个科技的明星出现的。\n但怎么运营？行业目前最大的一个困境，就是两个部门、两套预算、两套设备，各干各的。硬件的大部分时间闲置，投入高、利用率低。就目前来讲，机器人尤其是人形机器人走入实体场景，这是我们面对的共性问题。\n我们的解决方案，就是差异化解法：合二为一，同一台机器人日间运营、夜间运维，按时间自动切换双模式。白天机器人作为互动空间的载体，承担游客导览、打卡、引流、活动播放功能；到了夜间，会自动切换到巡检模式，完成红外测温、缺陷识别、消防排查，实现7x24小时无人化巡检。所以我们方案的本质，就是一台硬件、两套业务独立运行，并且由一台人形机器人来完成市场部门与工程部门的双KPI——这就是我们所说的一台机器人，两班倒价值。\n说到这里，我也被很多业内朋友问，我们的底座从哪里来。底座是源于电网严苛的实践，我们跟电科院在联合研发相应的产品，目前积累了多项的专利与知识产权，已经在电力场景的巡检取得了批量化的认证。包括现在我们参加南方电网的具身智能的比赛，我们也作为唯一双足的人形机器人，在决赛现场做相应的训练，解决实际的操作问题。\n在这个基础上，我们抽取出了五层。做技术的朋友们可能不陌生，我们的特点：第一，通用移动本体，对于场内复杂环境，机器人可以适应坡度，包括不是很高的楼梯，以及跟电梯的联动、地毯的环境，都可以正常运行；第二，多传感器融合，有红外热成像加高清视觉，可以做测温和环境感知。\n第三，工业级AI识别模型，我们针对文商旅做了小模型，对于现场环境需要处理的各种情况做相应的处理，并且我们的机器人不需要遥控器——今年年初，当时在跟大悦城包括几个商场部署的时候，需要两个人甚至多个人测试一台机器，现在的场景就是我们的机器人可以完全自主地来完成这个功能；第四，我们搭建了开放式的数据能力，因为说到产生生产力，如何跟现在客户的智慧商业系统、智慧物业系统来对接，这个我们做了相应的数据层的整理；第五层，全场景合规体系——刚才说到电梯里面机器人怎么去避让的问题，我们机器人在与多人的场景，怎么样能够保障人机安全，做了专业的优化。\n所以我们的主旨，就是用电力级的硬核安全底座，来托举文商旅柔性的商业空间。\n我跟大家分享几个我们这两年的实际案例。\n首先是大家都不陌生的商场环境。在商场里面我们经常能看到自动扫地的机器人，也能看到人形来活跃气氛的机器人。我们的机器人不仅仅白天来做导览商户、播报活动、自动传播流量的功能，到夜间的话，机器人可以自动切换到巡检模式，走进商场的机房、配电房，以及相应的消防点，做隐患识别",
     "sourceUrl": "https://36kr.com/p/4087739263072896?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -706,8 +916,8 @@
     "likes": 65
   },
   {
-    "id": 167,
-    "timestamp": "21:27",
+    "id": 169,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "36氪",
     "authorAvatar": "",
@@ -721,8 +931,8 @@
     "likes": 65
   },
   {
-    "id": 159,
-    "timestamp": "21:27",
+    "id": 160,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "陈世琛",
     "authorAvatar": "",
@@ -736,8 +946,8 @@
     "likes": 65
   },
   {
-    "id": 158,
-    "timestamp": "21:27",
+    "id": 159,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "陈世琛",
     "authorAvatar": "",
@@ -751,8 +961,8 @@
     "likes": 65
   },
   {
-    "id": 157,
-    "timestamp": "21:27",
+    "id": 158,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "陈世琛",
     "authorAvatar": "",
@@ -766,8 +976,8 @@
     "likes": 65
   },
   {
-    "id": 156,
-    "timestamp": "21:27",
+    "id": 157,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "陈世琛",
     "authorAvatar": "",
@@ -781,8 +991,8 @@
     "likes": 65
   },
   {
-    "id": 155,
-    "timestamp": "21:27",
+    "id": 156,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "刘学文",
     "authorAvatar": "",
@@ -796,8 +1006,8 @@
     "likes": 65
   },
   {
-    "id": 154,
-    "timestamp": "21:27",
+    "id": 155,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "李华",
     "authorAvatar": "",
@@ -811,44 +1021,14 @@
     "likes": 65
   },
   {
-    "id": 99,
-    "timestamp": "21:27",
-    "date": "2026-11-27",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video) - Space",
-    "content": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video)  Space",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNl94QTRhUnFtOHp6R1c1S0xTQ1dqb0twNjVKMFRqRWYzVUZvaXAyQVh6Z0xfWXc3QTFOUUNKZ3pOcHdmS1B3WUhWVEZoXzd3TGNKQUhhaDVpMnJnbEVUaGNTU3pIMUJ4T3pQYjVySU1aLTkycE9jbjBqYVlLQ1ZfT0ZFWDV4OHV2MGstdElEQ2VKRnVyd0RWdUw4VThjekh4a3daN3ZOQllJVFVQOXBRRUZqQ0pOZzYtdWduc3dyX0hOZjVjQnp5dmpIVDdsYWloOVNuc1FhZ1dQc01uOWNmUg?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 92,
-    "timestamp": "21:27",
-    "date": "2026-11-27",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX to launch classified satellites after Thanksgiving in California - Ventura County Star",
-    "content": "SpaceX to launch classified satellites after Thanksgiving in California  Ventura County Star",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW8xaVA0bDNvaTJaS2UzRU9WUlBySUNnT0pCM0ZNZ0Ftd0VoVm5lVHJoNVl2dkdFc3E5VTZ4dHVFSXlfM1ZQZjZrdHgyaXFxamlpNmFTcFpYRi1KcDNEQWhBbUlZenBDN1FDNVRwTEduRC04SElZSUVGMW9lcXhEdkVhTXNyQVc2Si1UOUJFd1Y0aFFPSHZ3RU5wZjh0WkprQ2l4SmVrTHZHR1RwYVhCWnlGeWZnS2dLQ0ZzQmhTcVo?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
     "id": 89,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "Volvo tests humanoid robots at Belgium plant ahead of 2027 rollout - Interesting Engineering",
-    "content": "Volvo tests humanoid robots at Belgium plant ahead of 2027 rollout  Interesting Engineering",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNi1NQzhlT0lqZ1ZFZHhYRFd3bmZRQ1UxS0tFNmRxQ19pU1UzTEpiR1ZFTW81cGU4U0Y5Q3JVc1lKLXdsd0Y0Mk1XY1Y4RWdvazJuc0o2RWxFT1Z1YXZySHA4YjdFamRTMGpoeEhCTXB5dDlPTzNJbFkwd3JDaENlbFlwaEEzMnR0cm5nOHV1eDFfX3BZVFczbHN4d0gzZFNIRGdmdXNqaUtjT3dtYU12MW5LN1l2UG1BNFRGRzUzV3Y3THRn?oc=5",
+    "title": "Robots roam Singapore's urban AI testing ground - Japan Today",
+    "content": "Robots roam Singapore's urban AI testing ground  Japan Today",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1FrcTRRTHRieVhrOHN6RUMtSFhkMzB2MTljRWlDdEIyaGFoWEtMS1U2anRCdTZ5X0w2VF9IaHBDdFNvTU9veE5MZWdLTzNIZ3BCdGlXYXQySk9qWnB1SVNaLVRfNkhLNXJiRkhNZ2lZMjBlWWl4N2ZxNFBZMFJpMDV4RmVTblhMcEZVTg?oc=5",
     "sourceName": "Google News",
     "tags": [
       "机器人"
@@ -856,14 +1036,14 @@
     "likes": 60
   },
   {
-    "id": 85,
-    "timestamp": "21:27",
+    "id": 84,
+    "timestamp": "21:29",
     "date": "2026-11-27",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "45 humanoid robots process up to 1,200 parcels an hour in postal logistics trial - Interesting Engineering",
-    "content": "45 humanoid robots process up to 1,200 parcels an hour in postal logistics trial  Interesting Engineering",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmFlYXBMUnNxX1ZycThnWkxpXzJnMlBaWHpmc0UtTTEzS3pPU1AzUXQ3SklPOEJRNWx5MThhUWxxZDF1SHB2MFRzRTZLeXpmY2thWWN1ODdNUmlmM1V3bUNNTDlVY0N5Tldja2JoVWwzS2EtSzFWblFkSUt1NkozSEtUeGVPMWFubWVN?oc=5",
+    "title": "2026 in photos: AI, robots and new technology - Reuters",
+    "content": "2026 in photos: AI, robots and new technology  Reuters",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjE5WDFpRW9HTXZvS0dTbF9MTjBwQXh0VUVGcUEzeTc3QllSWm9tMUVvWHl4Tl9veFhhamxPUXVWbzhnRTdpTFRhOTRyNFh6Y3pXcXloN3lHNlZaemNhQ2kyVnZkR3U0LUVuSklGNDN3b0tVMEloSEY1N2dwWFhlMnFpRkpudTJNMjJz?oc=5",
     "sourceName": "Google News",
     "tags": [
       "机器人"
@@ -871,25 +1051,10 @@
     "likes": 60
   },
   {
-    "id": 77,
-    "timestamp": "21:27",
+    "id": 83,
+    "timestamp": "21:29",
     "date": "2026-11-27",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Exploring an AI reboot and the ethics that surround it - PBS",
-    "content": "Exploring an AI reboot and the ethics that surround it  PBS",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzUyQkxTczhwaDhBYmhYaFhuNHhLUktJTGNRMS1XTDdGLXR0aWl5Z0RxTHRKcUJ0NURTSXJCZXNIMXhwSDB1NHhJeEEzR1pIMUxUR1VseXRwVlhxekhBNHB2bmRTa0ZGWGZtYWUyQ1pJLVpFLUxaNzJHaHg0UnBWWW9zeXFUMDVCRkFEbDJfY3NjQQ?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "行业"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 76,
-    "timestamp": "21:27",
-    "date": "2026-11-27",
-    "author": "\"artificial intelligence\" - Google News",
+    "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
     "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War - The New York Times",
     "content": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War  The New York Times",
@@ -901,23 +1066,8 @@
     "likes": 60
   },
   {
-    "id": 75,
-    "timestamp": "21:27",
-    "date": "2026-11-27",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products - AP News",
-    "content": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products  AP News",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX28yVGlpUUl3UEpZMGJaTDRFbXBWR09uX1diWWotVXFuQ2JOTDlZRVVCUXRtN3FyUUNzczI2SG9sTXZXanlELUZfYU1YTHZ3enQ1NUoyUGU4NmwzNzJYV3l5ZjM0cHF0NHlhMDl2R3gwaWROaHREY3Zrd3BBd2hHd202WnFqWTJwSF9pSThfUk5wRV9TQkdBVC1zc09hbHh6M1BVVHJ5MUdmc2JzQmJ2YUJLaEkzSGJXNHc?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 111,
-    "timestamp": "21:27",
+    "id": 113,
+    "timestamp": "21:29",
     "date": "2026-11-26",
     "author": "Stephen Cass",
     "authorAvatar": "",
@@ -932,8 +1082,8 @@
     "likes": 80
   },
   {
-    "id": 104,
-    "timestamp": "21:27",
+    "id": 105,
+    "timestamp": "21:29",
     "date": "2026-11-26",
     "author": "Jessica Hamzelou",
     "authorAvatar": "",
@@ -947,8 +1097,8 @@
     "likes": 80
   },
   {
-    "id": 103,
-    "timestamp": "21:27",
+    "id": 104,
+    "timestamp": "21:29",
     "date": "2026-11-26",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -962,8 +1112,8 @@
     "likes": 80
   },
   {
-    "id": 131,
-    "timestamp": "21:27",
+    "id": 132,
+    "timestamp": "21:29",
     "date": "2026-11-26",
     "author": "Isabella Ward",
     "authorAvatar": "",
@@ -977,98 +1127,8 @@
     "likes": 70
   },
   {
-    "id": 88,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Xpeng Says Its Humanoid Robot Will Cost the Same as an EV - Bloomberg.com",
-    "content": "Xpeng Says Its Humanoid Robot Will Cost the Same as an EV  Bloomberg.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmZTTk1adlJuZ2Z4cWtfeUxQNUdqLTRYeGtWdkpRb1ZmYmxxWVJqS2QtSy02ckpxZDAtODZwckFrZ2tTRTh2cTJnS0NQbXVXQ0p2ZnBPVDZPazhKODdKUVNZT3BzNlRWZmVsRDNMMVFOeENULUkzQkFjM3VKZ2gzUVBCYzhMLXVUdWVJS05jekNFdHR3UC1Qb2NRR1p1OFJ0Q2NzTjJES193UzJo?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 87,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Robots will have a staggering economic impact - The Economist",
-    "content": "Robots will have a staggering economic impact  The Economist",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXVGRjE5dERHSklyWnlwcGlXQzhHMHp4aUFrWlE2UFE2OTBrczh1WlE4b1pzRUdjVngyeTZEc3FYVXV3eVBsSF9VRW8yVG5rNm9QZlN6Zk44ZTFTMU1mV3hLaTR5WGszcGM4Q0YteTdWNWhuLTJSM1FSYUI2YVdlZGlJVmpJOWV3YVRteTZuZHhJUGZT?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 86,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Humanoid robots meet factory reality on Toyota's home turf - Nikkei Asia",
-    "content": "Humanoid robots meet factory reality on Toyota's home turf  Nikkei Asia",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkNydHYzUGtQY1NiNDZ3OVpxblkyNlZGRU5fUFAzUy1neDRZdk5Lc0J6LXloMVFSVXN6ZG4wbzFHTy1KanFVcXdWOTVYQWZjVVhQU0tLRVFSaHVnWGhUU2lScWdaam1paHB6cGdaSWZTZjgtbXVFRnRJZXdISzRhUGJJNEtNU3NfcVRUdzlWc2ZrWWJrMnpubjY2cTRadkxWOTJBMHBB?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 84,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Your Move, Tesla: Xpeng Puts Humanoids, Cars, Drones On A Single AI Brain - Forbes",
-    "content": "Your Move, Tesla: Xpeng Puts Humanoids, Cars, Drones On A Single AI Brain  Forbes",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSERJX1JSTFVTX3lWWkJRUkhEZXNzbHhaNTNFLXNGVUZwQUE3NnA3cWZPenBKQ2o2WG1jalFmWVNlTFFrUmlZRmlUQmxJelBVaU9tSHliUFF2bllXSFNKYUgxWFJSZWFZRUNRcWpsdnQ0TGtpWDE3aVplZ1FlVTNiUEVmRV9NOE52czNDRHNOeVRibXkwbTRsczdTaDk3YjJPRDRLc3diMk1zUE43X0xQZWxQa3pPNHBJSE5GMmRucUI?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 83,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says - CNBC",
-    "content": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says  CNBC",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1BINks3MVZUQ1BqeGk5azVmcm9QaFpCY001LVlOVVpvRW1SdG9xNlBENG5hLXFRamhpS0o0anNBZWU5ZzJaR2k5b0JFc2FRQ3djY3A2LTlaOW5sSFhWdGEzdHRyQzg0S2h2aVJMNWlzZE40UUp4RV9yTzN0RmdoaFpQVnJBRHZDOVNLadIBkgFBVV95cUxObzFMRk80QVkxUUIxdDFGSXdab01lX2xZTjhab0pRUXpzbTA3XzNJQXhYVjdJZVhIQU01a3lJNjdVeFcwTko1MC1Cak43aEtZakI3bVpOVjB5Q2JqTXVQRGo4NmtYX3QzVGNDczJHT09lRC16R0dOTTNUUDRWUGl2LVhZeHNtVHppemJlNjJuWVd6UQ?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 82,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots - Bloomberg.com",
-    "content": "From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots  Bloomberg.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUx0VnQtMktySjRnREJFSjhwSjl0Mk9kNXVFQ1FqV1hwZmM5WUJwdmNITDZpaHU1WER2akJ3b1FWbVRtSnpqQTU0MGRpQWNYMTl0aW54YlpQdl9NcVEzR19Fc1cxLXlQamJ6VFBzNVY2Mnozd29JRDQwX1pna25XREFMa25YSHNyTHNVVjlBZk5IcUd3LUo4dnRRWlVIcXNnOEpONzc3dlBzdlBSTWZGcA?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
     "id": 81,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-11-26",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1082,23 +1142,8 @@
     "likes": 60
   },
   {
-    "id": 78,
-    "timestamp": "21:27",
-    "date": "2026-11-26",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It. - The Motley Fool",
-    "content": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.  The Motley Fool",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "行业"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 107,
-    "timestamp": "21:27",
+    "id": 108,
+    "timestamp": "21:29",
     "date": "2026-11-25",
     "author": "Matthew King",
     "authorAvatar": "",
@@ -1112,8 +1157,8 @@
     "likes": 80
   },
   {
-    "id": 106,
-    "timestamp": "21:27",
+    "id": 107,
+    "timestamp": "21:29",
     "date": "2026-11-25",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -1127,8 +1172,8 @@
     "likes": 80
   },
   {
-    "id": 105,
-    "timestamp": "21:27",
+    "id": 106,
+    "timestamp": "21:29",
     "date": "2026-11-25",
     "author": "Casey Crownhart",
     "authorAvatar": "",
@@ -1142,8 +1187,8 @@
     "likes": 80
   },
   {
-    "id": 132,
-    "timestamp": "21:27",
+    "id": 133,
+    "timestamp": "21:29",
     "date": "2026-11-25",
     "author": "Aarian Marshall",
     "authorAvatar": "",
@@ -1157,8 +1202,8 @@
     "likes": 70
   },
   {
-    "id": 112,
-    "timestamp": "21:27",
+    "id": 114,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Kathy Pretz",
     "authorAvatar": "",
@@ -1175,8 +1220,8 @@
     "likes": 80
   },
   {
-    "id": 109,
-    "timestamp": "21:27",
+    "id": 110,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Casey Crownhart",
     "authorAvatar": "",
@@ -1190,8 +1235,8 @@
     "likes": 80
   },
   {
-    "id": 108,
-    "timestamp": "21:27",
+    "id": 109,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -1205,8 +1250,8 @@
     "likes": 80
   },
   {
-    "id": 137,
-    "timestamp": "21:27",
+    "id": 138,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Isabella Ward",
     "authorAvatar": "",
@@ -1220,8 +1265,8 @@
     "likes": 70
   },
   {
-    "id": 136,
-    "timestamp": "21:27",
+    "id": 137,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Elana Klein",
     "authorAvatar": "",
@@ -1235,8 +1280,8 @@
     "likes": 70
   },
   {
-    "id": 135,
-    "timestamp": "21:27",
+    "id": 136,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Will Knight",
     "authorAvatar": "",
@@ -1251,8 +1296,8 @@
     "likes": 70
   },
   {
-    "id": 134,
-    "timestamp": "21:27",
+    "id": 135,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Paresh Dave",
     "authorAvatar": "",
@@ -1266,8 +1311,8 @@
     "likes": 70
   },
   {
-    "id": 133,
-    "timestamp": "21:27",
+    "id": 134,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "Dell Cameron",
     "authorAvatar": "",
@@ -1281,8 +1326,8 @@
     "likes": 70
   },
   {
-    "id": 93,
-    "timestamp": "21:27",
+    "id": 100,
+    "timestamp": "21:29",
     "date": "2026-11-24",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -1296,8 +1341,8 @@
     "likes": 60
   },
   {
-    "id": 113,
-    "timestamp": "21:27",
+    "id": 115,
+    "timestamp": "21:29",
     "date": "2026-11-23",
     "author": "Rohde & Schwarz",
     "authorAvatar": "",
@@ -1311,8 +1356,8 @@
     "likes": 80
   },
   {
-    "id": 139,
-    "timestamp": "21:27",
+    "id": 140,
+    "timestamp": "21:29",
     "date": "2026-11-23",
     "author": "Caroline Haskins",
     "authorAvatar": "",
@@ -1326,8 +1371,8 @@
     "likes": 70
   },
   {
-    "id": 138,
-    "timestamp": "21:27",
+    "id": 139,
+    "timestamp": "21:29",
     "date": "2026-11-23",
     "author": "Kate Taylor",
     "authorAvatar": "",
@@ -1341,8 +1386,8 @@
     "likes": 70
   },
   {
-    "id": 114,
-    "timestamp": "21:27",
+    "id": 116,
+    "timestamp": "21:29",
     "date": "2026-11-20",
     "author": "Hany Farid",
     "authorAvatar": "",
@@ -1356,8 +1401,8 @@
     "likes": 80
   },
   {
-    "id": 116,
-    "timestamp": "21:27",
+    "id": 118,
+    "timestamp": "21:29",
     "date": "2026-11-19",
     "author": "Cal Newport",
     "authorAvatar": "",
@@ -1375,8 +1420,8 @@
     "likes": 80
   },
   {
-    "id": 115,
-    "timestamp": "21:27",
+    "id": 117,
+    "timestamp": "21:29",
     "date": "2026-11-19",
     "author": "Willie D. Jones",
     "authorAvatar": "",
@@ -1393,23 +1438,8 @@
     "likes": 80
   },
   {
-    "id": 94,
-    "timestamp": "21:27",
-    "date": "2026-11-19",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX launches satellites for the U.S. Space Force’s data network constellation - Spaceflight Now",
-    "content": "SpaceX launches satellites for the U.S. Space Force’s data network constellation  Spaceflight Now",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbktEejlaa2VQdktxTDNTN3dYWld4QW5vMjhpMWFJZ1N6WGRLM3RteUFUTllWVXRNVENlXzF5TWhTbEdiWHhpNUxUUGYzX3NZbWpVbFJPOEtiU2ZhS0FmdTQ1ejZtOG4tTDJKWkk5bHhvMWhBRHVuNzRFTm9US1JVYlBLWUFoMXFGcWpwN1RnNzlPbWNDeUUxSlVmdEw1TXpGSDl6ZDVVT1daaHgtQmFDOHRQZ24?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 117,
-    "timestamp": "21:27",
+    "id": 119,
+    "timestamp": "21:29",
     "date": "2026-11-18",
     "author": "Brian Jenney",
     "authorAvatar": "",
@@ -1423,26 +1453,8 @@
     "likes": 80
   },
   {
-    "id": 119,
-    "timestamp": "21:27",
-    "date": "2026-11-17",
-    "author": "Dina Genkina",
-    "authorAvatar": "",
-    "title": "AI Is Giving Optical Computing Another Shot",
-    "content": "The idea of computing with light has been around for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing has emerged as a fast-growing industry: Market valuation of companies in this sector now totals US $2.22 billion, up from $0.4 billion in 2022. One projection suggests that the market will continue to grow exponentially in the coming years.\n\nThe reason for this sudden surge will surprise no one: AI. In particular, AI inference—the process of using AI models to respond to user queries—has driven much of the construction of huge, power-hungry data centers, and relatively energy-efficient optical systems are seen as a potential way forward.\n“Most of the interest in [photonics] is driven by the fact that AI inference has literally become limited by power, and in a rather striking manner,” says Peter McMahon, associate professor of applied and engineering physics at Cornell University, in Ithaca, N.Y., who has researched optical computing for over a decade.\nOptics, at least on paper, carries the promise of doing the same math as today’s GPUs at a drastically lower level of power. Switching from electronics to optics would be a pretty radical solution. Nevertheless, like mushrooms after a rainstorm, optical-computing startups are popping up in the United States, China, Germany, and Israel. And while competing against such GPU makers as Nvidia is an ambitious goal, the investment in optical computing has spurred development of complementary approaches, such as designing alternative AI algorithms, taking on scientific computing, and enhancing in-network computing.\n Optalysys, based in England, is inserting optical-computing elements into the networking path, where data centers already use light. The company’s basic on-chip optical element, shown in the inset, is a Fourier transform calculator.Optalysys\n“I think it would be good for the technology if many of these companies made a good run at",
-    "sourceUrl": "https://spectrum.ieee.org/optical-computing-ai",
-    "sourceName": "IEEE Spectrum",
-    "tags": [
-      "商业航天",
-      "模型",
-      "行业",
-      "Agent"
-    ],
-    "likes": 80
-  },
-  {
-    "id": 118,
-    "timestamp": "21:27",
+    "id": 120,
+    "timestamp": "21:29",
     "date": "2026-11-17",
     "author": "Kathy Pretz",
     "authorAvatar": "",
@@ -1460,14 +1472,14 @@
     "likes": 80
   },
   {
-    "id": 95,
-    "timestamp": "21:27",
+    "id": 98,
+    "timestamp": "21:29",
     "date": "2026-11-15",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "ULA's Vulcan Centaur rocket fails during return-to-flight launch, 40 Amazon satellites lost (video) - Space",
-    "content": "ULA's Vulcan Centaur rocket fails during return-to-flight launch, 40 Amazon satellites lost (video)  Space",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPazU1Wk1ibHhlaFhlLTE1WEQ4TXItRFN5Si1JWmdMRk9mSVZuVjdiSlc4cnlqUHY4Tk5KZl9WRDg0ZGh5ZlZIVUxUUkhIVGVYV2VGdDJ2LXZCRERIT09UMldTdU1hZkFSamRpVC1handfdjZTdHFkOThkdlliLVR4X0pIc2ljaTQ0UUoySXRqdElZTC1LZmxyS1J5bUpPX3lGTWR6ejVNZWJlODBDSjc4c2ZxaEJzMy1YVVBMZUl3Q09qWnM3RExaVEdoTGo?oc=5",
+    "title": "Live updates from unsuccessful ULA Vulcan launch from Cape Canaveral - Florida Today",
+    "content": "Live updates from unsuccessful ULA Vulcan launch from Cape Canaveral  Florida Today",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQTN6aUIzbzA4WUlWb1dMT3ExOTl1VXlNSm9aU0E0MUYyRXgtTmRnVkJjQWxQOGpuQ19wNnZwbjB2NU9ScTN2Q1BuVV9LX3hDMDkzeVVNNHRHWXlJS2NRc1BKWG9ZVG5qcGJGbGJyVFNybUNfWVNpcXFVVXhkd3Q5YTJRb1Q3R1BYbW1wNVZTWDBiUmM2ekJyYjNyLTNZN2RPMjZMcnBvR3VuVlhOOXdPallZdmhnWXhKMDducUJQZDVnMGNsb0lTLWpmYkpRNHJtcGstLUlZdUtuV3UzTEJXaHlBMUlrbkNWZ3ZSZURycWk1SzBOcGxidHVQZkduY1lDUExrTXZZRTVrSXgwZG9oMw?oc=5",
     "sourceName": "Google News",
     "tags": [
       "商业航天"
@@ -1476,7 +1488,7 @@
   },
   {
     "id": 53,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-11-14",
     "author": "ls612",
     "authorAvatar": "",
@@ -1490,8 +1502,38 @@
     "likes": 200
   },
   {
+    "id": 99,
+    "timestamp": "21:29",
+    "date": "2026-11-13",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "SpaceX's giant rocket may leave NASA in the dust - NPR",
+    "content": "SpaceX's giant rocket may leave NASA in the dust  NPR",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS29lRWxDTEFxWU55UU1fMlhIcXNJamF3bFRkX01nWEhnRjI1QjNnZHppcERYSFJPTzVJVHlvc0pVVkh6WENxSTJQTkVlODhuaGY4b1dzWUhTcjVJZ0w0NGhNWmtsQ0JkNzRlX2trUS1KVkozZFJFOGFWeXRCQVZtUHV1YllJalFsT3Qxd2tObFBKdw?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 86,
+    "timestamp": "21:29",
+    "date": "2026-11-12",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "CompVLA: Stiffness as a learnable action for robots - Microsoft",
+    "content": "CompVLA: Stiffness as a learnable action for robots  Microsoft",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUNYSzY2TFZaOFdfaU9fM2cyQVZTeGI1WkU1RnZNczUzV1pFQmpGRkh6eG55QWh0VUEzUlNLVWRfYkRBWjVoaEx3T1BjSWV1WUEtVDdrLVVDX1RHUi1vOXdBcG0wbVhjV0JmNmNBc21fOFlLZWNLaGwtZlk0NmpuNHVLLUNnVXdFODh2TEJ3dXZnZVpKYUR2eExYdkF6cGluM1ZZ?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
     "id": 44,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-11-03",
     "author": "nharada",
     "authorAvatar": "",
@@ -1505,38 +1547,8 @@
     "likes": 200
   },
   {
-    "id": 97,
-    "timestamp": "21:27",
-    "date": "2026-10-27",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "West Coast Falcon 9 rocket launches 27 Starlink satellites - Spaceflight Now",
-    "content": "West Coast Falcon 9 rocket launches 27 Starlink satellites  Spaceflight Now",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWdRMGxYY0YzTnNEbkFLZFlYb0pTaUpJSjBDSF9tdkhkQlV0VHRENW1Ed2JFdFZ6VUZfWWd1ZHkyaVpocUQzN0RHY2RWeFlGVFN5dVlzTmY1NHlkZjdweVZNdVhGZGhEcTlmaDdtRFJJc0NHM05ocTI2bUVCMFZpN0lRUmxfS0VoM3RMZ3hsLXJ4S3dYNnBrRGlkTktGVmc?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 96,
-    "timestamp": "21:27",
-    "date": "2026-10-20",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX will attempt 1st-ever double Starship rocket catch on next test launch, Elon Musk says - Space",
-    "content": "SpaceX will attempt 1st-ever double Starship rocket catch on next test launch, Elon Musk says  Space",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUzVtaDlJRmdobGlFM0hQMThLZVdoWUp0YTFiZG5TVEZZSkN4YVFINlFYOTJWMVZFcWpjV3VJSkRtX0d1c0p6cFQzTWI2eTNOMzNNeW03OWk2V3ZJaDJMSWEwb1JpVkUwcFd0TXRuZy1ETzBILWd4X0lXaUIzR2ZvSjkxdnZ1cFlKUFBVeEQ4d0pKc2YtSnN1ODEzdXRsQ1lSQlFlRGZFTVphdnZldmNfY3VRNTlaQXhGVnR5X21HU0RiOHJCbnlYbEVUaEVSUmhPVk1MdGxQd2JxeERjcEFYOHBycW4ya2d5MHRJZzM4MmlaRXpxQzFsTVBFTmJQYWw2bFB3OFZrNXlKMzJqd0FfVTNn?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
     "id": 35,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-09-22",
     "author": "OfficialTurkey",
     "authorAvatar": "",
@@ -1551,7 +1563,7 @@
   },
   {
     "id": 48,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-09-11",
     "author": "nickabe",
     "authorAvatar": "",
@@ -1566,7 +1578,7 @@
   },
   {
     "id": 33,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-09-03",
     "author": "kibae",
     "authorAvatar": "",
@@ -1581,7 +1593,7 @@
   },
   {
     "id": 64,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-08-03",
     "author": "MaxMussio",
     "authorAvatar": "",
@@ -1596,7 +1608,7 @@
   },
   {
     "id": 38,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-07-09",
     "author": "logickkk1",
     "authorAvatar": "",
@@ -1611,7 +1623,7 @@
   },
   {
     "id": 58,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-06-16",
     "author": "itsmarcelg",
     "authorAvatar": "",
@@ -1626,7 +1638,7 @@
   },
   {
     "id": 67,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-06-07",
     "author": "poisonfountain",
     "authorAvatar": "",
@@ -1641,7 +1653,7 @@
   },
   {
     "id": 55,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-06-06",
     "author": "maltalex",
     "authorAvatar": "",
@@ -1657,7 +1669,7 @@
   },
   {
     "id": 60,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-06-04",
     "author": "tristanj",
     "authorAvatar": "",
@@ -1672,7 +1684,7 @@
   },
   {
     "id": 12,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-06-03",
     "author": "lordleft",
     "authorAvatar": "",
@@ -1687,7 +1699,7 @@
   },
   {
     "id": 9,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-05-27",
     "author": "theorchid",
     "authorAvatar": "",
@@ -1702,7 +1714,7 @@
   },
   {
     "id": 7,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-05-15",
     "author": "reasonableklout",
     "authorAvatar": "",
@@ -1717,7 +1729,7 @@
   },
   {
     "id": 36,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-04-23",
     "author": "rd",
     "authorAvatar": "",
@@ -1732,7 +1744,7 @@
   },
   {
     "id": 1,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-03-11",
     "author": "usefulposter",
     "authorAvatar": "",
@@ -1747,7 +1759,7 @@
   },
   {
     "id": 8,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-02-24",
     "author": "Qem",
     "authorAvatar": "",
@@ -1762,7 +1774,7 @@
   },
   {
     "id": 5,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-02-12",
     "author": "scottshambaugh",
     "authorAvatar": "",
@@ -1777,7 +1789,7 @@
   },
   {
     "id": 39,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2026-02-05",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -1792,7 +1804,7 @@
   },
   {
     "id": 66,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-10-09",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -1807,7 +1819,7 @@
   },
   {
     "id": 34,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-08-07",
     "author": "rd",
     "authorAvatar": "",
@@ -1822,7 +1834,7 @@
   },
   {
     "id": 41,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-07-23",
     "author": "hakonjdjohnsen",
     "authorAvatar": "",
@@ -1837,7 +1849,7 @@
   },
   {
     "id": 61,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-07-15",
     "author": "SwoopsFromAbove",
     "authorAvatar": "",
@@ -1852,7 +1864,7 @@
   },
   {
     "id": 4,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-06-02",
     "author": "tabletcorry",
     "authorAvatar": "",
@@ -1867,7 +1879,7 @@
   },
   {
     "id": 68,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-05-06",
     "author": "felixrieseberg",
     "authorAvatar": "",
@@ -1882,7 +1894,7 @@
   },
   {
     "id": 43,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-03-12",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -1898,7 +1910,7 @@
   },
   {
     "id": 65,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2025-01-25",
     "author": "gradus_ad",
     "authorAvatar": "",
@@ -1913,7 +1925,7 @@
   },
   {
     "id": 62,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-09-12",
     "author": "fofoz",
     "authorAvatar": "",
@@ -1928,7 +1940,7 @@
   },
   {
     "id": 10,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-08-29",
     "author": "iancarroll",
     "authorAvatar": "",
@@ -1943,7 +1955,7 @@
   },
   {
     "id": 14,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-08-20",
     "author": "bx376",
     "authorAvatar": "",
@@ -1958,7 +1970,7 @@
   },
   {
     "id": 49,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-08-03",
     "author": "pedrodelfino",
     "authorAvatar": "",
@@ -1973,7 +1985,7 @@
   },
   {
     "id": 3,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-07-23",
     "author": "atgctg",
     "authorAvatar": "",
@@ -1988,7 +2000,7 @@
   },
   {
     "id": 32,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-05-13",
     "author": "Lealen",
     "authorAvatar": "",
@@ -2003,7 +2015,7 @@
   },
   {
     "id": 70,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-04-08",
     "author": "tosh",
     "authorAvatar": "",
@@ -2018,7 +2030,7 @@
   },
   {
     "id": 2,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2024-02-27",
     "author": "todsacerdoti",
     "authorAvatar": "",
@@ -2033,7 +2045,7 @@
   },
   {
     "id": 6,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2023-12-06",
     "author": "dmotz",
     "authorAvatar": "",
@@ -2048,7 +2060,7 @@
   },
   {
     "id": 63,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2023-12-03",
     "author": "plibither8",
     "authorAvatar": "",
@@ -2063,7 +2075,7 @@
   },
   {
     "id": 69,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2023-11-29",
     "author": "tfinch",
     "authorAvatar": "",
@@ -2078,7 +2090,7 @@
   },
   {
     "id": 40,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2023-04-12",
     "author": "rushingcreek",
     "authorAvatar": "",
@@ -2093,7 +2105,7 @@
   },
   {
     "id": 31,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2023-03-14",
     "author": "e0m",
     "authorAvatar": "",
@@ -2108,7 +2120,7 @@
   },
   {
     "id": 37,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2023-02-09",
     "author": "squidhunter",
     "authorAvatar": "",
@@ -2123,7 +2135,7 @@
   },
   {
     "id": 46,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2022-11-16",
     "author": "zikohh",
     "authorAvatar": "",
@@ -2138,7 +2150,7 @@
   },
   {
     "id": 23,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2022-10-15",
     "author": "abrax3141",
     "authorAvatar": "",
@@ -2153,7 +2165,7 @@
   },
   {
     "id": 24,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2022-05-07",
     "author": "carlycue",
     "authorAvatar": "",
@@ -2168,7 +2180,7 @@
   },
   {
     "id": 29,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2021-09-22",
     "author": "7d7n",
     "authorAvatar": "",
@@ -2183,7 +2195,7 @@
   },
   {
     "id": 18,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2021-09-02",
     "author": "cratermoon",
     "authorAvatar": "",
@@ -2198,7 +2210,7 @@
   },
   {
     "id": 52,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2020-05-30",
     "author": "tosh",
     "authorAvatar": "",
@@ -2213,7 +2225,7 @@
   },
   {
     "id": 13,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2020-01-04",
     "author": "ckcheng",
     "authorAvatar": "",
@@ -2228,7 +2240,7 @@
   },
   {
     "id": 11,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2019-11-13",
     "author": "jbredeche",
     "authorAvatar": "",
@@ -2243,7 +2255,7 @@
   },
   {
     "id": 30,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2019-10-10",
     "author": "hughzhang",
     "authorAvatar": "",
@@ -2258,7 +2270,7 @@
   },
   {
     "id": 27,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2019-07-30",
     "author": "oldgun",
     "authorAvatar": "",
@@ -2273,7 +2285,7 @@
   },
   {
     "id": 47,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2019-07-01",
     "author": "dankohn1",
     "authorAvatar": "",
@@ -2288,7 +2300,7 @@
   },
   {
     "id": 42,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2019-02-13",
     "author": "grzm",
     "authorAvatar": "",
@@ -2303,7 +2315,7 @@
   },
   {
     "id": 15,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2018-10-15",
     "author": "superfx",
     "authorAvatar": "",
@@ -2318,7 +2330,7 @@
   },
   {
     "id": 17,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2018-05-10",
     "author": "e15ctr0n",
     "authorAvatar": "",
@@ -2334,7 +2346,7 @@
   },
   {
     "id": 56,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2018-03-23",
     "author": "middle1",
     "authorAvatar": "",
@@ -2349,7 +2361,7 @@
   },
   {
     "id": 21,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2018-03-01",
     "author": "matant",
     "authorAvatar": "",
@@ -2364,7 +2376,7 @@
   },
   {
     "id": 51,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2018-02-06",
     "author": "mpweiher",
     "authorAvatar": "",
@@ -2379,7 +2391,7 @@
   },
   {
     "id": 22,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2017-12-14",
     "author": "flor1s",
     "authorAvatar": "",
@@ -2394,7 +2406,7 @@
   },
   {
     "id": 20,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2017-09-02",
     "author": "nshr",
     "authorAvatar": "",
@@ -2409,7 +2421,7 @@
   },
   {
     "id": 26,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2017-03-20",
     "author": "jasikpark",
     "authorAvatar": "",
@@ -2424,7 +2436,7 @@
   },
   {
     "id": 54,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2017-02-27",
     "author": "runesoerensen",
     "authorAvatar": "",
@@ -2439,7 +2451,7 @@
   },
   {
     "id": 59,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2016-11-17",
     "author": "phenylene",
     "authorAvatar": "",
@@ -2454,7 +2466,7 @@
   },
   {
     "id": 25,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2016-10-15",
     "author": "georgehdd",
     "authorAvatar": "",
@@ -2469,7 +2481,7 @@
   },
   {
     "id": 16,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2016-10-08",
     "author": "BucketSort",
     "authorAvatar": "",
@@ -2484,7 +2496,7 @@
   },
   {
     "id": 28,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2016-05-18",
     "author": "hurrycane",
     "authorAvatar": "",
@@ -2500,7 +2512,7 @@
   },
   {
     "id": 45,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2016-03-17",
     "author": "doener",
     "authorAvatar": "",
@@ -2515,7 +2527,7 @@
   },
   {
     "id": 57,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2015-12-22",
     "author": "clessg",
     "authorAvatar": "",
@@ -2530,7 +2542,7 @@
   },
   {
     "id": 19,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2015-04-16",
     "author": "seanlevan",
     "authorAvatar": "",
@@ -2545,7 +2557,7 @@
   },
   {
     "id": 50,
-    "timestamp": "21:27",
+    "timestamp": "21:29",
     "date": "2014-12-03",
     "author": "r721",
     "authorAvatar": "",
