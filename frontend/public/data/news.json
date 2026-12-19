@@ -1,7 +1,7 @@
 [
   {
     "id": 132,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "Jonathan Bratten",
     "authorAvatar": "",
@@ -16,7 +16,7 @@
   },
   {
     "id": 131,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "Lily Hay Newman, Matt Burgess",
     "authorAvatar": "",
@@ -31,7 +31,7 @@
   },
   {
     "id": 163,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "36氪",
     "authorAvatar": "",
@@ -46,7 +46,7 @@
   },
   {
     "id": 162,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "36氪",
     "authorAvatar": "",
@@ -62,7 +62,7 @@
   },
   {
     "id": 161,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "36氪",
     "authorAvatar": "",
@@ -77,7 +77,7 @@
   },
   {
     "id": 152,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "山宗",
     "authorAvatar": "",
@@ -92,7 +92,7 @@
   },
   {
     "id": 151,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "山宗",
     "authorAvatar": "",
@@ -107,28 +107,28 @@
   },
   {
     "id": 150,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "网易云音乐完成鸿蒙全智能手表版本开发，已上线 AppGallery",
-    "content": "IT之家 12 月 19 日消息，网易云音乐今日完成鸿蒙全智能手表版本开发，已上线全智能手表 App Gallery。\n\nIT之家注意到，网易云音乐鸿蒙版于今年 9 月全面上线，功能体验更完整，核心听歌体验、社区互动体验全适配；同时完成手机、折叠屏、平板多终端适配，用户可无缝体验跨端听歌。用户在华为应用市场搜索“网易云音乐”即可下载体验。\n据悉，鸿蒙版 App 由网易云音乐与鸿蒙深度合作联合开发，8 月底上线尝鲜内测版。双方根据用户反馈，3 周快速迭代 8 个版本，上新具体功能 1000+。其中用户呼声最高的本地音乐导入、播放器样式选择、音质音效、深色模式等功能均已上线，乐评、歌单、笔记等社区互动功能也已全面适配。同时，网易云音乐鸿蒙版还推出特别定制鸿蒙专属“沉浸光感”播放器。",
-    "sourceUrl": "https://www.ithome.com/1/044/593.htm",
+    "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+    "content": "IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。\n据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（dependent type）语言，定位于高性能系统编程与形式化验证，主要面向未来由大语言模型（LLM）大量生成代码的开发场景。\nAnthropic 从一开始就假定编写代码和完成证明的主要工作由 AI 模型承担，Rattle 的设计目标是让 AI 模型写出的代码可以通过证明得到检验，可证明程序的正确性直至 x86-64 Linux 可执行文件的字节层面。\n\nAnthropic 表示，随着 AI 编写的软件规模不断扩大，形式化验证将成为确保软件正确性和安全性的重要技术。\n根据 Anthropic 官方介绍，Rattle 是一门采用 Rust 风格语法的依赖类型编程语言，旨在实现从程序代码到最终可执行文件的端到端验证。其应用方向包括操作系统内核、设备驱动程序、语言运行时和分布式系统等底层基础设施。Rattle 的核心设计目标包括三个方面：\n\n首先是程序正确性，默认提供内存安全保障，并支持进一步对大型系统进行功能正确性证明；\n\n其次是编译速度，目标是实现比 Rust 快 10 倍的 Debug 构建速度，并将增量编译的代码修改至二进制生成时间控制在 100 毫秒以内；\n\n最后是运行性能，希望在保持 Rust 级别表达能力的同时，实现与 LLVM O3 优化后端相当的性能。\n\nRattle 并非单纯的一门新语言，其 GitHub 仓库还包含三个主要部分：Rattle 语言本身及其编译器、标准库和示例；名为 AnTT 的依赖类型理论与证明助手；以及采用 Lean 和 AnTT 构建的 x86 处理器与 Linux 进程形式化模型。\n在验证机制上，Rattle 为函数提供 requires 和 ensures 契约，分别用于声明函数执行前必须满足的条件，以及执行完成后需要保证的结果。编译器会将这些契约转换为证明义务，常规部分可以由借用检查器处理，其余部分则通过自动化证明策略或人工编写证明完成。\n与传统主要检查源代码或中间表示的验证方式不同，Rattle 还试图将正确性证明延伸至最终生成的机器指令。其编译器后端会证明代码生成过程能够保持原始程序的语义，从而验证最终交付给处理器执行的二进制文件。\nAnthropic 在项目中展示了多个验证案例。其中，一套经过验证的 zlib 实现支持文件解压，官方初步测试显示，其完整文件解压速度约为 libdeflate（此前性能较快的未验证实现）的 1.5 倍。项目还展示了经过形式化验证的光线追踪程序，以及从简单表达式语言编译到 x86 可执行文件的验证编译器。\nAnTT 方面，Anthropic 称其已移植并检查了 Lean 数学库 Mathlib 中超过 23 万条定理。此外，项目还展示了一项广义黎曼猜想证明的转换与检查工作，该证明基于 Levent Alpöge 此前与 Claude 合作的证明，转换后的 AnTT 证明项达到 1.4GB。不过，Anthropic 特别说明，该证明尚未经过同行评审。\nIT之家注意到，Rattle 目前仍处于研究预览阶段，项目尚未维护，也不接受外部贡献，且没有经过安全审计。官方明确警告，不应将其用于生产环境或验证不可信、恶意代码。\n相关阅读：\n\n《谷歌开源 Rust 形式化验证工具 Anneal，尝试用数学证明代码内存安全》",
+    "sourceUrl": "https://www.ithome.com/1/044/616.htm",
     "sourceName": "IT之家",
     "tags": [
-      "产品"
+      "模型"
     ],
     "likes": 65
   },
   {
     "id": 149,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "100 条蔚来加电风景线达成，蔚来 2027 年目标新增 1000 座换电站",
-    "content": "IT之家 12 月 19 日现场消息，在今日举行的蔚来 NIO Day 2026 上，蔚来创始人、董事长、CEO 李斌宣布，100 条蔚来加电风景线达成。\n\n据介绍，第 100 条蔚来加电风景线“G331 北国边境线”完整覆盖 G331 国道，东起辽宁丹东，西至新疆阿勒泰，全程 9,333 公里，沿线布局 46 座充换电站，横跨辽宁、吉林、黑龙江、内蒙古、甘肃、新疆六个省级行政区。\n\nIT之家在现场获悉，2027 年蔚来计划再建 1,000 座换电站，持续加密城区和高速的换电网络，持续推进换电县县通，让加电和加油一样方便。\n\n截至 12 月 19 日，蔚来已在全国布局 10,097 座充换电站，累计提供充换电服务超 2.4 亿次，其中换电站 4,402 座，累计提供换电服务超 1.35 亿次。目前蔚来换电网络已经完成对全国主要高速和 1,493 个区县的覆盖。",
-    "sourceUrl": "https://www.ithome.com/1/044/594.htm",
+    "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
+    "content": "IT之家 12 月 19 日消息，2026 鸿蒙游戏行业论坛 12 月 17 日在上海举行，由华为游戏中心主办。\n据华为披露，截至 2026 年 11 月底，搭载 HarmonyOS 5 及以上的终端设备数已突破 1 亿。鸿蒙平台适配游戏突破 36000 款，超过 1000 家游戏厂商参与生态共建。\n同时，鸿蒙玩家渗透率已超过 50%，鸿蒙游戏 ARPU（IT之家注：每用户平均收入）提升超 90%，付费率提升超 35%。\n\n在上一届产业年会期间，《原神》《三角洲行动》《金铲铲之战》等热门游戏已完成鸿蒙版布局。华为称，九成头部新游已实现同步首发，玩家可在开服首日与好友进入游戏。\n据介绍，鸿蒙系统提供资源包后台下载、快启和“碰一碰”组队。星辉游戏称，《三国群英传：策定九州》接入内存镜像快片技术后，再次启动速度平均提升 5 倍，并支持“一碰多组队”和鸿蒙电脑适配。\n\n华为表示，依托跨设备协同，开发者可针对智慧屏、电脑、手表和车机设计玩法。华为游戏中心此次升级“联运 + 广告”模式，通过广告投放寻找玩家，再结合社区、版本活动等联运资源留存用户。\n据鲸鸿动能与华为游戏中心在 2026 年 ChinaJoy 期间分享的案例，平台识别《我的花园世界》核心用户后，结合精细化运营与全域广告投放，核心人群规模扩大 1 倍，联运新增用户数提升 147%，流失玩家回归贡献流水增长 18%，整包 ROI 提升 12%。\n围绕该模式，华为游戏中心推出产品力提升、预约蓄水、首发增长、存量运营、小游戏增长和游戏出海六大解决方案。平台活动配置时间由 10 至 15 天缩短至 1 至 2 天。\n\n据介绍，2026 年鸿蒙小游戏用户规模与商业规模均实现增长。华为游戏中心通过客户端内直玩流、鸿蒙星空和负一屏等入口，支持深度联运、联运与买量结合、双端融合等方式。\n\n面向海外市场，华为游戏中心通过 APK 深度联运对接 AdMob、TikTok 等投放渠道，并为小游戏开发者提供从产品适配到海外推广的一站式服务。\n\n\n\n\n相关阅读：\n\n《华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%》",
+    "sourceUrl": "https://www.ithome.com/1/044/617.htm",
     "sourceName": "IT之家",
     "tags": [
       "产品"
@@ -137,13 +137,13 @@
   },
   {
     "id": 148,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-    "content": "IT之家 12 月 19 日消息，12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。\n\n产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走向常态化产业作业的核心本体产品。\nIT之家查询获悉，该机单臂最高负载 11kg，全空间作业覆盖 2 米，平均无故障工作时间达千小时级。同时搭配开箱即用的开物工具链与自主标定方案，大幅降低产业场景部署门槛。\n同期技术发布方面，北京人形 CTO 唐剑在会上发布 Pelican-VL 3.0、TG-WGI、Pelican-Unify 2.0 三项技术。其中 Pelican-Unify 系列模型已实现五大权威榜单登顶；TG-WGI 已登顶英伟达 RoboLab 机器人基础模型全球榜单；Pelican-VL 3.0 以百 B 级参数规模跻身行业第一梯队。\n生态扶持方面，北京人形 CEO 熊友军在会上发布“共生计划”，宣布计划 5 年投入 30 亿元生态资源，覆盖产业、学术、开发者、标准四大圈层。具体举措包括千台本体学术共创、十万 GPU 小时算力扶持、千万元级场景悬赏与课题奖励、亿元标杆项目扶持及系统化开发者课程。",
-    "sourceUrl": "https://www.ithome.com/1/044/595.htm",
+    "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+    "content": "IT之家 12 月 19 日消息，中国科学院近代物理研究所今日宣布，近日，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）建设迎来里程碑节点，超导直线加速器顺利实现全线真空贯通。\nIT之家获悉，本次全线真空贯通，标志着世界上最大规模的强流质子超导直线加速器建成，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空低温运行指标，是我国在大型超导加速器研制领域自主创新的又一标志性成果。\n\n\n延伸阅读\n加速器驱动嬗变研究装置（CiADS）采用“超导直线加速器＋高功率散裂靶＋次临界反应堆”的技术路线。其原理是用加速器产生的高能质子束轰击铅铋散裂靶，产生外源中子，驱动次临界反应堆运行，把长寿命高放核素“嬗变”为短寿命或低放核素，可将核废料的放射性危害期从数十万年缩短至数百年，同时实现核燃料增殖。\n该装置的设计中，直线加速段总长约 350 米，设计输出功率 2.5MW，输出束流能量大于 250MeV；散裂靶可承受 2.5MW 束流功率，次临界反应堆以液态铅铋作冷却剂。\nCiADS 是“十二五”国家重大科技基础设施，由中国科学院近代物理研究所建设、中国原子能科学研究院参建，装置位于广东省惠州市，2021 年 7 月开工建设，2016 年起作为全球首个 ADS 工程化项目推进。它与强流重离子加速器装置（HIAF）并称中国科学院在惠州的“两大科学装置”，HIAF 已于 2025 年 10 月实现束流全线贯通。\n自 2025 年 11 月 26 日首台低温加速单元进入隧道以来，团队在不到一年内完成 5 种类型、32 套低温模组的集成安装。下一步将推进系统联调、载束测试等工作。",
+    "sourceUrl": "https://www.ithome.com/1/044/618.htm",
     "sourceName": "IT之家",
     "tags": [
       "产品"
@@ -152,13 +152,13 @@
   },
   {
     "id": 147,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "复旦大学把电池做成“面条”：吃下去就能给体内医疗设备供电，成果登 Science",
-    "content": "IT之家 12 月 19 日消息，复旦大学彭慧胜院士、孙雪梅教授团队提出了一种“以吃供电”（eat-to-power）的全新体内供电策略，开发出一种柔性、可吞服、可降解的锌–金“电池面条”（B-noodle）。相关成果于 12 月 17 日发表在 Science 上。\n这种电池直径仅为 1 mm，长度为 5 cm，每天可提供超过 11 mWh 的电能，最高可达主要临床植入式电子器件能量需求的 18 倍。\n通过磁性靶向连接、稳定放电以及耗尽后的自主脱离与降解，实现体内医疗器件的接力式供电，有望将器件整体体积缩减多达 90%。\n研究团队进一步在动物模型中验证了其在心脏起搏、胃动力恢复、炎症性肠病治疗等六种医疗场景中的应用潜力。\n\n受人体进食补能启发，研究团队设计出细长柔软的“电池面条”。吞服后，它沿消化道移动，借磁力主动连接体内医疗器件并供电；电量耗尽后降解脱离，自然排出。此时只需再次摄入新的“电池面条”，便可开启下一轮供电。\n该电池以生物相容且可降解的海藻酸钙和明胶为基体，分别含金、锌颗粒作阴、阳极，并引入导电炭黑和磁性颗粒。两电极平行排列，经水凝胶隔膜组成“面对面”结构，直接利用消化液作电解液，无需传统封装。这一结构能有效分散胃肠蠕动产生的应力：模拟蠕动 24 小时后仍完整，而无此结构者 1 小时内即损伤。优化后电池界面韧性达 211J/m²，提升超 5 倍，电化学性能稳定。\n性能方面，5cm 长的电池可持续工作约 24 小时，能量输出超过心脏起搏器等临床器件需求。百根测试功率波动低于 3%，在复杂胃肠环境下仍保持电压稳定，且降解速率可控。细胞与小鼠实验均证实其生物安全性良好，连续 30 天摄入未见脏器病变。优化磁连接后，靶向连接成功率最高达 96%。\n动物实验通过 CT 记录了电池吞服、连接、供电到降解的全过程。调控磁极排列可实现多根电池串联或并联，以灵活调节功率和时长。目前供电范围已拓展至小肠和大肠，可支持多部位器件稳定运行超 20 小时，使胃肠道有望成为体内天然能源通道。\n应用上，研究团队已基于该电池构建多套闭环治疗系统：\n\n心律失常：利用食道毗邻心脏的特点实现经食道起搏，在大鼠模型中自动纠偏异常心律。\n\n胃轻瘫：识别异常胃电信号并及时电刺激，治疗 5 天后小鼠胃排空率恢复至接近健康水平。\n\n炎症性肠病：监测肠道一氧化氮（NO）浓度，升高超 20% 即启动电刺激，在小鼠（治疗 7 天）和猪模型中均有效抑制炎症。\n\n此外，该技术还具备胃食管反流控制、呼吸支持和膀胱功能恢复等应用潜力。\n\nIT之家附论文链接：\nhttps://www.science.org/doi/10.1126/science.aec8672",
-    "sourceUrl": "https://www.ithome.com/1/044/596.htm",
+    "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
+    "content": "IT之家 12 月 19 日消息，NEXON 于 12 月 18 日发布了《洛奇英雄传：反抗命运》公测预告片，宣布游戏将于 2027 年 1 月 7 日 11:00 开启公测，持续至 1 月 14 日 16:59，面向 PC 和 PS5 玩家开放，并支持跨平台联机。\n\n此次公开的预告片以游戏战斗场面为主，再次展示了即将开启的测试安排。此前，NEXON 已在 12 月 11 日举行的 The Game Awards 2026 颁奖典礼上公开该作预告片，并在片尾宣布后续将举行测试。\n\nIT之家注：《洛奇英雄传：反抗命运》是 NEXON 基于《洛奇英雄传》开发的全新动作角色扮演游戏，背景设定在一个受凯尔特神话启发的中世纪黑暗奇幻世界。\n\n在游戏中，玩家可以从战斗风格各异的英雄角色中选择一名进行冒险，既可以独自挑战体型庞大的首领，也可以与其他玩家组队合作，共同迎战强敌。\n\n《洛奇英雄传：反抗命运》计划于 2027 年登陆 PC 和 PS5，其中 PC 版将通过 NEXON 官方启动器及 Steam 平台推出，并支持跨平台联机，具体正式发售日期尚未公布。\n相关阅读：\n\n《NEXON〈洛奇英雄传：反抗命运〉预告发布：采用免费游玩模式，计划 2027 年面向 PC 主机平台发行》",
+    "sourceUrl": "https://www.ithome.com/1/044/627.htm",
     "sourceName": "IT之家",
     "tags": [
       "产品"
@@ -167,43 +167,43 @@
   },
   {
     "id": 146,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
-    "content": "IT之家 12 月 19 日现场消息，全新 ET5T 今日在武汉举办的 NIO Day 2026 上正式亮相。相比现款车型，新车从车身尺寸到平台架构均发生了级别上的变化，定位由中型旅行车跃升为中大型旅行车。\n全新 ET5T 将提供长续航豪华版、高性能签名版、等高线特别版三个版型，今晚 21:00 开启预订。\n\n\n尺寸是此次换代最直观的变动。全新 ET5T 从中型旅行车升格为中大型旅行轿车，长宽高为 5060/1996/1505mm，轴距 3050mm，车长增加 270mm，轴距增加 162mm。\n设计层面，全新 ET5T 延续了蔚来旅行车的设计语言，前脸采用更简洁的 X-Bar 造型，配备升级后的 Double-Dash 光锋跃动日间行车灯，机盖筋线进一步延展。车身加大后整车比例更修长、姿态更低趴。新车提供 7 种车身颜色与 5 种内饰颜色。\n\n同时，车尾换用全新 illumiBlade 光锋尾灯与饱满的尾部型面，侧面姿态修长低趴。官方称新车提供 7 种车身颜色与 5 种内饰配色，包括极夜黑、云白、星灰、长空蓝等。外观细节还包括 Shark Nose 鲨鱼鼻造型与专属灵韵光毯，等高线特别版在此基础上增加专属外观设计。\n\n\n\n座舱方面，全新 ET5T 搭载 PanoCinema 全景数字座舱，将座椅体验、数字交互、影音娱乐与座舱氛围整合。\n新车前排采用双零重力座椅，支持双 120° 零压姿态、16 向电动调节、16 点揉捏式按摩、三档加热与蝶扇式通风。\n后排靠背角度可在 117° 至 130° 之间调节，座椅发泡结构厚度 125mm，官方称在柔软度与支撑性之间做了分区设计。\n此外，全新 ET5T 车内配备 48 英寸 Skyline 天际线曲面屏（Mini LED 背光、双 5K 分辨率，以 R6000 曲率冷弯工艺成型）与 16 英寸 3K 中控屏，车顶配有 17.2 英寸高清超薄护眼天空屏，另有 8 英寸后排控制屏与 26.5 英寸 HUD 增强平视显示系统。\n其他舒适配置还包括 9.6L 电动智能冰箱，支持-10℃ 至 55℃ 无级调节，官方公布热饮模式下 24 小时制热能耗不高于 0.7kWh。\n新车标配前后电动遮阳帘，车门采用羽翼造型门板，搭配流光暖玉氛围灯，全车共提供 7 块屏幕，含流媒体内后视镜与 NOMI Mate 3.0。\n音响方面，新车搭载蔚来天琴 8.1.4.2 沉浸声系统，共 27 个扬声器，额定功率 2700W（THD 10%）。其中高音单元为天琴钻石高音，官方称采用 100% 钻石打造，全车用量 0.65 克拉，频响上限 56kHz，90dB 声压下失真低于 0.4%。\n静谧性上，整车吸音棉使用面积 6.1 平方米、增加 90%，吸声材料密度提升 25%，并配备 RNC 主动路噪抑制（IT之家注：通过车内扬声器发出反向声波抵消路噪的主动降噪技术）。\n全新 ET5T 座舱运行 NOMI Intelligence 4.0，蔚来表示其基于 NIM 情感智能大模型与 NIH 整车原生智能体架构，支持全流式全双工交互。蔚来官方数据显示，新系统的应用冷启动速度提升 31%，单屏系统响应速度提升 30%，多屏协同响应速度提升 26%。\n\n\n\n\n\n\n\n\n\n\n\n\n\n智能辅助驾驶是另一项核心升级。全新 ET5T 搭载蔚来自研 5nm 神玑 NX9031 智驾芯片与天鹰座超感系统，全车搭载 31 个高性能感知硬件，包括 1 颗前向超远距激光雷达、2 颗侧边广角激光雷达、1 颗 4D 成像雷达与 7 颗 800 万像素高清摄像头。\n\n\n全新 ET5T 采用的智驾软件来自蔚来世界模型 NWM 3.0，结合 Tubelet 时空编码、显式与隐式双层闭环，以及百万量级群体智能数据自进化。\n\n\n安全方面，新车采用高强度笼式铝合金车身架构，支持主被动一体的智慧安全、智慧避险、智慧照明、智慧影像；配备追尾碰撞预警及避让辅助 RCM 2.0、智能约束系统与全车开门预警影像等功能。\n此外，蔚来全新 ET5T 全系标配双腔空气弹簧 + CDC 减震器。蔚来官方称，新车提供三种高速及城市快速路变道模式，用户可按驾驶风格切换。\n\n\n\n蔚来全新 ET5T 平台与三电同步换代，全系标配 102kWh 电池包。新车切换至 NT3.0 平台，搭载 900V 高压架构与 5C 超快充技术，同时保留换电功能，CLTC 综合工况下续航最高可达 805km，百公里能耗最低 13.1kWh。\n\n\n按照官方规划，全新 ET5T 将于 2027 年 3 月到店，陆续开启品鉴、试驾、选配与锁单，并于 2027 年 4 月上旬按预订金支付顺序交付。",
-    "sourceUrl": "https://www.ithome.com/1/044/598.htm",
+    "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
+    "content": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。\n京东神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX  RTX 5070Ti 16G 1TB 180HZ)10999 元直达链接\n英特尔酷睿 i7-13650HX 处理器采用 intel 7 制程，为 14 核心 20 线程设计（6 个性能核 + 8 个能效核），最大睿频频率 4.9GHz，配备 24MB L3 高速缓存，性能释放约 120W。\n\n该机配备 NVIDIA GeForce RTX 5070Ti Laptop 12GB 独立显卡，拥有 140W 性能释放，GPU AI 算力达 992 TOPS，支持 DLSS 4.5 多帧生成技术、Reflex 2 低延迟技术、全景光线追踪等功能。\n\n战神 T10 搭载 16 英寸大屏，支持 2560×1600 分辨率、180Hz 刷新率，覆盖 100% sRGB 色域。该产品支持独显直连 + 混合模式输出切换，相比混合模式，独显直连模式下游戏性能更稳定，用户可根据使用场景在狂暴性能与稳定续航之间自由切换。\n\n其他方面，该机预装正版 Windows 11 系统，内置 16GB DDR5 内存与 1TB PCIe 4.0 固态硬盘，支持 WiFi 7 与蓝牙 5.4，同时配备双内存插槽与双 M.2 SSD 扩展接口，提供 HDMI 2.1 接口。\n\n相关阅读：\n\n《神舟战神 T10 Pro/T11 Pro 新品发布：最高 i9-14900HX + RTX 5080，10499/13999 元》",
+    "sourceUrl": "https://www.ithome.com/1/044/628.htm",
     "sourceName": "IT之家",
     "tags": [
-      "产品"
+      "行业"
     ],
     "likes": 65
   },
   {
     "id": 145,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "荣耀平板 X10 Note 规格曝光：7.5 英寸 LCD 屏、骁龙 4 Gen4，12 月 25 日开售",
-    "content": "IT之家 12 月 19 日消息，据博主 @体验more 今日曝光荣耀平板 X10 Note 规格，新品预计 12 月 25 日开售。\n\n7.5 英寸 1080p 120Hz LCD 屏，16:9 比例\n\n骁龙 4 Gen4，\n\n45W 快充 +9000mAh 电池\n\n前 5MP，后 50MP，177*101*7.9mm，278g，\n\n侧边指纹，双扬，5G 双卡，NFC，满级防尘防水，\n\n支持一键关弹窗\n\n\n荣耀 X10 Note“阔直板”此前已经上架京东，新机配备 7.5 英寸屏幕、9000mAh 超大电池、反诈守护远程协助、抗跌耐摔防水，提供曜石黑、月影白和鸿福红三款配色。\n\n\n\n关于这款新品的具体上市时间、价格，IT之家也会持续关注并带来跟进报道。",
-    "sourceUrl": "https://www.ithome.com/1/044/599.htm",
+    "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+    "content": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。\n\n今年 5 月，特斯拉确认将在 2026 年第二季度结束 Model S 与 Model X 生产，这 2 款自 2012 年以来的旗舰车型正式退场。\n上市十余载后，这两款初代旗舰轿车与 SUV 平台正式走到了生命周期的终点。全新 Model S 与 Model X 已停止生产，定制订单也在 4 月初悄然关停。Model S 于 2012 年推出，凭借迅猛的加速性能、整车 OTA 升级以及豪华的内饰，重新定义了电动汽车。2015 年面世的 Model X，则凭借鹰翼门与七座布局惊艳市场。\n\nIT之家注意到，5 月 21 日，特斯拉在 Fremont 工厂举办 Model S 与 Model X Signature 限量版交付活动，为 2 款旗舰车系画上句号。本次 Signature 限量版总量 350 台，包括 250 台 Model S 与 100 台 Model X，全部为 Plaid 版本。",
+    "sourceUrl": "https://www.ithome.com/1/044/629.htm",
     "sourceName": "IT之家",
     "tags": [
-      "产品"
+      "模型"
     ],
     "likes": 65
   },
   {
     "id": 144,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "岸本齐史亲自执笔《火影忍者》新作公开：聚焦鸣人在《博人传》前的故事，预计 2027 年连载",
-    "content": "IT之家 12 月 19 日消息，集英社今日在千叶幕张展览馆举行的 Jump Festa 2027 活动上公布了《火影忍者》新作《NARUTO-ナルト- SHADOW RISING》最新预告片。\n据介绍，该作品由原作者岸本齐史亲自执笔，预计 2027 年在《周刊少年 Jump》开启短期周更连载，预计连载时间约半年。\n\n据《火影忍者》官方介绍，新作故事发生在原作正篇与《博人传》之间的空白时期，主要讲述漩涡鸣人成为第七代火影之前的经历。\n此时，鸣人已经与日向雏田结婚，博人出生，卡卡西仍担任第六代火影，木叶村也开始建造第七座火影岩。\n\n在预告片中，卡卡西对鸣人说：“你成为火影的时候，要么是打倒这个敌人的时候，要么就是我死的时候。”\n与此同时，一个名为“影合身之术”的新术也在预告中出现，鸣人、宇智波佐助和春野樱重新集结，第七班再次踏上旅程，故事还将涉及初代火影千手柱间的秘密。\n\n岸本齐史在官方公开的寄语中进一步透露，新作将讲述鸣人成为火影之前所经历的考验与心理成长。小樱刚刚成为母亲，佐助则会给鸣人起一个新的绰号，第七班三人小队将重新出发，展开一段公路冒险故事。\n预告片最后还围绕鸣人对火影身份的理解展开。小时候的鸣人希望成为火影，是因为认为这样就能获得所有人的认可。后来，宇智波鼬曾告诉他，只有得到所有人认可的人才能成为火影。\n而在第四次忍界大战结束、鸣人已经得到忍界认可之后，面对火影斗笠，他仍然需要面对最后一个问题：他自己是否认可自己。新作将围绕鸣人遭遇挫折、重新振作，并最终获得自我认可展开。\n岸本齐史表示，这是他时隔约 12 年再次亲自描绘鸣人的故事。他透露，自己此前在《火影忍者》长达 15 年的连载中已经感到疲惫，之后对亲自绘制漫画也一度比较消极。不过，在构思新故事的过程中，他找到了值得描绘的剧情，因此决定再次执笔。\n相关阅读：\n\n《〈火影忍者 × 忍空〉动漫官宣，全新原创故事制作中》",
-    "sourceUrl": "https://www.ithome.com/1/044/600.htm",
+    "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+    "content": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。\n\n此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交」第二节「档案」并解锁【破幕】功能。\n官方同时披露，「限时剧目」与「限时独白」在特定情况下下一轮限定保底计数会分别变为 90 次与 70 次的问题已修复，修复后按公示规则恢复，不涉及原有保底继承规则调整。针对该问题额外补偿「审视弹」「解谜弹」「演绎弹」各 10 个。\n\n官方借此机会补充说明 5 星角色与动机的破幕机制（IT之家注：即游戏内的抽卡系统）。「限时剧目」当期限定 5 星角色基础概率 0.4%，综合概率含保底 1.4%，第 66 次起概率逐次提升，第 99 次达 30%，至多 100 次必得至少 1 个限定 5 星角色。\n「限时独白」当期限定 5 星动机基础概率 0.4%，综合概率含保底 1.5%，第 66 次起提升，第 79 次达 14.4%，至多 80 次必得。「固定剧目」与「固定独白」至多 80 次必得 5 星，其中「固定剧目」累计 200 次后可在「启幕自荐」中自选一名 5 星角色，永久生效仅限一次。\n\n官方表示「旧愿与新雪」24 天特殊版本中，推演签到活动将追加赠送「审视弹」5 个及「解谜弹」5 个；此后每个常规版本签到赠送「审视弹」10 个及「解谜弹」10 个。「内幕交换」将新增可永久兑换的特殊 4 星动机及专属共感材料「共感原型」。\n优化方面，官方称将针对战斗打击感与流畅度、角色攻击音效偏沉闷、命中反馈不明显等问题逐步调整。设备适配方面，「旧愿与新雪」版本将提高部分平板分辨率、修复部分机型闪退，后续适配 DualSense 无线控制器、优化 4:3 以下屏幕比例画面裁剪、支持移动端自定义键位。\n\n此外，乐元素官方还确认华为鸿蒙系统（HarmonyOS）设备适配与官方云游戏的开发工作已在进行中，针对中低配置设备的适配及运行表现将持续优化。\n此外，官方团队还收到玩家有关着色器反复编译、全局或局部无声音、破幕过程黑白频闪等反馈，团队正在定位问题。\n已完成的优化包括大世界或主菜单打开背包及地图的交互体验，以及部分任务中模型漂移、交互异常问题。近期将推进的优化涵盖小地图采集物图标强化、「小罐螺」特效优化、液银操控交互距离提升、小地图增加邮筒位置图标等。\n\n角色养成方面，将在培养界面增加行装与启示推荐功能，在背包及分解界面增加筛选功能。后续版本还将优化采集物分布位置、液银马匹操作手感、室内外光照与贴图表现、小地图目标点方位显示方式等。官方称更多反馈已进入评估进程。\n\n最后，《白银之城》还联合上海交通卡推出了 5 款联动交通卡（将在 12 月 20 日开启预售）。此外，上海公交主题涂装痛车、地铁站内主题电子屏、公交站主题大屏也已上线。",
+    "sourceUrl": "https://www.ithome.com/1/044/630.htm",
     "sourceName": "IT之家",
     "tags": [
       "产品"
@@ -212,13 +212,13 @@
   },
   {
     "id": 143,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈",
-    "content": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣，4.2.3 版本将上线双人动作的文字定制功能。打下几个字，玩家就能为自己和搭子量身定制动作。\n\n打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。\n\n\n比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。\n\n\n此外，完成双人互动和学习任务，还能解锁【道具】【声音】能力，搜到自带道具、音效的趣味双人动作。\n\n还有些双人动作，玩家需要打开声音，才能听出其中的妙处。比如勾选【搜索包含声音】，搜一搜“打雷”。雷声响起的瞬间，两人十分默契地同时一跃而起，落地时双双伸出手，紧紧抱住各自的脑袋。\n\n\n玩家自己编的双人动作，也可以分享给好友。看中了亲友的得意之作，只需请 TA 将动作卡片分享给你，点击【学动作】，就能寻路到 TA 面前当面学艺。\n\nIT之家从官方公告获悉，4.2.3 版本，玩家精心准备的道具可以跟着作品一起登上剧组站了。\n剧组模式内将新增一系列官方手持物，支持上传剧组站，还能一键拍同款。玩家通过【智能生成】→【模型】亲手制作并保存的自定义手持物，也将支持上传剧组站。\n比如，玩家可以用智能生成给自己定制一支专属麦克风，搭配精心编排的演唱动作，上传剧组站，就能展示专属的个人演唱会。\n剧组站环境也做了更新，新增【黑夜】和【雪夜】，可在表演时自由切换。\n\n《逆水寒》手游 4.2.3 版本即将登场，《最美的相逢 ·2027》新年国风虚拟演唱会 12 月 25 日上线。",
-    "sourceUrl": "https://www.ithome.com/1/044/601.htm",
+    "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+    "content": "IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方未授权访问，最多约 224 万条注册信息存在外泄可能。\n\nIT之家从公告获悉，可能涉及的注册信息涵盖 2003 年 7 月 24 日至 2026 年 12 月 16 日的客户记录，包括姓名、出生日期、电话号码、地址、电子邮箱、购买记录（商品 ID、金额、日期）及登录 ID，密码不在外泄范围；注册件数最多约 224 万件。\n同期配送信息涉及姓名、电话号码、地址，最多约 600 万件。官方说明，600 万件为配送单等交易累计处理件数，与注册信息涉及对象可能重合。公告另称，部分 PC 游戏及追加下载内容（DLC）数字兑换码（含已售出）可能外泄。\n官方确认，信用卡信息未发生外泄。\n发现未授权访问后，科乐美立即切断外部访问、停止服务并实施紧急维护，同时启动事件原因与影响范围调查；该事件已于 12 月 17 日上报日本个人信息保护委员会。后续影响范围查明后，官方将向客户注册邮箱个别通知，并提醒防范冒名电话、邮件及短信。\n截至发稿，公告未公布入侵手段、受影响客户的地区分布及商城恢复时间。",
+    "sourceUrl": "https://www.ithome.com/1/044/631.htm",
     "sourceName": "IT之家",
     "tags": [
       "产品"
@@ -227,87 +227,42 @@
   },
   {
     "id": 142,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "全新蔚来 ET5T 正式发布：租电 17.08 万元、整车购买 27.88 万元起，2027 年 4 月交付",
-    "content": "IT之家 12 月 19 日现场消息，全新蔚来 ET5T 今日在武汉举办的 NIO Day 2026 上正式发布并开启预订。IT之家汇总价格如下：\n\n蔚来 ET5T 长续航豪华版（CLTC 续航 805km）：电池租用 17.08 万元起，整车购买 27.88 万元起\n\n蔚来 ET5T 高性能签名版（CLTC 续航 755km）：电池租用 19.08 万元起，整车购买 29.88 万元起\n\n蔚来 ET5T 等高线特别版（CLTC 续航 700km）：电池租用 21.08 万元起，整车购买 31.88 万元起\n\n预订权益方面，支付 5000 元预订金可享 10000 元权益。交付按预订金支付顺序进行，2027 年 3 月到店后陆续开启品鉴、试驾、选配与锁单。\n全新蔚来 ET5T 将于 2027 年 3 月到店，陆续开启品鉴、试驾、选配与锁单，并于 2027 年 4 月上旬按预订金支付顺序交付。\n\n新车从中型旅行车升级为中大型旅行轿车，采用 NT3.0 平台和全域 900V 高压架构，全系标配 102kWh 长续航电池包。\n尺寸变化是此次换代最直观的变动。全新 ET5T 长宽高 5060/1996/1505mm，轴距 3050mm，相比现款车长增加 270mm，轴距增加 162mm。这一尺寸已进入中大型旅行轿车区间。\n车身加长直接反映在储物能力上。后驱版前备厢容积 216L，四驱版为 175L；后备厢常规容积 766L，含 90L 下沉式空间，前后储物总容积最高 982L。车顶可选装 304L 行李箱，最大动态载荷 75kg，还可选装隐藏式电动拖车钩，进一步覆盖旅行场景的装载需求。\n外观方面，新车延续旅行车车身比例，前脸采用简洁的 X-Bar 设计，搭配升级版 Double-Dash 日间行车灯和 Shark Nose 鲨鱼鼻造型，车尾配备 illumiBlade 光锋尾灯。新车还提供专属灵韵光毯，等高线特别版增加专属外观设计。此外，新车提供 7 种车身颜色和 5 种内饰配色。\n动力方面，全新 ET5T 三电系统同步换代至 NT3.0 平台与全域 900V 高压架构。全系标配 102kWh 宁德时代电池包，CLTC 续航最高 805km，百公里电耗最低 13.1kWh。\n高性能版采用前 180kW、后 300kW 双电机，综合功率 480kW，零百加速 3.7 秒。除换电外，全新 ET5T 还支持最大 6kW 对外放电。\n其底盘标配双腔空气弹簧与双阀 CDC 减振器，提供雪地、沙地、湿地、拉力、砾石、泥地、涉水等智能地形模式，最大涉水深度 600mm。轮胎规格为前 245mm、后 275mm 的“鸳鸯胎”搭配 21 英寸轮圈。\n座舱方面，全新 ET5T 采用 PanoCinema 全景数字座舱设计，提供七屏交互布局。前排配备 16 英寸 3K 中控屏、48 英寸 Skyline 曲面数字天际线屏和 26.5 英寸 HUD 增强平视显示系统；后排则配备 17.2 英寸高清超薄天空屏和 8 英寸控制屏。\n其中，48 英寸 Skyline 天际线屏采用 Mini LED 背光、双 5K 分辨率，曲率为 R6000。座舱还搭载 NOMI Intelligence 4.0，蔚来称新系统基于 NIM 情感智能大模型和 NIH 整车原生智能体架构，支持全流式全双工交互。\n舒适性配置方面，新车前排配备双零重力座椅，支持双 120° 零压姿态、16 向电动调节、16 点揉捏式按摩、三档加热和蝶扇式通风。后排座椅靠背支持 117° 至 130° 调节，座椅发泡结构厚度为 125mm。\n此外，新车配备 9.6L 电动智能冰箱，支持 -10℃ 至 55℃ 无级调节，并采用蔚来天琴 8.1.4.2 沉浸声系统，共有 27 个扬声器，额定功率 2700W。高音单元采用钻石材质打造，官方称全车钻石用量为 0.65 克拉。\n智能驾驶方面，全新 ET5T 搭载 5nm 制程的蔚来自研神玑 NX9031 智驾芯片和天鹰座超感系统，全车配备 31 个高性能感知硬件，包括 1 颗前向高精度激光雷达、2 颗侧边广角激光雷达、1 颗 4D 成像雷达以及 7 颗 800 万像素高清摄像头。\n软件层面，新车搭载蔚来世界模型 NWM 3.0，支持点到点全域领航辅助、全场景智能泊车辅助，领航换电功能覆盖全国高速及城区换电站。\n安全配置方面，新车采用高强度笼式铝合金车身，配备 RCM 2.0 追尾碰撞预警及避让辅助、智能高清投影大灯 HPDL、智能约束系统和多模态大模型守卫模式。\n空间方面，全新 ET5T 前备厢容积为 216L，官方称能够满足 5 人 5 箱的储物需求。新车还支持选装容积 304L 的车顶行李箱，最大动态承载能力为 75kg，并可选装隐藏式电动拖车钩。",
-    "sourceUrl": "https://www.ithome.com/1/044/602.htm",
+    "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+    "content": "12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。\n完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。\n\n这位网友一共拿 6 个汽车故障案例考了考 Astra，结果 5 个一次答对，唯一没答对的那个，正确答案也出现在了第二候选项里。\n笑死，硅谷的 AI 人才争夺战，怎么还打到汽修城去了？？？随着越来越多网友加入测试，玩法就像线面繁殖一样发展得逐渐离谱起来。还有网友让 GPT-6.3 Astra 手搓了一个去马赛克工具，尝试还原肉眼已经难以辨认的聊天记录。吓得不少人紧急提醒，以后发截图打码，最好直接拿黑色块盖严实了！\n\n有人拿着詹姆斯的视频，让 AI 读唇语；有人翻出梅根王妃七年前的一段视频，试图让 AI 仅凭笔尖的运动轨迹，还原她当时写下的文字。\n还有人已经开始担心，自己输密码时眼珠子转了几下，会不会也被 AI 看出门道。\n\n这一波集体整活，倒是意外揭开了 GPT-6.3 Astra 身上一项颇有潜力的能力。\n那些镜头没拍清、麦克风没直接录下，却在物理世界中留下了蛛丝马迹的信息，如今也开始进入通用大模型的推理范围。\nAstra 这几天又整了哪些活？\n回到开头的汽修案例，这位网友出题还挺讲究。\n为了尽可能排除其他信息的干扰，博主 @atareh 从 YouTube 上找来了 6 段有已知故障的汽车视频，去掉画面和人声，仅保留汽车发出的声音，并统一使用 car_1.mp3 之类的文件名。\n每段录音都在一个新的会话中进行测试。\nAstra 事先不知道是哪款车，也不知道车主遇到了什么问题。\n6 道考题涵盖了发动机、传动系统等不同部位的故障，包括液压挺柱塌陷、正时链条异响、车轮轴承磨损以及连杆敲击等。\n\n以外侧等速万向节磨损这个案例为例，Astra 在分析过程中注意到，录音中连续敲击声的时间间隔由 256 毫秒缩短至 85 毫秒。\n这种异响的节奏与零件旋转状态之间存在关联，可以为判断故障位置提供线索。\n\n在另一道关于奥迪 A4 的考题里，Astra 则注意到，嗡鸣声的变化与车辆行驶速度有关，与发动机转速的关联较弱，由此将怀疑对象指向车轮轴承。\n有网友连连感慨，当初选择先解决智能问题，再用智能解决其他问题，这条路线果然没走错！\n\n不过，6 道题中也有一道成功难住了 Astra。\n一辆皮卡的实际故障是排气歧管螺栓断裂，Astra 却优先怀疑液压挺柱出了问题，还一本正经地为这个错误答案制作了 3D 演示。\n嗯，答错了也不耽误它画得挺像那么回事儿……\n这组测试的样本量有限，部分故障也仅有车主或维修人员提供的诊断结果。目前更适合将 AI 视作辅助排查故障的工具，给车主和维修人员多提供一些线索。\n测试结束后，@atareh 老哥喜不自胜，顺手把这个实验做成了一个名为 CarNoise 的网页版 AI 汽车异响诊断工具。\n\n用户上传汽车异响录音，再补充车型、异响出现的时机等信息，就能获得一份 AI 分析的初步诊断报告。\n基础检测免费，更详细的结果则需要付费。\n评论区有体验过的小伙伴已经玩儿呆了：\n\n我只是发了马达的照片就修好了车库门，维修工光是看看就要收 100 到 200 美元。\n\n\n从发现模型新能力到尝试将其做成垂直领域应用，这位网友用了短短几天。\n汽车修理工之后，轮到 NBA 球迷狂喜了。\n网友 @thekriskay 让 GPT-6.3 Astra 开发了一个唇语识别工具，研究起了詹姆斯的一段经典视频，尝试通过他的口型推断当时说了些什么。\n另一项颇受关注的实验，则把难度提高到了连文字本身都没入镜的程度。\n开发者 Piotr Skalski 让 Astra 观察自己写字、画画时手和笔的运动，尝试判断自己在写什么、画什么。\n据他展示，Astra 成功推断出了部分书写和绘画内容。\n这段演示迅速在海外 AI 圈走红，Skalski 索性加大难度，翻出了一段 2019 年拍摄的梅根王妃的视频，让 Astra 尝试还原她当时写下的内容。\nSkalski 本人也提醒，摄像机角度、分辨率和视频质量都会影响结果。目前这项实验还没有给出系统的准确率评估。\n但网友们的脑洞已经关不上了。\n毕竟谁！能！想！到！啊！\n2019 年拍摄的视频，在 2026 年突然有了新的信息价值。\n一方面，汽修、设备巡检、工业质检等依赖经验和感官判断的职业，有望迎来新的 AI 辅助工具。\n另一方面，人们曾经认为没有被记录下来的信息，也有可能通过现存的音视频资料被间接推断出来。\n前沿 AI 开始从物理现象中反推隐藏信息\n网",
+    "sourceUrl": "https://www.ithome.com/1/044/632.htm",
     "sourceName": "IT之家",
     "tags": [
-      "产品"
+      "模型"
     ],
     "likes": 65
   },
   {
     "id": 141,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "IT之家",
     "authorAvatar": "",
-    "title": "泰坦军团 34 英寸 21:9 1440P 150Hz 显示器 C34A1Q Plus 开售，到手 999 元",
-    "content": "IT之家 12 月 19 日消息，泰坦军团 C34A1Q Plus 电竞显示器现已开售，标价 1110 元，到手价 999 元。\n\n这款显示器搭载了一块 34 英寸 21:9 曲面 VA 面板，曲率为 1500R，分辨率为 3440×1440；原生刷新率为 144Hz，可超频至 150Hz；亮度 320nits，色域覆盖 95% DCI-P3、99% sRGB，逐台校色 sRGB 下 ΔE<2。\n\n这款显示器接口为 2 × HDMI2.0 + 2 × DP1.4 + 1 × Audio Out，其中 DP 接口支持 3440×1440 150Hz 输出。\n\nIT之家附这款显示器主要参数：\n\n京东泰坦军团 34 英寸准 4K 150Hz 曲面带鱼屏 999 元直达链接",
-    "sourceUrl": "https://www.ithome.com/1/044/604.htm",
+    "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
+    "content": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》，限免截至 12 月 21 日 0:00。\n领取链接：《1000xRESIST》\n\nIT之家附《1000xRESIST》游戏简介：\n\n《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Watcher），始终尽职尽责地侍奉着“全母”（ALLMOTHER）—— 直到某一天，你发现了一个足以颠覆一切的惊人秘密。",
+    "sourceUrl": "https://www.ithome.com/1/044/633.htm",
     "sourceName": "IT之家",
     "tags": [
-      "产品"
+      "模型"
     ],
     "likes": 65
   },
   {
-    "id": 127,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "cwaffles",
-    "authorAvatar": "",
-    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-    "content": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html\nComments URL: https://news.ycombinator.com/item?id=50960211\nPoints: 308\n# Comments: 170",
-    "sourceUrl": "https://weirdware.io/aurora/cyberpunk-performance.html",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 126,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "surprisetalk",
-    "authorAvatar": "",
-    "title": "Expanding our safeguards on AI research",
-    "content": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research\nComments URL: https://news.ycombinator.com/item?id=50960304\nPoints: 583\n# Comments: 615",
-    "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "sourceName": "Hacker News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 125,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "qwertyforce",
-    "authorAvatar": "",
-    "title": "Ask HN: How can one help improve open models?",
-    "content": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?\nComments URL: https://news.ycombinator.com/item?id=50960937\nPoints: 298\n# Comments: 101",
-    "sourceUrl": "https://news.ycombinator.com/item?id=50960937",
-    "sourceName": "Hacker News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 124,
-    "timestamp": "13:41",
+    "id": 130,
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "kuahyeow",
     "authorAvatar": "",
     "title": "Gitlab.com now supports post-quantum SSH keys",
-    "content": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\nComments URL: https://news.ycombinator.com/item?id=50961089\nPoints: 148\n# Comments: 17",
+    "content": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\nComments URL: https://news.ycombinator.com/item?id=50961089\nPoints: 248\n# Comments: 39",
     "sourceUrl": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
     "sourceName": "Hacker News",
     "tags": [
@@ -316,43 +271,13 @@
     "likes": 60
   },
   {
-    "id": 123,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "ravipatib",
-    "authorAvatar": "",
-    "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-    "content": "Article URL: https://opendingo.com/research/2026-11-popular-websites\nComments URL: https://news.ycombinator.com/item?id=50961743\nPoints: 316\n# Comments: 152",
-    "sourceUrl": "https://opendingo.com/research/2026-11-popular-websites",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 122,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "FailMore",
-    "authorAvatar": "",
-    "title": "Show HN: ML News – Hacker News for machine learning related content",
-    "content": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).\nML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.\nIt also has:\n* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=vending-bench-2.\n* A place to quickly see OpenRouter's latest traffic + spend stats: https://mlnews.fyi/?mltab=traffic\nAnother fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).\nFor example, this paper:\nhttps://arxiv.org/abs/2612.09835 (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.\nComes with this simple explainer, which at least teaches you something basic/new: https://smalldocs.org/p/words-as-coordinates-simple-visual-e...\nComments URL: https://news.ycombinator.com/item?id=50962553\nPoints: 20\n# Comments: 12",
-    "sourceUrl": "https://mlnews.fyi/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 121,
-    "timestamp": "13:41",
+    "id": 129,
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "0-day",
     "authorAvatar": "",
     "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "content": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.\n_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._\nHas anyone resolved a similar registrar lockout issue?\nComments URL: https://news.ycombinator.com/item?id=50962809\nPoints: 415\n# Comments: 87",
+    "content": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.\n_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._\nHas anyone resolved a similar registrar lockout issue?\nComments URL: https://news.ycombinator.com/item?id=50962809\nPoints: 795\n# Comments: 240",
     "sourceUrl": "https://news.ycombinator.com/item?id=50962809",
     "sourceName": "Hacker News",
     "tags": [
@@ -361,14 +286,134 @@
     "likes": 60
   },
   {
-    "id": 100,
-    "timestamp": "13:41",
+    "id": 128,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "ExMachina73",
+    "authorAvatar": "",
+    "title": "The Wastefulness of Tech",
+    "content": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\nComments URL: https://news.ycombinator.com/item?id=50964784\nPoints: 316\n# Comments: 206",
+    "sourceUrl": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 127,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "pseudolus",
+    "authorAvatar": "",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "content": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\nComments URL: https://news.ycombinator.com/item?id=50964854\nPoints: 243\n# Comments: 146",
+    "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "sourceName": "Hacker News",
+    "tags": [
+      "模型"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 126,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "fauigerzigerk",
+    "authorAvatar": "",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "content": "Article URL: https://twitter.com/mark_k/status/2134189805395120497\nComments URL: https://news.ycombinator.com/item?id=50965083\nPoints: 852\n# Comments: 338",
+    "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+    "sourceName": "Hacker News",
+    "tags": [
+      "模型"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 125,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "ohy",
+    "authorAvatar": "",
+    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+    "content": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\nComments URL: https://news.ycombinator.com/item?id=50966333\nPoints: 99\n# Comments: 26",
+    "sourceUrl": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 124,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "grej",
+    "authorAvatar": "",
+    "title": "Mitnc – MIT for everyone except Anthropic license",
+    "content": "Article URL: https://github.com/the-shop/mitnc\nComments URL: https://news.ycombinator.com/item?id=50966598\nPoints: 490\n# Comments: 164",
+    "sourceUrl": "https://github.com/the-shop/mitnc",
+    "sourceName": "Hacker News",
+    "tags": [
+      "模型"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 123,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "ohjeez",
+    "authorAvatar": "",
+    "title": "Low Tech Webring Directory",
+    "content": "Article URL: https://emreed.net/LowTech_Directory\nComments URL: https://news.ycombinator.com/item?id=50966622\nPoints: 36\n# Comments: 6",
+    "sourceUrl": "https://emreed.net/LowTech_Directory",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 122,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "preethamrangu",
+    "authorAvatar": "",
+    "title": "Google releases an open-source tool that reduces coding agent token usage",
+    "content": "Article URL: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\nComments URL: https://news.ycombinator.com/item?id=50967147\nPoints: 23\n# Comments: 3",
+    "sourceUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 121,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "aghuang",
+    "authorAvatar": "",
+    "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+    "content": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/\nComments URL: https://news.ycombinator.com/item?id=50967791\nPoints: 6\n# Comments: 0",
+    "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 98,
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "SpaceX rocket from Florida sends Amazon Leo sats to orbit - Florida Today",
-    "content": "SpaceX rocket from Florida sends Amazon Leo sats to orbit  Florida Today",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaGUzXzhaYW5SaTBVVzlnSUNPRjFQYWVuamZLakRyLTFvMDlrUlppQ1ZtTGhxZWZyVXhrUzhrLVBSZVVwaUtPU3RyWjZJby1fRC10NTdtZGJBVlBnR2d1cmxQSVozR3hGejVJZlZobmNUSU5YaS1RamxkSFpEZmd2U3llZDhMUU9NZ2RRUUM1MnFyODRHN0l2X2QwTXF3U1JXd042UUhKOGdXQTAySEd5b3RubjhNR0JzWF9uWXRJYUM1NkQ4RndSV05haU9GNnczYjRacHh1bUZvYXpSYnBkLURrTDc?oc=5",
+    "title": "SpaceX Launch Lights Up Centre’s Early Morning Sky - WEIS | Local & Area News, Sports, & Weather - weisradio.com",
+    "content": "SpaceX Launch Lights Up Centre’s Early Morning Sky - WEIS | Local & Area News, Sports, & Weather  weisradio.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jQmhQci12ZTBzdk93SG11Z1ZjVU5aQkJhQ3dUMUxXaXoxeEhBdE5TODU1TVBHOXlYejEwVzFjZFZuaUFfdGstU0dhYmNwcS1FZ1hURkVQTUlyT0RXcUZGYmtIdFV1U3MwNmNjTm5BdVlzQQ?oc=5",
     "sourceName": "Google News",
     "tags": [
       "商业航天"
@@ -376,8 +421,8 @@
     "likes": 60
   },
   {
-    "id": 91,
-    "timestamp": "13:41",
+    "id": 93,
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -392,7 +437,7 @@
   },
   {
     "id": 84,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -406,68 +451,23 @@
     "likes": 60
   },
   {
-    "id": 80,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI - Newsweek",
-    "content": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI  Newsweek",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
     "id": 79,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
-    "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
-    "content": "Second Google engineer resigns publicly amid AI concerns  ABC News - Breaking News, Latest News and Videos",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5",
+    "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Chicago",
+    "content": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties  ABC7 Chicago",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTEySmZ6NnRxWWFqc05ZZ3pNRU5UV1RSWHI4dzNNODdRQnM2QnNwTURqLXp5QkVMU1MzdFZzZmh6ZjFTdHkzN29YaGVMb19uUURsd0xOUnNfUzNYNGhJNVpzVXVvQjBlczdBbE1IM1RoMFdYMXprbDhKRnVVT1RWVGowNUliTjhzSUhOVDRMS2xhV3JSa2s2MGZXUjduUWhSTG9HaG5BVWJQZGxhbnFDUnM4ZE0zWExWbWRLM0ZBakpKZU01ZFFOcklyUTRWZHV5ZWlHRkhtWEtoRmQ3djhpajZyWHVzcWh40gHuAUFVX3lxTE1ZQ2ppb2pTS1Mwbl9ROW5idlhSX3ZqOUdnTWxxN3RwWlhPOUxDclVTT3pRMG01U1lxbjVuaHFWbU1wNTFUVERNd1prSENNUzB2azIxT0lqTlgxS0pQeDN1TXBCd0JJSnhHcjhFT19FVU9Pd2IzN21OVzhHejhEWTZBX1lGUGMyVF90QmtmeElFUGtja0wzMnhJWjhUZWJmdURQTEJObmNQMV9lT1VDclJDbU5FTjNKVmZIQ1FHSVVRbFRtdU1kV2t2UHdMb2tKcm5SQ3huRVRiZEYtX3hqSm13SHBlSlBNa0xNaGVSc3c?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "产品"
+      "行业"
     ],
     "likes": 60
   },
   {
-    "id": 77,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "China’s Wang Warns Against Unchecked AI Development, Competition - Bloomberg",
-    "content": "China’s Wang Warns Against Unchecked AI Development, Competition  Bloomberg",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 76,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES - Gizmodo",
-    "content": "Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES  Gizmodo",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekFXZTlITVR5SDZzU25Ca0VtVktPZUtTYWF5ZWZ2Umo1aUJOZF9BRmtSUVdVSUZFQVdKandtR3JnTl80VDFfME51RnF4T19uU1p5RzVaeE42SE5YdlVZSk52ZHBnajA5Skx6YlplQ3hUWjdlNGVDZVFnZDh2TE5lUjZaUzdVdXFQSXVUVnZRbUVaYlJ3ME1NZzR3?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 75,
-    "timestamp": "13:41",
+    "id": 78,
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -481,23 +481,8 @@
     "likes": 60
   },
   {
-    "id": 74,
-    "timestamp": "13:41",
-    "date": "2026-12-19",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Los Angeles",
-    "content": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties  ABC7 Los Angeles",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "行业"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 73,
-    "timestamp": "13:41",
+    "id": 77,
+    "timestamp": "17:58",
     "date": "2026-12-19",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -511,8 +496,53 @@
     "likes": 60
   },
   {
+    "id": 75,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
+    "content": "Second Google engineer resigns publicly amid AI concerns  ABC News - Breaking News, Latest News and Videos",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 72,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware",
+    "content": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays  Tom's Hardware",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 71,
+    "timestamp": "17:58",
+    "date": "2026-12-19",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles - Futurism",
+    "content": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles  Futurism",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbllUOV9XLVI5VmYyRHlSa2w1ZGFsNUpDOGozTW1YYmxBNno2SEVaRnVWakp3cWJzcV8wZjA3MmVneXFwaXE2UmZkVTJabHhuR19nLVU0ZmRFaGF5Z3JIWWJWZkRvcWZ1QVppQ3dQaVVZdXlaWDJjamhhYm1BRUtKamNncTNlQnc?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
     "id": 112,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Julia Tilton",
     "authorAvatar": "",
@@ -527,7 +557,7 @@
   },
   {
     "id": 111,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Joanna Goodrich",
     "authorAvatar": "",
@@ -542,7 +572,7 @@
   },
   {
     "id": 103,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "James Temple",
     "authorAvatar": "",
@@ -557,7 +587,7 @@
   },
   {
     "id": 102,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Jessica Hamzelou",
     "authorAvatar": "",
@@ -572,7 +602,7 @@
   },
   {
     "id": 101,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -587,7 +617,7 @@
   },
   {
     "id": 136,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Tess Owen, Maddy Varner",
     "authorAvatar": "",
@@ -602,7 +632,7 @@
   },
   {
     "id": 135,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "WIRED Staff",
     "authorAvatar": "",
@@ -617,7 +647,7 @@
   },
   {
     "id": 134,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Miles Klee",
     "authorAvatar": "",
@@ -632,7 +662,7 @@
   },
   {
     "id": 133,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "Lauren Goode",
     "authorAvatar": "",
@@ -647,12 +677,12 @@
   },
   {
     "id": 170,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
     "title": "低空的「经济账」，还有哪些成本项？",
-    "content": "封面来源 | 企业供图\n第十六届珠海航展落下帷幕。这场走过30年的盛会，用“一展三区”和超3000件参展装备刷新了历史，吸引了近50个国家和地区的1100余家企业。\n歼-35A、055型驱逐舰珠海舰等传统重磅装备依然吸引着大批观众。但逛展时，一个变化也越来越明显，eVTOL、大型无人运输机、动力系统、航电飞控等低空经济相关展品，正在占据越来越多的展示空间。\n低空经济已经不再只是一个等待兑现的市场概念。赛迪顾问数据显示，2025年我国低空经济规模达到7151.2亿元，同比增长16.8%。其中，低空飞行器制造与运营服务占比达到56.8%，成为产业的重要组成部分。\n展台上的飞行器越来越多，走向真实运营却是另一道考题。当一架飞机离开展馆，走向真实场景，它要如何运输、部署、维护？又要怎样找到足够稳定的应用场景，支撑持续运营？\n抱着这些疑问，在微至航空的展台前，我似乎找到了一个意料之外的切入口。\n6-8个人、3小时，一架飞机就能装进集装箱？\n微至航空创始团队一直在展台现场接待来客、讲解产品。他们最想展示的，就是展台中央草坪上停放的这架大型无人运输机WZ500，也是整个展位的视觉核心。这是微至航空全自主正向设计与研制的第一代产品，在标准载重500公斤的情况下，满载航程超500公里，机舱容积超5m³，可容纳至少两个国际标准货盘。\n\n珠海航展上，微至航空展出的大型无人运输机WZ500\n在航空制造领域，飞机的性能参数通常是最容易被关注的。航程、载荷、速度、起降距离……每一项都关系到一架飞机的能力边界。\n但在和微至航空团队交流期间，一组看起来似乎与飞行性能关系不大的指标，吸引了我们的注意：6-8个人、3小时。\n在WZ500背后的墙面上，是一套1:1展示的自研“灵活工装系统”。它呈现的是飞机各个��部件拆开后，摆放在一套可升降双层结构架、适配标准40英尺集装箱运输时的状态。\n\n微至航空自研“灵活工装系统”示意图\n简单来说，就是这架WZ500可以被快速拆装和转运，损耗小、运输快、成本低。\n可通过常规集装箱公路运输的方式进行转运，整机拆卸和组装无需借助额外大型、专用的机械设备，仅需6名工人（简单培训就能上岗）即可完成。\n速度只是表象，快速拆装背后，还有一笔经济账。\n传统大型飞机转运往往需要专门的运输方案，整机转运或者返厂检修、维保，仅仅往来的运输成本可能就要十几万到几十万不等。微至希望通过这套灵活工装系统，让运飞机能像普通公路货运一样方便、高效，并将单程运输费用控制在1万—2万元内。另外，飞机存放也是类似的逻辑，专业机库每天可能需要数千元，小型飞机拆解装箱后则有机会降至每天数百元。\n对于需要跨区域执行任务的无人运输机来说，这些并非一次性支出。运输、存放、部署和维护，都会持续影响飞机投入使用后的经济性。\n要把这笔账算下来，也不能只靠一套工装。飞机从设计和制造开始，就得为拆装和运输留出空间。这也解释了为什么微至航空将模块化需求放在总体设计阶段考虑。如果等飞机定型后再改造结构和连接接口，不仅增加研发工作，也可能带来新的验证成本。\n从这里开始，微至航空的降本思路逐渐清晰起来：它试图把成本控制的节点，从生产制造环节进一步前移到产品设计阶段。\n首先是研发成本。飞机的机身结构、飞控和动力系统相互关联，任何一处调整都可能牵动整机方案。如果关键设计能力依赖外部团队，沟通、协同和反复验证都会拉长研发周期。微至航空选择将总体设计、飞控等核心能力掌握在内部，希望从整机角度统筹各个系统，在设计阶段就协调好性能、结构与成本之间的关系。\n其次是制造成本。传统航空制造有成熟的专业供应体系，但部分零部件和工艺定制化程度较高，单一型号从零开发、采购和验证的投入并不低。微至航空选择引入汽车产业和传统无人机产业链资源，从复合材料、机加工设备到活塞级发动机、喷漆工艺，寻找能够复用的成熟供应商和制造经验。\n创始人徐淳提到，马斯克选择用不锈钢制造火箭壳体，给了他不少启发。在他看来，航空制造中的一些材料和工艺选择，也值得重新审视。沿用成熟方案固然稳妥，却不代表所有环节都没有优化空间。\n当然，这也不等于把汽车零部件直接装到飞机上。航空制造有其特殊的安全要求，相关零部件仍需要经过适配和验证。\n微至航空希望复用的，是汽车产业经过长期市场竞争形成的供应商体系、制造工艺和成本控制经验。对于需要走向批量生产的无人运输机来说，这些成熟资源有助于减少从零开发的投入，也有机会让采购成本和交付周期更加可控。\n徐淳介绍，相较于传统航空研发方式，微至航空投入的人力、物力和财力资源约为其五分之一，研发时间约为三分之一。这是企业对自身研发效率的测算。其背后的思路，是将资源集中在真正需要突破的环节，同时尽可能减少非标定制和重复投入。\n不过，成本降下来只是第一步。对于一款大型无人运输机来说，接下来更重要的问题是：市场究竟需要一架什么",
+    "content": "封面来源 | 企业供图\n第十六届珠海航展落下帷幕。这场走过30年的盛会，用“一展三区”和超3000件参展装备刷新了历史，吸引了近50个国家和地区的1100余家企业。\n歼-35A、055型驱逐舰珠海舰等传统重磅装备依然吸引着大批观众。但逛展时，一个变化也越来越明显，eVTOL、大型无人运输机、动力系统、航电飞控等低空经济相关展品，正在占据越来越多的展示空间。\n低空经济已经不再只是一个等待兑现的市场概念。赛迪顾问数据显示，2025年我国低空经济规模达到7151.2亿元，同比增长16.8%。其中，低空飞行器制造与运营服务占比达到56.8%，成为产业的重要组成部分。\n展台上的飞行器越来越多，走向真实运营却是另一道考题。当一架飞机离开展馆，走向真实场景，它要如何运输、部署、维护？又要怎样找到足够稳定的应用场景，支撑持续运营？\n抱着这些疑问，在微至航空的展台前，我似乎找到了一个意料之外的切入口。\n6-8个人、3小时，一架飞机就能装进集装箱？\n微至航空创始团队一直在展台现场接待来客、讲解产品。他们最想展示的，就是展台中央草坪上停放的这架大型无人运输机WZ500，也是整个展位的视觉核心。这是微至航空全自主正向设计与研制的第一代产品，在标准载重500公斤的情况下，满载航程超500公里，机舱容积超5m³，可容纳至少两个国际标准货盘。\n\n珠海航展上，微至航空展出的大型无人运输机WZ500\n在航空制造领域，飞机的性能参数通常是最容易被关注的。航程、载荷、速度、起降距离……每一项都关系到一架飞机的能力边界。\n但在和微至航空团队交流期间，一组看起来似乎与飞行性能关系不大的指标，吸引了我们的注意：6-8个人、3小时。\n在WZ500背后的墙面上，是一套1:1展示的自研“灵活工装系统”。它呈现的是飞机各个零部件拆开后，摆放在一套可升降双层结构架、适配标准40英尺集装箱运输时的状态。\n\n微至航空自研“灵活工装系统”示意图\n简单来说，就是这架WZ500可以被快速拆装和转运，损耗小、运输快、成本低。\n可通过常规集装箱公路运输的方式进行转运，整机拆卸和组装无需借助额外大型、专用的机械设备，仅需6名工人（简单培训就能上岗）即可完成。\n速度只是表象，快速拆装背后，还有一笔经济账。\n传统大型飞机转运往往需要专门的运输方案，整机转运或者返厂检修、维保，仅仅往来的运输成本可能就要十几万到几十万不等。微至希望通过这套灵活工装系统，让运飞机能像普通公路货运一样方便、高效，并将单程运输费用控制在1万—2万元内。另外，飞机存放也是类似的逻辑，专业机库每天可能需要数千元，小型飞机拆解装箱后则有机会降至每天数百元。\n对于需要跨区域执行任务的无人运输机来说，这些并非一次性支出。运输、存放、部署和维护，都会持续影响飞机投入使用后的经济性。\n要把这笔账算下来，也不能只靠一套工装。飞机从设计和制造开始，就得为拆装和运输留出空间。这也解释了为什么微至航空将模块化需求放在总体设计阶段考虑。如果等飞机定型后再改造结构和连接接口，不仅增加研发工作，也可能带来新的验证成本。\n从这里开始，微至航空的降本思路逐渐清晰起来：它试图把成本控制的节点，从生产制造环节进一步前移到产品设计阶段。\n首先是研发成本。飞机的机身结构、飞控和动力系统相互关联，任何一处调整都可能牵动整机方案。如果关键设计能力依赖外部团队，沟通、协同和反复验证都会拉长研发周期。微至航空选择将总体设计、飞控等核心能力掌握在内部，希望从整机角度统筹各个系统，在设计阶段就协调好性能、结构与成本之间的关系。\n其次是制造成本。传统航空制造有成熟的专业供应体系，但部分零部件和工艺定制化程度较高，单一型号从零开发、采购和验证的投入并不低。微至航空选择引入汽车产业和传统无人机产业链资源，从复合材料、机加工设备到活塞级发动机、喷漆工艺，寻找能够复用的成熟供应商和制造经验。\n创始人徐淳提到，马斯克选择用不锈钢制造火箭壳体，给了他不少启发。在他看来，航空制造中的一些材料和工艺选择，也值得重新审视。沿用成熟方案固然稳妥，却不代表所有环节都没有优化空间。\n当然，这也不等于把汽车零部件直接装到飞机上。航空制造有其特殊的安全要求，相关零部件仍需要经过适配和验证。\n微至航空希望复用的，是汽车产业经过长期市场竞争形成的供应商体系、制造工艺和成本控制经验。对于需要走向批量生产的无人运输机来说，这些成熟资源有助于减少从零开发的投入，也有机会让采购成本和交付周期更加可控。\n徐淳介绍，相较于传统航空研发方式，微至航空投入的人力、物力和财力资源约为其五分之一，研发时间约为三分之一。这是企业对自身研发效率的测算。其背后的思路，是将资源集中在真正需要突破的环节，同时尽可能减少非标定制和重复投入。\n不过，成本降下来只是第一步。对于一款大型无人运输机来说，接下来更重要的问题是：市场究竟需要一架什么样",
     "sourceUrl": "https://36kr.com/p/4117116146387203?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -662,12 +692,12 @@
   },
   {
     "id": 169,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
     "title": "求购可灵AI老股份额；求购月之暗面老股份额｜资情留言板第188期",
-    "content": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。\n本文是这个栏目的第188期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） \n一、本月新增\n1、求购新凯莱老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n2、求购月之暗面老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n3、求购可灵AI老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n4、求购雷鸟创新老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n5、转让硅光技术领域头部公司的老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万美元\n交易方式：直接老股交易\n联系方式：zcjy@36kr.com\n6、求购垣信老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n7、求购Deepseek老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36kr.com\n8、求购具身智能行业头部公司老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约3000-5000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36kr.com\n9、求购乐聚机器人老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约3000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36krÅ.com\n10、求购斯思格新能源老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36kr.com\n二、资产求购\n1、求购Neuralink公司老股份额（预期估值面议）\n交易价格：预期估值面议，市场公允价格即可\n资产规模：约3000-5000万美元\n交易方式：老股份额和LP份额均可接受，具体看价格和架构\n联系方式：zcjy@36kr.com\n2、求购Momenta公司老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约1000-2000万人民币\n交易方式：可以接受进结构，价���具体看是否承担管理费和carry\n联系方式：zcjy@36kr.com \n3、求购强脑科技公司老股份额（预期估值16亿美元）\n交易价格：预期估值16亿美元\n资产规模：约3000万人民币\n交易方式：要求可以人民币交易的结构\n联系方式：zcjy@36kr.com\n4、求购Rokid公司老股（预期估值面议）\n卖家性质：直接卖家 \n交易价格：预期估值面议，市场公允即可\n资产规模：约1000万美元份额 \n交易方式：直接老股份额 \n5、求购智元机器人老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易\n联系方式：zcjy@36kr.com\n三、股权转让/增资\n1、转让持有固态电池行业头部企业老股的基金LP份额（预期估值面议）\n卖家性质：直接卖家 \n交易价格：预期估值约面议\n资产规模：约2000万份额 \n交易方式：两层LP份额，有管理费和carry\n2、转让智能驾驶头部企业纵目驾驶专项基金LP份额\n卖家性质：直接卖家 \n交易价格：投前90亿人民币 \n当前轮次：Pre-IPO轮 \n资产规模：2000万人民币份额 \n交易方式：管理费2%，carry20% \n其他说明：LP份额，一层结构，显名直投\n3、转让半导体硅片领域头部企业股份（预期估值面谈）\n资产介绍：公司拥有国内技术和规模领先的200mm半导体硅片生产基地，以及行业内先进的300mm半导体硅片全自动智能化生产线，已成为中国大陆大尺寸硅片生产与销售的领先企业之一。\n交易价格：预期估值面谈\n资产规模：约1500万人民币份额\n交易方式：LP份额\n联系方式：",
+    "content": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。\n本文是这个栏目的第188期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） \n一、本月新增\n1、求购新凯莱老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n2、求购月之暗面老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n3、求购可灵AI老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n4、求购雷鸟创新老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n5、转让硅光技术领域头部公司的老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万美元\n交易方式：直接老股交易\n联系方式：zcjy@36kr.com\n6、求购垣信老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受进入结构\n联系方式：zcjy@36kr.com\n7、求购Deepseek老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36kr.com\n8、求购具身智能行业头部公司老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约3000-5000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36kr.com\n9、求购乐聚机器人老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约3000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36krÅ.com\n10、求购斯思格新能源老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易，可以接受锚定份额和进入结构\n联系方式：zcjy@36kr.com\n二、资产求购\n1、求购Neuralink公司老股份额（预期估值面议）\n交易价格：预期估值面议，市场公允价格即可\n资产规模：约3000-5000万美元\n交易方式：老股份额和LP份额均可接受，具体看价格和架构\n联系方式：zcjy@36kr.com\n2、求购Momenta公司老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约1000-2000万人民币\n交易方式：可以接受进结构，价格具体看是否承担管理费和carry\n联系方式：zcjy@36kr.com \n3、求购强脑科技公司老股份额（预期估值16亿美元）\n交易价格：预期估值16亿美元\n资产规模：约3000万人民币\n交易方式：要求可以人民币交易的结构\n联系方式：zcjy@36kr.com\n4、求购Rokid公司老股（预期估值面议）\n卖家性质：直接卖家 \n交易价格：预期估值面议，市场公允即可\n资产规模：约1000万美元份额 \n交易方式：直接老股份额 \n5、求购智元机器人老股份额（预期估值面议）\n交易价格：预期估值面议\n资产规模：约5000万人民币\n交易方式：直接老股交易\n联系方式：zcjy@36kr.com\n三、股权转让/增资\n1、转让持有固态电池行业头部企业老股的基金LP份额（预期估值面议）\n卖家性质：直接卖家 \n交易价格：预期估值约面议\n资产规模：约2000万份额 \n交易方式：两层LP份额，有管理费和carry\n2、转让智能驾驶头部企业纵目驾驶专项基金LP份额\n卖家性质：直接卖家 \n交易价格：投前90亿人民币 \n当前轮次：Pre-IPO轮 \n资产规模：2000万人民币份额 \n交易方式：管理费2%，carry20% \n其他说明：LP份额，一层结构，显名直投\n3、转让半导体硅片领域头部企业股份（预期估值面谈）\n资产介绍：公司拥有国内技术和规模领先的200mm半导体硅片生产基地，以及行业内先进的300mm半导体硅片全自动智能化生产线，已成为中国大陆大尺寸硅片生产与销售的领先企业之一。\n交易价格：预期估值面谈\n资产规模：约1500万人民币份额\n交易方式：LP份额\n联系方式：zc",
     "sourceUrl": "https://36kr.com/p/4115772405155332?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -678,11 +708,11 @@
   },
   {
     "id": 168,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
-    "title": "2026游戏产业年会纪实：AI把��槛踩平之后，发行成了稀缺品",
+    "title": "2026游戏产业年会纪实：AI把门槛踩平之后，发行成了稀缺品",
     "content": "文丨刘士武\n12月18日，2026年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办。这场大会由国家新闻出版署主管，上海市新闻出版局支持，中国音像与数字出版协会、上海市徐汇区人民政府主办。中国音像与数字出版协会游戏出版工作委员会主任委员敖然在大会上发布了《2026年中国游戏产业报告》，并对报告作了解读。\n\n中国音像与数字出版协会游戏出版工作委员会主任委员 敖然\n报告显示，2026年国内游戏市场实际销售收入3714.19亿元，同比增长5.88%；用户规模6.87亿，同比增长0.55%。市场收入和用户规模均创历史新高，增速较上年有所回落。\n增长源于四个部分：移动游戏品质稳定，头部长青游戏运营持续优化，新品供给丰富；客户端游戏市场表现突出，双端互通产品带来收入增量；小程序游戏增长依旧强劲，进一步丰富市场收入构成；人工智能技术的应用提升了研发运营效率，为收入增长创造了有利条件。\n细分来看，移动游戏实销收入2684.17亿元，同比增长4.41%，占国内市场72.27%，仍是绝对主力，但增速已经不高。\n\n来源：《2026年中国游戏产业报告》\n客户端游戏856.92亿元，同比增长9.64%，占比升到23.07%，报告的解释是端游头部长青产品运营平稳，加上多款重磅移动游戏新品在PC端同步发行。\n\n来源：《2026年中国游戏产业报告》\n小程序游戏720.12亿元，同比增长34.51%，其中内购489.77亿元占68.01%，广告变现230.35亿元占31.99%。网页游戏42.83亿元，同比下降0.97%，连续11年下滑。\n\n来源：《2026年中国游戏产业报告》\n主机游戏83.51亿元，同比微降0.14%。电子竞技游戏1735.92亿元，同比增长2.08%，占国内市场近五成，增速明显放缓。二次元移动游戏260.73亿元，同比下降7.81%。\n\n来源：《2026年中国游戏产业报告》\n用户层面，中国游戏玩家总数达到6.87亿，同比增长0.55%，继续保持着稳定低增长的趋势。在此基础上，收入上涨依靠的是单用户价值和产品结构的优化，新品要抢的时间窗口越来越短，老产品的运营周期越拉越长。\n另一个让新游戏跑出来的难点在于供给端的升级，尤其是AIGC的大规模应用。\nSteamDB的数据显示，2026年全年Steam上约有40%的游戏在制作过程中使用了AI。Valve在2024年就要求开发者上架时主动披露AI使用情况，且该标记一经提交便永久保留、不可更改。\nAI降低游戏的开发门槛，这本来时间好事，中小团队、独立创作者、成熟厂商的产能同时被释放，过去要几十人月的素材、配音、本地化，现在几个人就能跑起来，试错成本大幅下降。但目前供给量的膨胀速度远超需求的增长速度，很多行业人士也表示，“精品游戏的开发周期变短，同时也有很多垃圾游戏大规模被生产了出来”。\nAlinea Analytics的统计显示，2026年Steam上约83%的游戏几乎无人问津；Valve则取消了2026年2月的Steam新品节，理由是参与规模超出了平台的承载能力。\n换句话说当货架上堆满同质化的半成品，注意力就成了比流量更贵的东西，信任也是。发行的角色因此变得更加重要，从“把产品推出去”，变成“判断什么值得被推出去”，还要替用户完成第一道筛选。这道筛选做得怎么样，直接决定后面的留存和口碑，容错空间比买量时代小得多。\n这也是为什么，今年年会上被反复讨论的不再是“还能涨多少”，而是“产品该怎么发出去”。\n12月18日同期发布的《游戏发行洞察报告》显示，国内收入排名前100的移动游戏中，运营十年以上的产品年均流水超过30亿元。长线运营的价值被反复验证，而这些产品的共同点，是背后有一套持续供给内容的机制，而不是一次性把预算砸在买量上。报告另一个数字是，内容平台企业已占到头部代理流水的14.3%。这个比例不算高，但它的含义值得琢磨：发行这个环节，正在被一批原本不做发行的公司切进去。\n\n来源：《游戏发行洞察报告》\n虎牙是这批公司里比较典型的一个，它拿出的是一套覆盖全生命周期的发行服务体系：从产品早期的曝光和内容种草，到中期的转化承接，再到长线的社区维护和赛事运营。底层逻辑是把赛事、主播、社区这三样东西拧成一条“内容—用户—转化”的链路，而不是把它们当成三个独立的投放渠道。赛事在这套体系里的位置被重新定义了：它不只是品牌曝光，本身就是可持续生产的高价值内容，能反复触达同一批用户，也能沉淀出可复用的素材。\n生态建设与发行服务的协同，为虎牙游戏相关业务的发展提供了支撑。虎牙2026年第三季度财报显示，游戏相关服务、广告及其他收入达到6.4亿元，同比增长21.3%，占总收入的36.8%，持续成为公司收入结构中的重要组成部分。\n伽马数据首席分析师王旭认为，通过持续的内容供给与用户运营，能够帮助优质游戏积累用户关系、释",
     "sourceUrl": "https://36kr.com/p/4117544772243456?f=rss",
     "sourceName": "36氪",
@@ -693,7 +723,7 @@
   },
   {
     "id": 167,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
@@ -708,12 +738,12 @@
   },
   {
     "id": 166,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
     "title": "从欧美主战场到新兴市场多线作战，2027年出海企业掘金风向标｜超级会氪厅活动回顾",
-    "content": "2026年，更多出海企业将重点从欧美转向更广阔的新兴市场。其中，东南亚仍是最大的基本盘，中东异军突起，进口与电商规模快速放量，非洲则仍是一片待垦之地。\n每个新兴市场有值得关注的机会，也有不容忽视的挑战。在东南亚，平台抽佣持续走高，叠加履约与合规成本，中小卖家的生存空间正被严重挤压；中东地区合规成本相对较高，非洲市场则需要解决物流、支付等“最后一公里”难题。\n在新的市场格局下，多元市场、多线作战已成为出海企业的“必修课”，意味着企业要同时在几张牌桌上做判断。\n2026年12月10日，36氪在厦门举办「深水规则」·出海系列超级会氪厅第五场活动，也是本系列的收官场。活动以“新兴市场掘金与年终盘点”为主题，邀请Egatee总裁助理兼副总经理凌哲、广大大数据研究院负责人李磊等嘉宾，分别从非洲市场的区域切分、AI与泛娱乐的新兴市场增长机遇等视角展开深入探讨，系统复盘2026年最有价值的变化，并与参会出海企业代表共同探讨2027年哪些方向值得重仓。\n\n非洲：54个国家的拼图与“看不见的规则”\n在超级观点环节，Egatee总裁助理、副总经理凌哲以《从产业端到非洲市场——选对市场，打通链路，做出增量》为主题进行分享。Egatee平台目前已覆盖尼日利亚、肯尼亚、坦桑尼亚等23个非洲国家，拥有80多万家精准本土采购商和3000余人的全职本土化团队。\n\n凌哲首先纠正了大多数出海企业对非洲的认知偏差：“非洲不是一个单一市场，而是54个国家、近16亿人口构成的多元市场。”他对比了其他海外市场的关键挑战：欧美正以关税和补贴强力推动制造业回流，但实际进展是结构性的；中东市场政策红利释放、高客单价高利润率且对中国品牌接受度强；东南亚本地配送网络强、电商发达，平台格局高度集中、流量已高度内卷；拉美市场的增量部分来自近岸外包，但红利主要集中在墨西哥。作为对比，非洲人均收入大致相当于中国2004—2005年水平，人口结构比当年的中国年轻得多，城镇化率也已超过中国2000年，因此常被视为全球“最后一个蓝海市场”。但细看非洲内部，受殖民历史与地理环境影响，不同地域的经济发展水平、政治体制和社会文化习俗差异极大：东非多国受英国影响颇深，肯尼亚、坦桑尼亚等国以高原山地气候为主，自然风景极佳；西非则被他形容为“规则弹性极大，看似无序、实则自成一套体系”，其中尼日利亚是非洲人口第一大国；南非社会经济底子相对较好，但正经历由“一党主导”向“多党联合”转变的政治转型。在语言上，北非以阿拉伯语为主，西非、中非以法语为主，东部、南部非洲以英语为主，此外斯瓦希里语是东非通用语言，安哥拉等葡语国家以葡萄牙语为官方语言，英、法、阿拉伯、葡四大语言基本覆盖全非。\n凌哲进一步介绍了非洲市场独特的宏观利好与微观红利。在区域一体化方面，非洲的区域经济组织众多，以东非共同体为例，其现有8个成员国之间跨国关税极低甚至免税，许多中国企业正以坦桑尼亚为中心建立区域市场，向周边国家辐射。在“一带一路”倡议下，中国对非基建、产业投资持续投入，为非洲经济高速增长提供了支持。从市场基本面来看，非洲拥有极其年轻的人口结构，年龄中位数约20岁，高出生率催生出对教育、儿童用品及基础设施（如五金建材、家装）的庞大需求；本地制造业基础薄弱，为中国中间品出口（如橡胶半成品、五金配件）和医疗器械（如一次性止血包）创造出巨大空间。此外，非洲本地市场的信息差较大，品牌集中度低。“企业只有做好渠道下沉，才能抢占空白市场。”凌哲说道。\n凌哲重点分享了非洲本地化运营的真实“踩坑”经验：非洲本地员工与中方员工成长的文化背景不同，对任务的完成标准、工作逻辑认知差异极大，管理必须以本地团队为主，不能照搬国内的管理模式。同时，非洲的物流、支付等“最后一公里”基建仍在完善中，这是入局必须补足的功课。\n\n凌哲将出海非洲的路径总结为四个步骤：\n第一步：实地看市场。他强烈建议企业在进入非洲前先实地考察，“不是去旅游，而是真正的去看市场，看渠道，看在售产品”，了解自己的产品是否具有价格竞争力。有企业原本因国内市场内卷而想转做非洲，实地调研后意识到当地环境的复杂性，判断现阶段产品还不适合，于是先调整产品，半年之后才真正开始市场测试。\n第二步：摸清当地价格。直面规则弹性极大的市场，通过实地摸排搞清当地的定价逻辑与隐性规则，尽量打破信息差。以充电宝品类为例，部分虚标产品拉低了市场均价，导致同标准产品价格相差过大，本地采购商把这种价格当成了充电宝的合理价格与使用寿命，国内部分3C厂家因���误以为非洲是纯低价驱动的市场，但实际上非洲消费者同样需要好产品，这便与国内定价形成了巨大的信息差。\n第三步：做好市场调研，测试价格与市场接受度。由于非洲互联网使用起步较晚，本地信息壁垒极高，很多销售数据在国内搜索不到，必须依靠“笨办法”做实地摸排：先在本地市场投放部分产品，由本",
+    "content": "2026年，更多出海企业将重点从欧美转向更广阔的新兴市场。其中，东南亚仍是最大的基本盘，中东异军突起，进口与电商规模快速放量，非洲则仍是一片待垦之地。\n每个新兴市场有值得关注的机会，也有不容忽视的挑战。在东南亚，平台抽佣持续走高，叠加履约与合规成本，中小卖家的生存空间正被严重挤压；中东地区合规成本相对较高，非洲市场则需要解决物流、支付等“最后一公里”难题。\n在新的市场格局下，多元市场、多线作战已成为出海企业的“必修课”，意味着企业要同时在几张牌桌上做判断。\n2026年12月10日，36氪在厦门举办「深水规则」·出海系列超级会氪厅第五场活动，也是本系列的收官场。活动以“新兴市场掘金与年终盘点”为主题，邀请Egatee总裁助理兼副总经理凌哲、广大大数据研究院负责人李磊等嘉宾，分别从非洲市场的区域切分、AI与泛娱乐的新兴市场增长机遇等视角展开深入探讨，系统复盘2026年最有价值的变化，并与参会出海企业代表共同探讨2027年哪些方向值得重仓。\n\n非洲：54个国家的拼图与“看不见的规则”\n在超级观点环节，Egatee总裁助理、副总经理凌哲以《从产业端到非洲市场——选对市场，打通链路，做出增量》为主题进行分享。Egatee平台目前已覆盖尼日利亚、肯尼亚、坦桑尼亚等23个非洲国家，拥有80多万家精准本土采购商和3000余人的全职本土化团队。\n\n凌哲首先纠正了大多数出海企业对非洲的认知偏差：“非洲不是一个单一市场，而是54个国家、近16亿人口构成的多元市场。”他对比了其他海外市场的关键挑战：欧美正以关税和补贴强力推动制造业回流，但实际进展是结构性的；中东市场政策红利释放、高客单价高利润率且对中国品牌接受度强；东南亚本地配送网络强、电商发达，平台格局高度集中、流量已高度内卷；拉美市场的增量部分来自近岸外包，但红利主要集中在墨西哥。作为对比，非洲人均收入大致相当于中国2004—2005年水平，人口结构比当年的中国年轻得多，城镇化率也已超过中国2000年，因此常被视为全球“最后一个蓝海市场”。但细看非洲内部，受殖民历史与地理环境影响，不同地域的经济发展水平、政治体制和社会文化习俗差异极大：东非多国受英国影响颇深，肯尼亚、坦桑尼亚等国以高原山地气候为主，自然风景极佳；西非则被他形容为“规则弹性极大，看似无序、实则自成一套体系”，其中尼日利亚是非洲人口第一大国；南非社会经济底子相对较好，但正经历由“一党主导”向“多党联合”转变的政治转型。在语言上，北非以阿拉伯语为主，西非、中非以法语为主，东部、南部非洲以英语为主，此外斯瓦希里语是东非通用语言，安哥拉等葡语国家以葡萄牙语为官方语言，英、法、阿拉伯、葡四大语言基本覆盖全非。\n凌哲进一步介绍了非洲市场独特的宏观利好与微观红利。在区域一体化方面，非洲的区域经济组织众多，以东非共同体为例，其现有8个成员国之间跨国关税极低甚至免税，许多中国企业正以坦桑尼亚为中心建立区域市场，向周边国家辐射。在“一带一路”倡议下，中国对非基建、产业投资持续投入，为非洲经济高速增长提供了支持。从市场基本面来看，非洲拥有极其年轻的人口结构，年龄中位数约20岁，高出生率催生出对教育、儿童用品及基础设施（如五金建材、家装）的庞大需求；本地制造业基础薄弱，为中国中间品出口（如橡胶半成品、五金配件）和医疗器械（如一次性止血包）创造出巨大空间。此外，非洲本地市场的信息差较大，品牌集中度低。“企业只有做好渠道下沉，才能抢占空白市场。”凌哲说道。\n凌哲重点分享了非洲本地化运营的真实“踩坑”经验：非洲本地员工与中方员工成长的文化背景不同，对任务的完成标准、工作逻辑认知差异极大，管理必须以本地团队为主，不能照搬国内的管理模式。同时，非洲的物流、支付等“最后一公里”基建仍在完善中，这是入局必须补足的功课。\n\n凌哲将出海非洲的路径总结为四个步骤：\n第一步：实地看市场。他强烈建议企业在进入非洲前先实地考察，“不是去旅游，而是真正的去看市场，看渠道，看在售产品”，了解自己的产品是否具有价格竞争力。有企业原本因国内市场内卷而想转做非洲，实地调研后意识到当地环境的复杂性，判断现阶段产品还不适合，于是先调整产品，半年之后才真正开始市场测试。\n第二步：摸清当地价格。直面规则弹性极大的市场，通过实地摸排搞清当地的定价逻辑与隐性规则，尽量打破信息差。以充电宝品类为例，部分虚标产品拉低了市场均价，导致同标准产品价格相差过大，本地采购商把这种价格当成了充电宝的合理价格与使用寿命，国内部分3C厂家因此误以为非洲是纯低价驱动的市场，但实际上非洲消费者同样需要好产品，这便与国内定价形成了巨大的信息差。\n第三步：做好市场调研，测试价格与市场接受度。由于非洲互联网使用起步较晚，本地信息壁垒极高，很多销售数据在国内搜索不到，必须依靠“笨办法”做实地摸排：先在本地市场投放部分产品，由本地员",
     "sourceUrl": "https://36kr.com/p/4116132632430086?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -723,12 +753,12 @@
   },
   {
     "id": 165,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
     "title": "东南亚内卷、中东起量、非洲待垦，出海企业的2027年重仓方向在哪？｜超级会氪厅嘉宾金句",
-    "content": "2026年，越来越多出海企业把增长重心从欧美成熟市场，转向更广阔的新兴市场。 \n东南亚仍是最大的基本盘，但平台抽佣与履约合规成本持续走高，中小卖家的生存空间被严重挤压；中东异军突起，进口与电商规模快速放量，却绕不开更高的合规门槛；非洲仍是一片待垦之地，物流、支付等“最后��公里”难题依然待解。\n当单一市场的确定性红利消退，押注任何一个市场都不再是标准答案。多元市场、多线作战正成为出海企业的必修课——企业要同时在几张牌桌上做判断，既要看清机会，也要算清每一张牌桌上的成本与风险。\n2026年12月10日，36氪「深水规则」·出海系列超级会氪厅第五场落地厦门，也是本系列的收官场。围绕“新兴市场掘金与年终盘点”这一主题，Egatee总裁助理兼副总经理凌哲、广大大数据研究院负责人李磊两位实战派嘉宾，分别从非洲市场的区域切分、AI与泛娱乐的新兴市场增长机遇等视角，系统复盘2026年最有价值的变化，与到场出海企业代表一起，探清2027年哪些方向值得重仓。\n这场关于新兴市场与2027年风向的深度碰撞，值得更多出海从业者关注。\n以下为本场嘉宾的金句分享。",
+    "content": "2026年，越来越多出海企业把增长重心从欧美成熟市场，转向更广阔的新兴市场。 \n东南亚仍是最大的基本盘，但平台抽佣与履约合规成本持续走高，中小卖家的生存空间被严重挤压；中东异军突起，进口与电商规模快速放量，却绕不开更高的合规门槛；非洲仍是一片待垦之地，物流、支付等“最后一公里”难题依然待解。\n当单一市场的确定性红利消退，押注任何一个市场都不再是标准答案。多元市场、多线作战正成为出海企业的必修课——企业要同时在几张牌桌上做判断，既要看清机会，也要算清每一张牌桌上的成本与风险。\n2026年12月10日，36氪「深水规则」·出海系列超级会氪厅第五场落地厦门，也是本系列的收官场。围绕“新兴市场掘金与年终盘点”这一主题，Egatee总裁助理兼副总经理凌哲、广大大数据研究院负责人李磊两位实战派嘉宾，分别从非洲市场的区域切分、AI与泛娱乐的新兴市场增长机遇等视角，系统复盘2026年最有价值的变化，与到场出海企业代表一起，探清2027年哪些方向值得重仓。\n这场关于新兴市场与2027年风向的深度碰撞，值得更多出海从业者关注。\n以下为本场嘉宾的金句分享。",
     "sourceUrl": "https://36kr.com/p/4116120497587971?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -738,7 +768,7 @@
   },
   {
     "id": 164,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "36氪",
     "authorAvatar": "",
@@ -753,7 +783,7 @@
   },
   {
     "id": 160,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "郑廷旭",
     "authorAvatar": "",
@@ -768,7 +798,7 @@
   },
   {
     "id": 159,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "单玉喆",
     "authorAvatar": "",
@@ -783,7 +813,7 @@
   },
   {
     "id": 158,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "郑廷旭",
     "authorAvatar": "",
@@ -798,7 +828,7 @@
   },
   {
     "id": 157,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "郑廷旭",
     "authorAvatar": "",
@@ -813,7 +843,7 @@
   },
   {
     "id": 156,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "郑廷旭",
     "authorAvatar": "",
@@ -828,7 +858,7 @@
   },
   {
     "id": 155,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "爱范儿",
     "authorAvatar": "",
@@ -843,7 +873,7 @@
   },
   {
     "id": 154,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "刘学文",
     "authorAvatar": "",
@@ -858,7 +888,7 @@
   },
   {
     "id": 153,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "罗嘉阳",
     "authorAvatar": "",
@@ -872,53 +902,23 @@
     "likes": 65
   },
   {
-    "id": 130,
-    "timestamp": "13:41",
+    "id": 100,
+    "timestamp": "17:58",
     "date": "2026-12-18",
-    "author": "notfried",
+    "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "GTA VI Now Playable at 30 FPS on Linux",
-    "content": "Article URL: https://portwatch-vi.xyz/\nComments URL: https://news.ycombinator.com/item?id=50957790\nPoints: 533\n# Comments: 450",
-    "sourceUrl": "https://portwatch-vi.xyz/",
-    "sourceName": "Hacker News",
+    "title": "SpaceX Florida rocket launch: How to share photos of early morning liftoff - Florida Today",
+    "content": "SpaceX Florida rocket launch: How to share photos of early morning liftoff  Florida Today",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS21GaFppRjNBX2RDQW5yS1doenJNaWFMTklBVXJvQWN6LU9DNGRBTnJUX1RhRjB2ZWs1VHBkbDJKSldLa1JBVEVDcklxaHJZUFBnY2JjMDdCN0FZYVdZaUtYcjZlLVJpaENuUTZrQkZEWVZxOXh6WmdnQkVpVHNvMEFqellLNEtjMlZyeG1WM25UbWFrODdlOHRpcVotZnJqLXQyRVA2UGo5NGZRWG9sWlNiSTl3Y3NILTNqYVJibnZWUFFqMTlyX3NDQ05obDdtbGMyWA?oc=5",
+    "sourceName": "Google News",
     "tags": [
-      "产品"
+      "商业航天"
     ],
     "likes": 60
   },
   {
-    "id": 129,
-    "timestamp": "13:41",
-    "date": "2026-12-18",
-    "author": "Betelbuddy",
-    "authorAvatar": "",
-    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-    "content": "Article URL: https://arxiv.org/abs/2612.28930\nComments URL: https://news.ycombinator.com/item?id=50958326\nPoints: 99\n# Comments: 9",
-    "sourceUrl": "https://arxiv.org/abs/2612.28930",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 128,
-    "timestamp": "13:41",
-    "date": "2026-12-18",
-    "author": "modulovalue",
-    "authorAvatar": "",
-    "title": "Three bugs in Anthropic's verified Rattle parser",
-    "content": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/\nComments URL: https://news.ycombinator.com/item?id=50958822\nPoints: 505\n# Comments: 129",
-    "sourceUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 98,
-    "timestamp": "13:41",
+    "id": 96,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -933,8 +933,8 @@
     "likes": 60
   },
   {
-    "id": 97,
-    "timestamp": "13:41",
+    "id": 95,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -948,28 +948,13 @@
     "likes": 60
   },
   {
-    "id": 95,
-    "timestamp": "13:41",
+    "id": 92,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? - Ars Technica",
-    "content": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?  Ars Technica",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnUzcWIzelNLUFlDanJERUVRS0ZUczdhZmhlYWlWTDc4NmUwaV9zWXJpWmMwRFpPcDBIT25vS2N6UXBCX0dnUV9iTVF2VDJrbEkzTEFPeDVKMDdfcHpoX1haWDVWNlhxdFprMmJxZTdkWnFUdWIwdEdXN3VjT1lXZ25VcmxkRUtsdkRwODN0YTZmQm9taVk3ODVQMnVmYjhLdnVZb3RCUXZJajJGNWZ2bnZGOWM?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 94,
-    "timestamp": "13:41",
-    "date": "2026-12-18",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida - Spaceflight Now",
-    "content": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida  Spaceflight Now",
+    "title": "SpaceX launches Amazon Leo satellites from Florida - Spaceflight Now",
+    "content": "SpaceX launches Amazon Leo satellites from Florida  Spaceflight Now",
     "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
     "sourceName": "Google News",
     "tags": [
@@ -978,23 +963,8 @@
     "likes": 60
   },
   {
-    "id": 93,
-    "timestamp": "13:41",
-    "date": "2026-12-18",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX Florida rocket launch: How to share photos of early morning liftoff - Florida Today",
-    "content": "SpaceX Florida rocket launch: How to share photos of early morning liftoff  Florida Today",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS21GaFppRjNBX2RDQW5yS1doenJNaWFMTklBVXJvQWN6LU9DNGRBTnJUX1RhRjB2ZWs1VHBkbDJKSldLa1JBVEVDcklxaHJZUFBnY2JjMDdCN0FZYVdZaUtYcjZlLVJpaENuUTZrQkZEWVZxOXh6WmdnQkVpVHNvMEFqellLNEtjMlZyeG1WM25UbWFrODdlOHRpcVotZnJqLXQyRVA2UGo5NGZRWG9sWlNiSTl3Y3NILTNqYVJibnZWUFFqMTlyX3NDQ05obDdtbGMyWA?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 92,
-    "timestamp": "13:41",
+    "id": 91,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -1009,22 +979,7 @@
   },
   {
     "id": 88,
-    "timestamp": "13:41",
-    "date": "2026-12-18",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Who Is the Author of Bianca Censori? Her 10-Foot-Tall AI Robot Won’t Say - ARTnews.com",
-    "content": "Who Is the Author of Bianca Censori? Her 10-Foot-Tall AI Robot Won’t Say  ARTnews.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTRWeUdtc2VaMXVybmkzV2dKWUFnYkJBcGxaSjdMa1hOeF9PaE1OUm5laVcwdlBzaG1NeWZyTE1mbUJQVEF5aHdFNGNJR3NVcjRjVUJ5TV9VX2o2UnlqX3FlUklsVElpMDlZOEY1dDVUXzR0cDFmMXdEeDd4YWNKYi1JZTJ2SjFpVXV3UzZkWE5iTmhiaE1OTDRWMmw0MXEyMERpSXdtNGhPUnNwMVhv?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 86,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1038,8 +993,8 @@
     "likes": 60
   },
   {
-    "id": 85,
-    "timestamp": "13:41",
+    "id": 87,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1054,13 +1009,13 @@
   },
   {
     "id": 83,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians - WSJ",
-    "content": "Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians  WSJ",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
+    "title": "Who Is the Author of Bianca Censori? Her 10-Foot-Tall AI Robot Won’t Say - ARTnews.com",
+    "content": "Who Is the Author of Bianca Censori? Her 10-Foot-Tall AI Robot Won’t Say  ARTnews.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTRWeUdtc2VaMXVybmkzV2dKWUFnYkJBcGxaSjdMa1hOeF9PaE1OUm5laVcwdlBzaG1NeWZyTE1mbUJQVEF5aHdFNGNJR3NVcjRjVUJ5TV9VX2o2UnlqX3FlUklsVElpMDlZOEY1dDVUXzR0cDFmMXdEeDd4YWNKYi1JZTJ2SjFpVXV3UzZkWE5iTmhiaE1OTDRWMmw0MXEyMERpSXdtNGhPUnNwMVhv?oc=5",
     "sourceName": "Google News",
     "tags": [
       "机器人"
@@ -1068,8 +1023,38 @@
     "likes": 60
   },
   {
-    "id": 78,
-    "timestamp": "13:41",
+    "id": 80,
+    "timestamp": "17:58",
+    "date": "2026-12-18",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ - WSJ",
+    "content": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ  WSJ",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 76,
+    "timestamp": "17:58",
+    "date": "2026-12-18",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
+    "content": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda  The Guardian",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "模型"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 74,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -1083,8 +1068,8 @@
     "likes": 60
   },
   {
-    "id": 72,
-    "timestamp": "13:41",
+    "id": 73,
+    "timestamp": "17:58",
     "date": "2026-12-18",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -1099,7 +1084,7 @@
   },
   {
     "id": 107,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Michelle Kim",
     "authorAvatar": "",
@@ -1114,7 +1099,7 @@
   },
   {
     "id": 106,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Casey Crownhart",
     "authorAvatar": "",
@@ -1129,7 +1114,7 @@
   },
   {
     "id": 105,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -1144,7 +1129,7 @@
   },
   {
     "id": 104,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Jessica Hamzelou",
     "authorAvatar": "",
@@ -1159,7 +1144,7 @@
   },
   {
     "id": 140,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Emily Mullin",
     "authorAvatar": "",
@@ -1174,7 +1159,7 @@
   },
   {
     "id": 139,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Will Knight",
     "authorAvatar": "",
@@ -1190,7 +1175,7 @@
   },
   {
     "id": 138,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Joel Khalili",
     "authorAvatar": "",
@@ -1205,7 +1190,7 @@
   },
   {
     "id": 137,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "Brian Barrett, Zoë Schiffer, Tess Owen",
     "authorAvatar": "",
@@ -1220,7 +1205,7 @@
   },
   {
     "id": 99,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -1234,8 +1219,23 @@
     "likes": 60
   },
   {
-    "id": 96,
-    "timestamp": "13:41",
+    "id": 97,
+    "timestamp": "17:58",
+    "date": "2026-12-17",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "Vandenberg marks 85th launch of 2026 as SpaceX rocket lights up California sky - KTLA",
+    "content": "Vandenberg marks 85th launch of 2026 as SpaceX rocket lights up California sky  KTLA",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hNHhPbEgtRXgtWXlwek5DcFh6cERiRHNpUC0zSjM1TTgzOWxvaG1nSDNlNmFFb2JINE93RmZXX051VHF1LXFoY0dfVE5FanE5ZnhncUVSOGwxQ3pWbWljb3dmZWlmWU1oNFRIWFVvelF2VzV3QWFN0gF8QVVfeXFMTUlEN0ZoN2FyUGtCNE1PZjdkMXlGMUk2WEpzc0JRS19zSEwyTDI2bENTX3hnQ0dHVlNLcHRxV1l4M2t5bl9FLTFwb21QREVmYnF3OHNQZVNwTzR0RmVlazZfckJqVUJpNjZ1RGUxc216bTdnc1BCRzBDZl9lNA?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 94,
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -1250,22 +1250,7 @@
   },
   {
     "id": 90,
-    "timestamp": "13:41",
-    "date": "2026-12-17",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "AI’s next frontier is the factory floor - Financial Times",
-    "content": "AI’s next frontier is the factory floor  Financial Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1FBQzlpZlVRNmdBNFNXV3RJd1BHTFRzbm5XanNzQW9LeVdPU25tWG9jMEp3TjBIdXA0SUEzd3BfbzZlR3Q3LTU2eFFRSkR4WUdKNzBqZTZEbWpDMDk2Mi03M3VydzRwTFZOOFM4TE90YVdrb3paRlhhcWNBRWcxbzdRc2k?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 89,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1279,8 +1264,8 @@
     "likes": 60
   },
   {
-    "id": 82,
-    "timestamp": "13:41",
+    "id": 89,
+    "timestamp": "17:58",
     "date": "2026-12-17",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1294,8 +1279,23 @@
     "likes": 60
   },
   {
+    "id": 85,
+    "timestamp": "17:58",
+    "date": "2026-12-17",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Beyond the hype: The race to bring robots into everyday life in Asia - CNBC",
+    "content": "Beyond the hype: The race to bring robots into everyday life in Asia  CNBC",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
     "id": 113,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-16",
     "author": "Kathy Pretz",
     "authorAvatar": "",
@@ -1313,7 +1313,7 @@
   },
   {
     "id": 110,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-16",
     "author": "MIT Technology Review Insights",
     "authorAvatar": "",
@@ -1328,7 +1328,7 @@
   },
   {
     "id": 109,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-16",
     "author": "Amit Katwala",
     "authorAvatar": "",
@@ -1343,7 +1343,7 @@
   },
   {
     "id": 108,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-16",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -1357,23 +1357,23 @@
     "likes": 80
   },
   {
-    "id": 87,
-    "timestamp": "13:41",
+    "id": 86,
+    "timestamp": "17:58",
     "date": "2026-12-16",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
-    "content": "Advancing the Model Hardware Standard with Arm  Anthropic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
+    "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI - Yahoo Finance",
+    "content": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI  Yahoo Finance",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "模型"
+      "机器人"
     ],
     "likes": 60
   },
   {
-    "id": 81,
-    "timestamp": "13:41",
+    "id": 82,
+    "timestamp": "17:58",
     "date": "2026-12-16",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1388,23 +1388,23 @@
     "likes": 60
   },
   {
-    "id": 71,
-    "timestamp": "13:41",
+    "id": 81,
+    "timestamp": "17:58",
     "date": "2026-12-16",
-    "author": "\"artificial intelligence\" - Google News",
+    "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times",
-    "content": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.  The New York Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+    "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
+    "content": "Advancing the Model Hardware Standard with Arm  Anthropic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "产品"
+      "模型"
     ],
     "likes": 60
   },
   {
     "id": 114,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-15",
     "author": "TARSBOT",
     "authorAvatar": "",
@@ -1421,7 +1421,7 @@
   },
   {
     "id": 115,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-14",
     "author": "Robert Schneider",
     "authorAvatar": "",
@@ -1437,7 +1437,7 @@
   },
   {
     "id": 61,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-11",
     "author": "theorchid",
     "authorAvatar": "",
@@ -1452,7 +1452,7 @@
   },
   {
     "id": 35,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-11",
     "author": "sfkgtbor",
     "authorAvatar": "",
@@ -1467,7 +1467,7 @@
   },
   {
     "id": 117,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-11",
     "author": "Allison Stanger",
     "authorAvatar": "",
@@ -1485,7 +1485,7 @@
   },
   {
     "id": 116,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-11",
     "author": "Natalie Zundel",
     "authorAvatar": "",
@@ -1503,7 +1503,7 @@
   },
   {
     "id": 119,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-09",
     "author": "Emily Waltz",
     "authorAvatar": "",
@@ -1521,7 +1521,7 @@
   },
   {
     "id": 118,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-09",
     "author": "Alexander Brem",
     "authorAvatar": "",
@@ -1539,7 +1539,7 @@
   },
   {
     "id": 120,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-07",
     "author": "Julianne Pepitone",
     "authorAvatar": "",
@@ -1557,7 +1557,7 @@
   },
   {
     "id": 68,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-12-06",
     "author": "supermatt",
     "authorAvatar": "",
@@ -1572,7 +1572,7 @@
   },
   {
     "id": 53,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-11-14",
     "author": "ls612",
     "authorAvatar": "",
@@ -1587,7 +1587,7 @@
   },
   {
     "id": 44,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-11-03",
     "author": "nharada",
     "authorAvatar": "",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": 36,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-09-22",
     "author": "OfficialTurkey",
     "authorAvatar": "",
@@ -1617,7 +1617,7 @@
   },
   {
     "id": 48,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-09-11",
     "author": "nickabe",
     "authorAvatar": "",
@@ -1632,7 +1632,7 @@
   },
   {
     "id": 33,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-09-03",
     "author": "kibae",
     "authorAvatar": "",
@@ -1647,7 +1647,7 @@
   },
   {
     "id": 65,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-08-03",
     "author": "MaxMussio",
     "authorAvatar": "",
@@ -1662,7 +1662,7 @@
   },
   {
     "id": 39,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-07-09",
     "author": "logickkk1",
     "authorAvatar": "",
@@ -1677,7 +1677,7 @@
   },
   {
     "id": 58,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-06-16",
     "author": "itsmarcelg",
     "authorAvatar": "",
@@ -1692,7 +1692,7 @@
   },
   {
     "id": 69,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-06-07",
     "author": "poisonfountain",
     "authorAvatar": "",
@@ -1707,7 +1707,7 @@
   },
   {
     "id": 55,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-06-06",
     "author": "maltalex",
     "authorAvatar": "",
@@ -1723,7 +1723,7 @@
   },
   {
     "id": 60,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-06-04",
     "author": "tristanj",
     "authorAvatar": "",
@@ -1738,7 +1738,7 @@
   },
   {
     "id": 12,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-06-03",
     "author": "lordleft",
     "authorAvatar": "",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": 9,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-05-27",
     "author": "theorchid",
     "authorAvatar": "",
@@ -1768,7 +1768,7 @@
   },
   {
     "id": 7,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-05-15",
     "author": "reasonableklout",
     "authorAvatar": "",
@@ -1783,7 +1783,7 @@
   },
   {
     "id": 37,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-04-23",
     "author": "rd",
     "authorAvatar": "",
@@ -1798,7 +1798,7 @@
   },
   {
     "id": 1,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-03-11",
     "author": "usefulposter",
     "authorAvatar": "",
@@ -1813,7 +1813,7 @@
   },
   {
     "id": 8,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-02-24",
     "author": "Qem",
     "authorAvatar": "",
@@ -1828,7 +1828,7 @@
   },
   {
     "id": 5,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-02-12",
     "author": "scottshambaugh",
     "authorAvatar": "",
@@ -1843,7 +1843,7 @@
   },
   {
     "id": 40,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2026-02-05",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -1858,7 +1858,7 @@
   },
   {
     "id": 67,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-10-09",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": 34,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-08-07",
     "author": "rd",
     "authorAvatar": "",
@@ -1888,7 +1888,7 @@
   },
   {
     "id": 41,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-07-23",
     "author": "hakonjdjohnsen",
     "authorAvatar": "",
@@ -1903,7 +1903,7 @@
   },
   {
     "id": 62,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-07-15",
     "author": "SwoopsFromAbove",
     "authorAvatar": "",
@@ -1918,7 +1918,7 @@
   },
   {
     "id": 4,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-06-02",
     "author": "tabletcorry",
     "authorAvatar": "",
@@ -1933,7 +1933,7 @@
   },
   {
     "id": 70,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-05-06",
     "author": "felixrieseberg",
     "authorAvatar": "",
@@ -1948,7 +1948,7 @@
   },
   {
     "id": 43,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-03-12",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -1964,7 +1964,7 @@
   },
   {
     "id": 66,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2025-01-25",
     "author": "gradus_ad",
     "authorAvatar": "",
@@ -1979,7 +1979,7 @@
   },
   {
     "id": 63,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-09-12",
     "author": "fofoz",
     "authorAvatar": "",
@@ -1994,7 +1994,7 @@
   },
   {
     "id": 10,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-08-29",
     "author": "iancarroll",
     "authorAvatar": "",
@@ -2009,7 +2009,7 @@
   },
   {
     "id": 14,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-08-20",
     "author": "bx376",
     "authorAvatar": "",
@@ -2024,7 +2024,7 @@
   },
   {
     "id": 49,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-08-03",
     "author": "pedrodelfino",
     "authorAvatar": "",
@@ -2039,7 +2039,7 @@
   },
   {
     "id": 3,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-07-23",
     "author": "atgctg",
     "authorAvatar": "",
@@ -2054,7 +2054,7 @@
   },
   {
     "id": 32,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-05-13",
     "author": "Lealen",
     "authorAvatar": "",
@@ -2069,7 +2069,7 @@
   },
   {
     "id": 2,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2024-02-27",
     "author": "todsacerdoti",
     "authorAvatar": "",
@@ -2084,7 +2084,7 @@
   },
   {
     "id": 6,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2023-12-06",
     "author": "dmotz",
     "authorAvatar": "",
@@ -2099,7 +2099,7 @@
   },
   {
     "id": 64,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2023-12-03",
     "author": "plibither8",
     "authorAvatar": "",
@@ -2114,7 +2114,7 @@
   },
   {
     "id": 31,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2023-03-14",
     "author": "e0m",
     "authorAvatar": "",
@@ -2129,7 +2129,7 @@
   },
   {
     "id": 38,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2023-02-09",
     "author": "squidhunter",
     "authorAvatar": "",
@@ -2144,7 +2144,7 @@
   },
   {
     "id": 46,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2022-11-16",
     "author": "zikohh",
     "authorAvatar": "",
@@ -2159,7 +2159,7 @@
   },
   {
     "id": 23,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2022-10-15",
     "author": "abrax3141",
     "authorAvatar": "",
@@ -2174,7 +2174,7 @@
   },
   {
     "id": 24,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2022-05-07",
     "author": "carlycue",
     "authorAvatar": "",
@@ -2189,7 +2189,7 @@
   },
   {
     "id": 29,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2021-09-22",
     "author": "7d7n",
     "authorAvatar": "",
@@ -2204,7 +2204,7 @@
   },
   {
     "id": 18,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2021-09-02",
     "author": "cratermoon",
     "authorAvatar": "",
@@ -2219,7 +2219,7 @@
   },
   {
     "id": 52,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2020-05-30",
     "author": "tosh",
     "authorAvatar": "",
@@ -2234,7 +2234,7 @@
   },
   {
     "id": 13,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2020-01-04",
     "author": "ckcheng",
     "authorAvatar": "",
@@ -2249,7 +2249,7 @@
   },
   {
     "id": 11,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2019-11-13",
     "author": "jbredeche",
     "authorAvatar": "",
@@ -2264,7 +2264,7 @@
   },
   {
     "id": 30,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2019-10-10",
     "author": "hughzhang",
     "authorAvatar": "",
@@ -2279,7 +2279,7 @@
   },
   {
     "id": 27,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2019-07-30",
     "author": "oldgun",
     "authorAvatar": "",
@@ -2294,7 +2294,7 @@
   },
   {
     "id": 47,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2019-07-01",
     "author": "dankohn1",
     "authorAvatar": "",
@@ -2309,7 +2309,7 @@
   },
   {
     "id": 42,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2019-02-13",
     "author": "grzm",
     "authorAvatar": "",
@@ -2324,7 +2324,7 @@
   },
   {
     "id": 15,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2018-10-15",
     "author": "superfx",
     "authorAvatar": "",
@@ -2339,7 +2339,7 @@
   },
   {
     "id": 17,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2018-05-10",
     "author": "e15ctr0n",
     "authorAvatar": "",
@@ -2355,7 +2355,7 @@
   },
   {
     "id": 56,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2018-03-23",
     "author": "middle1",
     "authorAvatar": "",
@@ -2370,7 +2370,7 @@
   },
   {
     "id": 21,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2018-03-01",
     "author": "matant",
     "authorAvatar": "",
@@ -2385,7 +2385,7 @@
   },
   {
     "id": 51,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2018-02-06",
     "author": "mpweiher",
     "authorAvatar": "",
@@ -2400,7 +2400,7 @@
   },
   {
     "id": 22,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2017-12-14",
     "author": "flor1s",
     "authorAvatar": "",
@@ -2415,7 +2415,7 @@
   },
   {
     "id": 20,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2017-09-02",
     "author": "nshr",
     "authorAvatar": "",
@@ -2430,7 +2430,7 @@
   },
   {
     "id": 26,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2017-03-20",
     "author": "jasikpark",
     "authorAvatar": "",
@@ -2445,7 +2445,7 @@
   },
   {
     "id": 54,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2017-02-27",
     "author": "runesoerensen",
     "authorAvatar": "",
@@ -2460,7 +2460,7 @@
   },
   {
     "id": 59,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2016-11-17",
     "author": "phenylene",
     "authorAvatar": "",
@@ -2475,7 +2475,7 @@
   },
   {
     "id": 25,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2016-10-15",
     "author": "georgehdd",
     "authorAvatar": "",
@@ -2490,7 +2490,7 @@
   },
   {
     "id": 16,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2016-10-08",
     "author": "BucketSort",
     "authorAvatar": "",
@@ -2505,7 +2505,7 @@
   },
   {
     "id": 28,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2016-05-18",
     "author": "hurrycane",
     "authorAvatar": "",
@@ -2521,7 +2521,7 @@
   },
   {
     "id": 45,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2016-03-17",
     "author": "doener",
     "authorAvatar": "",
@@ -2536,7 +2536,7 @@
   },
   {
     "id": 57,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2015-12-22",
     "author": "clessg",
     "authorAvatar": "",
@@ -2551,7 +2551,7 @@
   },
   {
     "id": 19,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2015-04-16",
     "author": "seanlevan",
     "authorAvatar": "",
@@ -2566,7 +2566,7 @@
   },
   {
     "id": 50,
-    "timestamp": "13:41",
+    "timestamp": "17:58",
     "date": "2014-12-03",
     "author": "r721",
     "authorAvatar": "",
