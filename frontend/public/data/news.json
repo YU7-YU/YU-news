@@ -1,790 +1,309 @@
 [
   {
-    "id": 150,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yasmin Salehi (McGill University), Neda Kordjazi (Amazon), Mariam Dundua (Amazon), Vishaal Kapoor (A",
+    "id": 160,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "36氪",
     "authorAvatar": "",
-    "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
-    "content": "arXiv:2612.39997v1 Announce Type: new \nAbstract: Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline with a fine-tuned span highlighter, four grouping methods, and an optional classifier for rejecting nonclaim passages, on human-annotated technical documentation for a commercial cloud computing service. Across five paired seeds, the precision-constrained configuration with the highest validation F1 reaches $71.02 \\pm 3.93$% precision, $58.68 \\pm 1.83$% recall, and $64.19 \\pm 1.46$ exact-EAV F1 on a test set containing claims and nonclaims. A policy-guided zero-shot LLM baseline reaches 57.14 exact-EAV F1 on the same test set. Rejecting passages classified as nonclaims increases mean test precision at the cost of recall. Diagnostic experiments that supply gold entity, attribute, and value spans improve mean F1 for three grouping methods but lower it for the fourth when model weights and decision rules remain fixed.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39997",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 149,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Juli Huang, Michael Li, Jillian Chang",
-    "authorAvatar": "",
-    "title": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
-    "content": "arXiv:2612.39972v1 Announce Type: new \nAbstract: How much does a medical sycophancy score depend on who grades the answer and how long the model can respond? We evaluated Qwen3.5-2B before and after supervised fine-tuning on reference answers. We asked medical questions with and without a stated belief. At a limit of 1,024 tokens, we graded the same 700 answers from the pretrained model five ways. The share marked correct ranged from 21.0% to 73.9%. Changing the grading model shifted scores more than swapping the two rubrics we tested. At 256 tokens, 98.1% of pretrained answers and 88.4% of fine-tuned answers reached the limit. With a longer budget, the estimated gain from fine-tuning shrank under two graders and grew under a third. Evidence for this difference weakened when we excluded questions shared with training. After fine-tuning, graders flagged fewer unwarranted corrections of true beliefs. On Cancer-Myth, all three graders also credited the model with fewer corrections of false premises. Human raters have yet to assess these answers.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39972",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 148,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Daniel Zhang, Zheng Ma, Jiazhen Chen, Jiacheng Chen, Ali Ghodsi",
-    "authorAvatar": "",
-    "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
-    "content": "arXiv:2612.39962v1 Announce Type: new \nAbstract: A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from a trained router, discard the model weights and train a new model with the table fixed. On OpenWebText, the table recovers 85% of the router's reduction in validation loss over a 124M-parameter GPT-2 at comparable compute. When we exchange rows among tokens of equal width and similar frequency, recovery falls to 60%. Each group runs almost as often as before, yet, at our default learning rate, loss rises in all eight paired comparisons at 51M and 124M. At 51M, tables also transfer across seeds and corpora. These default-rate results suggest that a router learns a reusable pattern of parameter sharing, which a new model can use without contextual routing. Whether its value lies in sharing within layers or alignment across layers remains open.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39962",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 147,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Arman Sarvardin, Adiyet Yerlanuly",
-    "authorAvatar": "",
-    "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
-    "content": "arXiv:2612.39960v1 Announce Type: new \nAbstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This paper sets out to close that gap on standard consumer hardware. We deployed a private, OpenAI-compatible MLX server on an Apple M4 Pro with 48 GB of unified memory, ran a pilot study with both a dense and a mixture-of-experts (MoE) model and then went on to evaluate three local and seven hosted configurations on the same 57 tasks (spanning mathematics, knowledge, instruction following, code, tool calling, refusals and retrieval from contexts of up to 32k tokens). The MoE model was 6x faster than the dense model at the same accuracy. The best local configuration got 55/56 of the graded tasks correct (the best hosted models got 56/56), and returned the first token in 0.19-0.35 s (all hosted models took 0.86-2.30 s). Hosted models were, however, 1.6-6.1x faster at generating text, and it took 70-89 s to answer a question on a 32k-token document locally compared to 2.0-3.7 s in the cloud. The results show that a single consumer machine can be a private assistant for short tasks at no cost per request, with the main limitation being long-context work.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39960",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 146,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Alexander Gerstenberger, Kazuki Irie, Pavel Golik, Eugen Beck, Hermann Ney",
-    "authorAvatar": "",
-    "title": "Domain Robust, Fast, And Compact Neural Language Models",
-    "content": "arXiv:2612.39947v1 Announce Type: new \nAbstract: Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain robust, but reasonable in model size and fast for evaluation. We combine knowledge distillation from pretrained domain expert language models with the noise contrastive estimation (NCE) loss. Knowledge distillation allows to train a single student model which is both compact and domain robust, while the use of NCE loss makes the model self-normalized, which enables fast evaluation. We conduct experiments on a large English multi-domain speech recognition dataset provided by AppTek. The resulting student model is of the size of one domain expert, while it gives similar perplexities as various teacher models on their expert domain; the model is self-normalized, allowing for 30% faster first pass decoding than the naive models which require the full soft- max computation, and finally it gives improvements of more than 8% relative in terms of word error rate over a large multidomain 4-gram count model trained on more than 10 B words.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39947",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 145,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Can Bing\\\"ol, M. Ali Bayram",
-    "authorAvatar": "",
-    "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
-    "content": "arXiv:2612.39880v1 Announce Type: new \nAbstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling Leaderboard (TFCL), Gemma-4-26B-A4B-it leads at 90.94%, but its 1.01-point advantage over Nemotron has a paired 95% interval of $[-1.93,4.17]$. Removing stops and then easy decisions widens median pairwise gaps (2.76, 3.69, 4.17 points) without increasing Holm-adjusted detections (50, 44, 43 of 136). Among the 14 configurations scoring at least 80% on the filtered Main metric, none of 91 contrasts survives correction on Decision or Main. Across three runs per model, 16--24 Decision positions vary in correctness, and MiMo and Nemotron exchange rank under different scoring rules. ALET highlights why aggregate scores should be accompanied by paired uncertainty, error profiles and repeat variability.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39880",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型",
-      "Agent"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 144,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Jiaqi Xu, Xianghe Liu, Sun Tao, Siqi Wang",
-    "authorAvatar": "",
-    "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
-    "content": "arXiv:2612.39864v1 Announce Type: new \nAbstract: When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionnaires from DAM. Among 152 people with identical answers about energy, self-worth and concentration, speech raised the area under the ROC curve (AUC) from 0.50 to 0.60 for a total score of at least 10. In the full test partition (4,195 people), a policy asking up to five questions averaged 4.07 items. Compared with three fixed questions plus speech, it reduced false negatives from 151 to 99 and false positives from 213 to 135. In a post hoc comparison at the same total item budget, a response-independent policy yielded an expected 189 false negatives and 125 false positives. We also tested whether highlighting these three symptoms helped classify Chinese interview transcripts from 1,275 MMPsy respondents. Participant-level cross-validation gave an AUC of 0.8410 for the full-text baseline and 0.8414 after weighting symptom-related passages (paired difference 0.0004, 95% interval -0.0019 to 0.0027). Follow-up answers helped recover questionnaire thresholds in DAM. In MMPsy, emphasizing language about the same symptoms added little to the full-text model. Both studies used questionnaire totals as their reference.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39864",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 143,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Tianqi Xia, Luyan Zhang",
-    "authorAvatar": "",
-    "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
-    "content": "arXiv:2612.39838v1 Announce Type: new \nAbstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the error differences between full, no-vision, and no-audio predictions of a fixed reference on the same degraded utterance. Visual-preservation and audio-restraint objectives, together with clean-path supervision, guide the backbone's native fusion predictor. On CMU-MOSI and CMU-MOSEI, RUMI improves degradation-adapted DCAF, with the largest gains under severe masking. Under matched training on three ASR transcript sources, RUMI outperforms both no-utility and randomized-selection controls. We also implement route-derived supervision on MMIM. Reference routes are discarded after training, retaining the original single-pass inference graph. Code: https://github.com/tqxia77/RUMI.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39838",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 142,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Jiayi Chen, Guiling Wang",
-    "authorAvatar": "",
-    "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
-    "content": "arXiv:2612.39825v1 Announce Type: new \nAbstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns with a cross-encoder, and answers with one call of a 1.7B reader. It runs end to end on an Android phone, an iPhone and a Raspberry Pi 5. It is far cheaper than memory written by a local LLM and, at a small reader with full evidence, not shown to be less accurate. A new turn is searchable moments after it arrives, even while the phone is answering, and storing a session costs a few joules, a fraction of what three published LLM writers cost on the same phone. On LoCoMo and a held-out benchmark, HandyMem outperforms at least nine of eleven local configurations of published systems, and still most even when they get its date resolver, a key component.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39825",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 141,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Liqiang Jing, Xinya Du",
-    "authorAvatar": "",
-    "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
-    "content": "arXiv:2612.39779v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which weights each judge by how well its own answers are rated by its peers. PeerEval reports bootstrap confidence intervals, rank upper bounds and Elo-scale ratings, and diagnoses judge self-preference and position bias. It is available as a pip-installable package with a command-line interface for generating answers, judging and scoring, and as an interactive leaderboard. In a case study with seven models, three benchmarks and 40,156 pairwise judgments, every judge favors its own answers, by up to 36 percentage points, and peer weighting removes the influence of a judge that mostly follows display order. Against human votes from LMArena, the peer-weighted panel agrees with people more often than single judges and an unweighted panel.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39779",
-    "sourceName": "ArXiv NLP",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 140,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Chi-En Chiang, Wei-Zhen Liang, Jingqiu Chen, Xin Qiao, Violeta Tsolova, Haw Yen, Stephen Scott, Zong",
-    "authorAvatar": "",
-    "title": "VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies",
-    "content": "arXiv:2612.40080v1 Announce Type: new \nAbstract: Most grapevine disease recognition studies rely on close-up imagery and extensive manual annotation. This study presents VineFuse, a pipeline that recognizes foliar disease in whole-canopy images from fixed edge computing cameras using few annotated images. In 2024, eight cameras collected 1,500 images of muscadine grapevines at a research vineyard in Florida, and each canopy was divided into 640 by 640 px tiles. The tiles of 100 images were labeled background, diseased (angular leaf spot or black rot), or healthy, and the other 44,205 tiles were left unlabeled. Two diffusion models turned healthy leaves in the training tiles into diseased ones: a harmonization model matched a pasted diseased leaf from a public dataset to the lighting and color of the canopy, and an in-place translation model redrew a healthy leaf as diseased. A ConvNeXt V2-Tiny encoder was pretrained with self-supervision on the unlabeled tiles, and classifiers were trained on the real tiles of 5 to 62 annotated images, alone or with harmonized or translated tiles. On 500 test tiles from the 2026 season, classifiers trained on five annotated images reached a macro-F1 of 0.537 with real tiles alone, 0.786 with harmonized tiles, and 0.855 with translated tiles; with all 62 images, 0.689, 0.878, and 0.937. Classifiers trained on five annotated images with synthetic tiles outperformed those trained on all 62 without them. Exported to NCNN, a classifier trained with translated tiles processed an image on the camera's Raspberry Pi 5 in at most 195.7 s, within the 30-min capture interval.",
-    "sourceUrl": "https://arxiv.org/abs/2612.40080",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 139,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Sulagna Saha, Othmane Echchabi, Hugo Baudchon, Helene Muller-Landau, Gonzalo Rivas-Torres, Etienne L",
-    "authorAvatar": "",
-    "title": "TropiX: Benchmarking Cross-Scale Knowledge Distillation for Tropical Tree Species Classification",
-    "content": "arXiv:2612.40073v1 Announce Type: new \nAbstract: Accurate mapping of tropical tree species is vital for monitoring biodiversity loss and guiding climate interventions. While drone imagery increasingly supports automated monitoring, widely available drones yield coarse-resolution images (crown-view), and annotations are long-tailed given high species diversity. Millimeter-resolution images (close-up) provide finer detail but cannot be collected at scale. Since foundation models such as DINOv3 excel at fine-grained species recognition, we ask whether their capacities on close-ups can be leveraged during training to classify species from crown-view images alone at deployment. We introduce TropiX, a benchmark for fine-grained species classification via cross-scale distillation, pairing spatially-aligned crown-view and close-up images, along with unlabeled cross-scale pairs, at two tropical sites (Panama, 65 species; Ecuador, 157 species). Under a unified protocol, we evaluate 22 teacher-based methods spanning labeled, unlabeled-set distillation and pseudo-labeling, and 13 teacher-free long-tailed baselines. We find that close-up distillation meaningfully improves crown-view classifiers, with long-tail classes remaining a key challenge. We propose a simple reweighting of unlabeled-set distillation based on teacher and student confidence, which matches or exceeds state-of-the-art methods, especially on tail classes. This knowledge transfer paves the way for more accurate large-scale forest monitoring. We release ML-ready data, splits and code.",
-    "sourceUrl": "https://arxiv.org/abs/2612.40073",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 138,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yiran Luo, Souradeep Mukhopadhyay, Rishabh Baral, Yezhou Yang, Chitta Baral",
-    "authorAvatar": "",
-    "title": "\"Draw Me the Moon that Looks Like a Boat\": Evaluating Visual Simile Canonicity in Text-to-Image Models",
-    "content": "arXiv:2612.39991v1 Announce Type: new \nAbstract: When a text-to-image (T2I) model is asked for \"a curved moon\", it will draw a crescent with ease. However, when it is prompted with a simile such as \"a moon that looks like a boat\", it often draws a plain boat, a moon beside a boat, a full moon, or a moon with apparent masts and sails. This is because what \"looks like\" implicates shifts with every pair of things being compared to in the prompt, e.g., a moon that resembles a boat takes a boat's curve, while a cherry that resembles a ruby takes a ruby's color. To bridge this gap, we formalize the Visual Simile Generation (VSG) task: given a simile in the form of \"A that look(s) like B\", a T2I model must (1) install A as the dominant subject, (2) identify and transfer the implicated attribute from the comparison object B onto A, and (3) render no concrete features of B literally. We curate VSG-Bench, consisting of 549 simile prompts spanning 13 resemblance relations over four axes. At evaluation, each prompt licenses the one attribute of B a generation is expected to transfer, and names the concrete features of B it must leave out. We also establish the composite CanonScore metric, which scores a generation on each of the three requirements separately: CS_anchor for the subject, CS_resem for the transferred attribute, and CS_bound for staying clear of B's concrete features. We benchmark 16 recent T2I systems spanning various architectures. We find no current T2I system can satisfy all three requirements simultaneously. More significantly, corroborated by human raters, our full paradigm effectively exposes the resemblance-literalization tradeoff: the T2I systems conveying the intended resemblance attribute best are also the ones literalizing the most of the comparison objects. We open-source our data and code at https://fpsluozi.github.io/VSG/",
-    "sourceUrl": "https://arxiv.org/abs/2612.39991",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "模型",
-      "商业航天"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 137,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yuhan Wu, Jenmy Zhang",
-    "authorAvatar": "",
-    "title": "PhysFauna: World-Grounded 3D Quadruped Motion Across Species",
-    "content": "arXiv:2612.39975v1 Announce Type: new \nAbstract: Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion capture, limited public 3D quadruped mocap exists mostly for dogs and horses. In our experiments, a model trained on these datasets alone struggles to reconstruct some poses in the wild. We introduce PhysFauna, a two-phase framework for recovering world-space 3D quadruped motion from monocular video. In the first phase, an offline optimizer estimates camera motion and bone lengths per clip, solves for rigid-body balance and contacts, and refines limb poses with inverse kinematics. A shared skeleton and simplified dynamics model yield 20,906 quality-scored trajectories across 23 species. In the second phase, we combine these trajectories with motion capture to train a Temporal Transformer, weighting supervision by reconstruction quality and augmenting camera estimates with noise. Without species labels, the network estimates bone lengths separately for each clip and holds them fixed across frames. On 584 paired wildlife clips we characterize paw motion without assuming known contacts. On moving-camera renders of one held-out horse, our sequence model recovers relative foot configuration more accurately than the single-image methods AniMer and 3D-Fauna and reduces pose error relative to the kinematic stage of PhysPony. We demonstrate two uses of the reconstructed motions in character animation: retargeting them to skinned meshes and using them as tracking targets for physics-based control. Project page: https://yuhan-wu.xyz/PhysFauna/.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39975",
-    "sourceName": "ArXiv 视觉",
+    "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+    "content": "今日热点导览\n宇树科技王兴兴新公司名叫芯生创新\n俞敏洪卸任东方甄选法定代表人\n羲禾科技登陆A股，中一签浮盈超10万\n智源发布并开源跨物种多模态神经数据统一编码器BrainToken\nOPPO A7 Ultra正式发布\nTOP3大新闻\n京东年终奖公布：绩效A+员工将获12倍月薪\n据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。\n京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未达预期的情况下，仍然保证90%拿满年终奖。（第一财经）\n散户大举抄底英伟达\n尽管英伟达股价已较历史高点下跌逾四成，散户仍在大举逢低买入这家人工智能（AI）芯片巨头的股票。今年第四季度以来，英伟达一只股票就占据了美股散户净买入总额的36%。\n然而，在散户持续抄底之际，美国互联网券商Robinhood旗下的投资管理团队却已降低对英伟达的配置，其首席投资官目前更加青睐存储芯片制造商美光科技。专业投资人士之间也存在分歧。随着华尔街对英伟达的盈利预期逆势上调，部分投资人士认为，此轮股价调整已经创造了难得的买入机会。(财联社)\n长鑫科技:首次回购公司股份1352.04万股，支付5亿元\n36氪获悉，长鑫科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币25亿元且不超过人民币50亿元，回购价格不超过人民币63.78元/股，回购股份用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。2026年12月25日，公司首次通过上海证券交易所系统以集中竞价交易方式回购公司股份1352.04万股，占公司总股本678.84亿股的比例为0.02%，回购成交最高价37.41元/股，最低价36.53元/股，支付资金总额为人民币5亿元(不含交易费用)。\nAI最前沿\n智源发布并开源跨物种多模态神经数据统一编码器BrainToken\n36氪获悉，北京智源人工智能研究院正式发布并全面开源跨物种、多模态神经科学数据统一编码器BrainToken。BrainToken首次将人类、猕猴与小鼠三大核心模式生物的8类神经活动与行为生理记录映射至同一套离散词表（One Vocabulary），实现异构脑信号的标准化表征。\n招聘信息显示OpenAI筹建“人工智能转型学院”\n根据本周发布的一则招聘启事，OpenAI正在筹建一所“人工智能转型学院”。该学院旨在成为一个“关于各类组织如何借助人工智能实现变革，并开展相关研究、教学及公共讨论的全球中心”。OpenAI将为该学院负责人提供最高40.5万美元的薪酬，外加股权激励，正在寻找具备学术背景、且曾向企业高管及资深领导者授课的人才。OpenAI在招聘信息中写道，“人工智能转型学院”将成为一个“学习生态系统”，旨在推动政府、学校系统、医疗机构及企业组织实现代际变革，从而让AI真正造福人类。（新浪财经）\nMiniMax在腾讯上单日创建沙箱峰值超千万个\n36氪获悉，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。腾讯云表示，过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个；同时，Agent Runtime围绕MiniMax的后训练需求累计完成了20余项功能创新。\nAI加速科研打假，诺奖得主用AI自查4篇论文存疑\n近日，2024年诺贝尔化学奖得主、计算蛋白质设计领军人物戴维·贝克（David Baker）公布了一份自查结果：团队用AI智能体倒查了近年来发表的200多篇论文，发现4篇存在潜在数据问题。贝克随后公开致歉，并声明作为资深作者承担全部责任。\n贝克的自查行为，缘起于科研诚信调查公司BlacklightScience的AI筛查论文行动。在贝克自查前，Blacklight公布了一份涉及500篇学术论文的名单。这些论文中，部分本应来自实际测量的实验数据，可以通过计算机随机数生成器复现。借助AI工具，上述Blacklight创始人德里克·考夫曼（Derik Kauffman）已对超过100万篇生物医学论文的源数据进行了筛查。记者在某头部AI工具上试图复现查证戴维·贝克实验室那篇发表在《自然》上数据异常的论文，仅用7分多钟，AI工具就详细罗列了该论",
+    "sourceUrl": "https://36kr.com/p/4128351926904585?f=rss",
+    "sourceName": "36氪",
     "tags": [
       "商业航天",
       "模型"
     ],
-    "likes": 85
-  },
-  {
-    "id": 136,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Volodymyr Budzan, Vasyl Borsuk, Eduard Anton, Oleksandr Gureiev",
-    "authorAvatar": "",
-    "title": "PlanSight: Grounded Question Answering on Construction Drawing Sets",
-    "content": "arXiv:2612.39969v1 Announce Type: new \nAbstract: Answering questions about construction drawings often requires reading symbols, labels and connections across several sheets. Most existing benchmarks for multimodal large language models (MLLMs) use single-sheet multiple-choice questions without checking whether models can locate relevant elements. We introduce PlanSight, a benchmark with 3,039 multistep questions in 50 task types, using one to three architectural, HVAC, lighting or structural drawings. Models must align floor plans across sheets and, when required, point to relevant elements. We use ground truth annotations to calculate answers automatically and identify these elements. We review each example and score both answers and coordinates. Our generator produces aligned synthetic drawings with annotations. We create controlled pairs, called twins, by editing text in vector PDFs. We generate questions about real drawings using manually created ground truth annotations. The 12 MLLMs we evaluate score between 34.5 and 81.9 out of 100. The best baseline without images scores 26.7. Models struggle most with tracing thin wires and finding routes. They often answer correctly but point to the wrong elements, and fail to notice when tags or labels are deleted. Lower image resolution reduces scores by up to 39.1 points. For 8 shared task types with enough evaluation examples, synthetic and real scores rank models almost identically (Spearman $\\rho=0.97$), so synthetic scores are a good estimate of how models rank on real drawings. We will release the synthetic tasks and evaluation code.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39969",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 135,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Matthew McDermott",
-    "authorAvatar": "",
-    "title": "LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors",
-    "content": "arXiv:2612.39901v1 Announce Type: new \nAbstract: Robust 3D mapping across structured and unstructured environments remains a critical bottleneck for autonomous systems, as existing LiDAR representations struggle to balance sharp surfaces, porous foliage, compact memory, and loop-closable scaling. We present LiZARD (Implicit LiDAR Mapping with Probabilistic Hazard Fields), pairing a coarse, non-carving unsigned distance field (UDF) with a continuous local hazard field via a multi-resolution hash grid and frozen zero-shot decoder. The UDF eliminates empty-space search and free-space hash collisions without carving thin structures, while the hazard field captures sub-voxel solid surfaces, porous multi-return foliage, and ray drop. Anchoring each submap to a mutable keyframe pose via 3D Voronoi routing prevents capacity saturation and catastrophic forgetting while enabling zero-retrain $\\mathrm{SE}(3)$ loop closure. With one unified configuration, LiZARD achieves state-of-the-art LiDAR-only reconstruction across five real-world environments and matches or outperforms multi-modal LiDAR+RGB baselines at $4.4$--$13.7\\times$ smaller maps and $11.8$--$47.0\\times$ faster training. Code: https://github.com/mcdermatt/LiZARD",
-    "sourceUrl": "https://arxiv.org/abs/2612.39901",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "商业航天",
-      "机器人"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 134,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Changbai Li, Shuo Yang, Huobin Tan, Linlin Yang, Kaiyao Zhu, Tongfei Chen, Shuwei Shao, Sheng Xu, Ba",
-    "authorAvatar": "",
-    "title": "SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction",
-    "content": "arXiv:2612.39900v1 Announce Type: new \nAbstract: Despite the success of 3D Gaussian Splatting (3DGS) in real-time rendering, reconstructing large-scale urban scenes remains challenging. Due to the inherent low-pass nature of Gaussian primitives, capturing high-frequency details (e.g., sharp edges and intricate textures) typically requires excessive primitive densification. Consequently, many existing methods rely on multi-GPU training or scene partitioning to scale reconstruction. We propose SpecGS, a 3DGS framework that improves scalability through frequency-guided Gaussian adaptation. SpecGS estimates Gaussian-level high-frequency evidence from image-space frequency responses and couples it with spatial-support regulation and densification prioritization, enabling representation capacity to be preferentially allocated to regions requiring fine-detail reconstruction. Moreover, to ensure stable optimization at scale, we introduce a three-stage optimization strategy with an Adaptive Convergence Trigger (ACT) that automatically schedules coarse-to-fine resolution progression based on optimization saturation. At the final stage, Difference-of-Gaussian (DoG) supervision further emphasizes high-frequency reconstruction while providing the frequency evidence used for Gaussian adaptation. Experiments on multiple urban datasets demonstrate that SpecGS achieves a favorable quality-efficiency trade-off with significantly fewer primitives and reduced memory consumption, enabling practical city-scale reconstruction on a single GPU.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39900",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "商业航天",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 133,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Wanshui Gan, Jinghao Yan, Kaixu Chen, Xinyu Lian, Qiao Yu, Junjie Liu, Jinlong Jiang, Yingxiang Xu, ",
-    "authorAvatar": "",
-    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-    "content": "arXiv:2612.39846v1 Announce Type: new \nAbstract: We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and $\\delta_1$ across six datasets. To establish the practical relevance of spatial coding, we further conduct Sim2Sim2Sim and Real2Sim2Real experiments. Across all three simulated domains, depth-assisted reconstruction reduces mean geometric errors and improves aggregate downstream task success rates compared with RGB-only reconstruction. Real2Sim2Real further demonstrates that trajectories planned in reconstructed scenes can be successfully transferred to physical robotic manipulation tasks. These findings highlight the importance of metric-scale spatial coding for spatial understanding and embodied intelligence.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39846",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "机器人",
-      "商业航天",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 132,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yebin Yang, Di Wen, Ruiping Liu, Yufan Chen, Junwei Zheng, Chengzhi Wu, Weitong Kong, Wenhao Guo, Ka",
-    "authorAvatar": "",
-    "title": "DynaPreserve: Temporally Aligned Dynamic Preservation for Text-Guided Multi-Human Motion Editing",
-    "content": "arXiv:2612.39810v1 Announce Type: new \nAbstract: Text-guided multi-human motion editing must follow language instructions while preserving source content unrelated to the requested change. This is challenging because preservation varies across time, body parts, and interacting participants, while source and edited motions may be temporally misaligned. We introduce DynaPreserve, a DTW-guided framework that represents preservation as a continuous unit-level plan specifying what to preserve, how strongly, and from which source time. DTW supervision over trajectory, body-part, and interaction units trains a source-text predictor to estimate preservation strengths and temporal alignments. The predicted plan warps the source onto the output timeline and guides diffusion through a feature-level preservation field, noisy-space soft overwrite, and text-conditioned preserve guidance. We further introduce DualEdit, adding 10,410 fine-grained dyadic editing triplets to InterEdit3D for a total of 15,571 triplets. Experiments on both datasets demonstrate improved source preservation, target alignment, and motion quality. The dataset and code will be publicly released.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39810",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "商业航天",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 131,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yun",
-    "authorAvatar": "",
-    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-    "content": "arXiv:2612.39800v1 Announce Type: new \nAbstract: Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified generation of geometry, articulation, and simulation-relevant physical attributes, including joint dynamics. To address the scarcity of fully annotated articulated data, we develop a scalable data pipeline and co-train the model using large-scale part-aware geometry and simulation-ready assets. Experiments demonstrate state-of-the-art performance in geometric fidelity, articulation accuracy, and simulation executability. Furthermore, manipulation policies trained on trajectories collected from our generated assets transfer successfully to real-world objects, demonstrating their value for sim-to-real robot learning.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39800",
-    "sourceName": "ArXiv 视觉",
-    "tags": [
-      "机器人",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 130,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Sabrina Henry, Matthew J. Brookes, Jonathan Leach",
-    "authorAvatar": "",
-    "title": "Interpreting a multi-device brain foundation model with the Jacobian lens",
-    "content": "arXiv:2612.39959v1 Announce Type: new \nAbstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can provide complementary views of the same underlying neural processes, analysis methods have largely been developed for each device in isolation. Recent foundation models trained on recordings from several devices offer a unified alternative, yet it remains unclear whether they learn representations common to these devices or encode each one separately. Here, we examine this question in the Universal Brain Model (UBM), which was pretrained on all five devices, with each training example coming from a single device. We adapt the Jacobian lens, a method developed to interpret language models, so that each layer of the UBM can be read in terms of the recorded brain signal. The lens closely predicts the signal decoded from the model's output at every layer, with a correlation of 0.93--0.99, and identifies a small set of directions on which this signal depends. We find that these directions are partly shared between EEG and both MEG and iEEG, with no evidence of this for fNIRS, and that matched directions tend to represent activity in the same frequency band. This sharing largely disappears when the weights of the model are randomised, but extends to EEG from other datasets, indicating that it is learned during training and does not require the devices to be recorded together. These results show that a foundation model can learn structure common to different devices without being trained to match simultaneous recordings, and demonstrate how the Jacobian lens can be adapted to examine what such models learn.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39959",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 129,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Wenkai Han",
-    "authorAvatar": "",
-    "title": "When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis",
-    "content": "arXiv:2612.39951v1 Announce Type: new \nAbstract: When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen matrix multiplication. Inspired by physical chemistry, we study matrix, algebra, group, and $SO(3)$ operators, showing how weight decay and dynamics jointly select an algorithm via thermodynamics, kinetics, and catalysis. Thermodynamically, saving multiplications often requires larger cancelling weights, so standard $L_2$ decay favors schoolbook matrix multiplication, whereas deeper per-unit factorization favors fewer products beyond an exact crossover proved across all 7-product $2\\times 2$ schemes. Kinetically, continuous training overrides this preference in both directions. We prove for all $n\\times n$ matrices that schoolbook rules remain local minima at every width, trapping nearby gradient flow and empirically locking in Adam even when fast schemes cost less. Conversely, small-initialization gradient descent grows units sequentially and escapes via a saddle-plateau timing race even when $L_2$ decay prefers schoolbook, yet curvature walls and multi-step plateaus stall it on targets like $3\\times 3$ matrices. Drawing on crystal vacancies, deleting one unit, refitting on the unchanged loss, and keeping the step only if the objective drops crosses this barrier when fewer products cost less, recovering Strassen and 23-product $3\\times 3$ schemes without presetting rank. Extended to $SO(3)$-equivariant layers up to $l\\le 4$, this matches proved lower bounds on five paths, cuts layer products by 37% to 47%, and speeds up matched compiled PyTorch layers by $1.6\\times$ to $3.2\\times$ on GH200 GPUs.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39951",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "产品"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 128,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Simone Piaggesi, Francesco Spinnato, Martina Cinquini, Riccardo Guidotti",
-    "authorAvatar": "",
-    "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
-    "content": "arXiv:2612.39928v1 Announce Type: new \nAbstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39928",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "商业航天",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 127,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Rylan Schaeffer",
-    "authorAvatar": "",
-    "title": "Scaling Laws of Machine Learning Conference Peer Review",
-    "content": "arXiv:2612.39915v1 Announce Type: new \nAbstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the review process, grounded in the measurable outcome of how a submission fares if reviewed by two independent committees, and calibrated to real NeurIPS 2014 and 2021 experimental data. The answer depends primarily on how each tier -- Accepted, Spotlight, Oral, Best Papers -- scales with the number of submissions. We find that: (1) The number of submissions in each tier follows a power law in the number of submissions N; (2) Best Papers (N^0) are a lottery among good papers that become ever less meritocratic as submissions grow; (3) Acceptances (N^1.05) are invariant to conference size, but remain coin tosses; (4) Oral or Better (N^0.59) & Spotlight or Better (N^0.70) live in the middle; (5) Chairs give about half of the awards to papers the scores would not pick, usually without saying why; and (6) More reviewers cannot fix the award process, because the chair unilaterally decides. These conclusions are robust to modeling assumptions we tested, including rubric scores, noise distributions, and reviewer inattention. Overall, ML conference peer review is largely a lottery at every tier, and its awards become more of a lottery as conferences grow. Our recommendation is that machine learning conferences should (a) drop the meritocratic facade and allocate acceptances and awards by explicit lottery, or (b) work to reduce the number of submissions, or (c) commit to more independent chair reviewers and test by duplicating award decisions.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39915",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 126,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yuchen Lou, Xiaotian Wang, Minshuo Chen, Chang-Han Rhee",
-    "authorAvatar": "",
-    "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
-    "content": "arXiv:2612.39913v1 Announce Type: new \nAbstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39913",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 125,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yiwen Kou, Yimeng Wang, Raghu Meka",
-    "authorAvatar": "",
-    "title": "Learning with Erasures",
-    "content": "arXiv:2612.39885v1 Announce Type: new \nAbstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces with margin $\\gamma$ on the unit ball in $\\mathbb{R}^d$. For fixed $q\\in(0,1)$ and constant accuracy and confidence, we show that the distribution-free sample complexity is $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$. We give a proper learner with running time polynomial in the dimension and sample size, and prove a matching statistical lower bound against computationally unrestricted, possibly improper learners. The algorithm uses a low-degree convex polynomial loss with unbiased gradient estimates from erased samples. The lower bound combines moment matching with contraction of Hermite components under coordinate erasure. In contrast, we show that access to independent, fully observed unlabeled samples from the same input distribution removes this exponential cost. Our algorithm uses $O_q(1/\\gamma^2)$ erased labeled samples and the same number of clean unlabeled samples.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39885",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 124,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Kevin Acosta, Yingheng Tang, Zhe Bai, Yang Liu",
-    "authorAvatar": "",
-    "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
-    "content": "arXiv:2612.39875v1 Announce Type: new \nAbstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of each block nevertheless dominate the model size, because they grow with the cube of the number of Fourier modes and the square of the channel width. We propose two models that compress the operator of each block with a quantized tensor-train (QTT) decomposition: STFNO-QTT, which applies the QTT to the spectral weights, and ST-NO-QTT, which replaces the Fourier-space operator by a real-space kernel represented as a QTT. We compare them with STFNO-TT, which applies the tensor-train (TT) decomposition used in existing tensorized FNOs to the spectral weights of each STFNO block. For one-step prediction on a 3D NIMROD simulation, averaged over several random seeds and train/test splits, STFNO-TT is the most accurate model: its test error is 35% lower than that of the best uncompressed STFNO with 41x fewer parameters. STFNO-QTT and ST-NO-QTT are up to 85 and about 400 times smaller than the uncompressed STFNO, respectively, and remain more accurate than the trivial forecast of unchanged fields, at the cost of a lower accuracy than STFNO-TT and a higher sensitivity to the random seed.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39875",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "商业航天",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 123,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Kyuwon Lee, Alireza Doostan",
-    "authorAvatar": "",
-    "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
-    "content": "arXiv:2612.39832v1 Announce Type: new \nAbstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$ rows, one per spatial query point. The block contains a target vector for the selected state component and a library matrix with one column per candidate PDE term. We use randomized sketching to reduce storage. A single fixed Gaussian sketch, shared by all snapshots, reduces each block from $K_x$ to $k$ rows. It combines only rows from the same sampling time. We integrate the retained blocks over the full observation interval. Sparse regression estimates PDE coefficients without reconstructing the original snapshots. For fixed $k$, storage per sketched block is independent of spatial resolution. The empirically selected $k$ is the only additional tuning parameter. We derive a sufficient condition on $k$ under which the relative difference between the solutions to the sketched and unsketched full-library least squares sub-problems associated with the sparse regression is bounded with high probability. Empirical tests on four benchmark PDEs show accuracy comparable to offline WSINDy with reduced memory requirements. The method provides more reliable recovery of the correct terms than an online variant of WSINDy under comparable, limited memory budgets.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39832",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 122,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Hao Tang, Haochang Zhu, Jianwei Chen, Chao Li",
-    "authorAvatar": "",
-    "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
-    "content": "arXiv:2612.39812v1 Announce Type: new \nAbstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution as a spherical operator learning problem, rather than conventional FOD regression. Based on this, we propose Neural Fiber Operator (NFO), a novel antipodal-symmetry-based neural operator, which efficiently learns the solution operator from FOD while preserving the antipodal symmetry of FOD. To exploit NFO, we design NFONet, a patch-based neural operator model for whole-brain or partial-brain FOD modeling. Extensive experiments are conducted on three complementary diffusion MRI datasets covering in-domain reconstruction, zero-shot generalization to independent cohorts and acquisition protocols, and ex-vivo biological validation. NFO consistently achieves state-of-the-art performance and {a favorable accuracy-efficiency trade-off}. More importantly, NFO demonstrates robust generalization across progressively increasing distribution shifts, suggesting that the learned operator captures intrinsic properties of FOD angular super resolution. These results establish NFO as a principled framework for dMRI reconstruction and FOD modeling, and suggest that learning physically consistent solution operators provides a natural formulation for brain structure. The code is publicly available at: https://github.com/haot2025/NFO.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39812",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 121,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Shaotong Sun",
-    "authorAvatar": "",
-    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
-    "content": "arXiv:2612.39772v1 Announce Type: new \nAbstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39772",
-    "sourceName": "ArXiv ML",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 120,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Runyu Lu, Shenggui Li, Ang Chen, Mosharaf Chowdhury",
-    "authorAvatar": "",
-    "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
-    "content": "arXiv:2612.40092v1 Announce Type: new \nAbstract: Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks. The largest corpora already exceed a million hours. Before such video can be used for training, every frame must be labeled with the poses of the wearer's head and hands. Existing labeling pipelines obtain the head pose by running visual Simultaneous Localization and Mapping (SLAM) on every frame, which accounts for 74%-85% of their end-to-end time and makes their GPU cost grow linearly with the size of the corpus. We observe that SLAM is designed for arbitrary video, whereas egocentric manipulation video is much narrower: the head moves slowly and unevenly, and the video codec has already captured its motion as motion vectors. In this paper, we present Blink, an egocentric video labeling system that exploits these properties to spend GPU time precisely where it is needed. Blink tracks head motion on the CPU using motion vectors and pixel tracking, and runs SLAM only on sparse anchor frames that are chosen before any GPU work and placed more densely where the head moves fast. It is a drop-in replacement for existing pipelines, with a single parameter that trades GPU cost for accuracy. We evaluate Blink on more than 370,000 clips from five public datasets. It reduces GPU hours by 7.9-11.8x compared to SLAM at the same accuracy, making end-to-end labeling 2.6-4.1x faster. We also train robot models on its labels and show that they are as accurate as models trained on SLAM labels.",
-    "sourceUrl": "https://arxiv.org/abs/2612.40092",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "机器人",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 119,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Mohamed Khalid M Jaffar, Yi-Hsuan Chen, Michael Otte",
-    "authorAvatar": "",
-    "title": "PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels",
-    "content": "arXiv:2612.40079v1 Announce Type: new \nAbstract: Computing kinodynamically feasible motion plans and repairing them on-the-fly as the environment changes is a challenging, yet relevant problem in robot navigation. We propose an online sampling-based motion replanning algorithm using finite-time invariant sets, commonly referred to as `funnels'. We combine concepts from dynamical systems analysis, sampling-based planning, and graph-search methods to create a single framework that enables long-horizon feedback motion planning with online replanning for robots with nonlinear dynamics in dynamic workspaces. A volumetric roadmap of funnel-edges is built in the configuration space using sampling-based methods and the optimal sequencing of funnel-edges (funnel-path) from robot configuration to a desired goal region is determined by computing the shortest-path subgraph (tree) in the constructed funnel roadmap. Formally certifying the stability of closed-loop trajectories using invariant set theory and Lyapunov sublevel sets ensures invariance of the set-based funnel-paths, hence providing collision-free safety guarantees. Though not required, our method uses a pre-computed library of motion primitives to speedup online computation of feedback motion plans that are volumetric in nature. We introduce a novel directed-graph data structure to represent the funnel roadmap and its inter-sequenceability, helping us leverage graph-based incremental search to quickly rewire kinodynamically feasible and controllable motion plans on-the-fly in response to changes in the environment. We validate our approach in simulation on a unicycle, cart-pole, and a quadrotor system in a variety of scenarios within a maze, road, and a random forest environment. Using Monte Carlo trials, we evaluate the performance in terms of algorithm success, traversed trajectory length, and runtime.",
-    "sourceUrl": "https://arxiv.org/abs/2612.40079",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "机器人",
-      "商业航天"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 118,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Kai Pei, Jiaqi Shan, Boyu Yang, Chencheng Wu, Siqi Zhang, Jiakang Wang, Qiufeng Wang, Yaran Chen",
-    "authorAvatar": "",
-    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
-    "content": "arXiv:2612.40013v1 Announce Type: new \nAbstract: Simulation offers scalable demonstrations for precision insertion, but vision-language-action (VLA) policies fine-tuned on them face two sim-to-real gaps, namely an appearance gap and an in-hand offset that long parts amplify until insertion fails. An intuitive fix rotates the gripper to align the part with the socket. However, it fails even in simulation, since the rotated gripper is out-of-distribution. Grasp randomization requires new training data and retraining, and in simulation its success drops to 34% at a $45^\\circ$ in-hand tilt, beyond the randomized range. We propose Virtual Hand, which requires neither. As in twin-mediated observation, a digital twin reconstructed from estimated poses replaces camera images, bypassing the appearance gap. The real gripper is rotated to align the part, while the twin re-renders the arm in the nominal grasp of the demonstrations and maps its actions back to the real arm, so that any grasp appears in-distribution to the policy. In simulation, it succeeds in 99% of episodes at $45^\\circ$. On two real tasks with 2.5 mm radial clearance, it succeeds in 90.8% of 120 episodes, and with unperturbed grasps it raises $\\pi_{0.5}$ from 17.5% with camera images to 95%.",
-    "sourceUrl": "https://arxiv.org/abs/2612.40013",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 117,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Xinyuan Liu, Ransalu Senanayake",
-    "authorAvatar": "",
-    "title": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
-    "content": "arXiv:2612.39999v1 Announce Type: new \nAbstract: Robot policies are often improved through hill climbing, an iterative process of collecting new demonstration data, updating the policy, and evaluating it. Each hill-climbing step typically has a limited collection budget, and some demonstrations cost substantially more to obtain than others. Collecting data uniformly across available demonstration sources can be inefficient. Sources may differ in task type, demonstrator proficiency, or collection environment (simulation vs. real world). Tasks may improve at different rates and plateau at different performance levels, while demonstration sources vary in their collection costs and learning benefits. We study how to allocate each hill-climbing step's budget to collect a mixture of demonstrations from available sources so that a single policy meets all task-specific success targets at the lowest cumulative collection cost. We propose Budget-Aware Adaptive Data Mixture (BudgetMix), which uses a surrogate model to actively predict how candidate demonstration mixtures affect success rates across tasks. BudgetMix uses these predictions and source-specific collection costs to adapt the demonstration mixture over successive hill-climbing steps under a per-step budget constraint, updating the surrogate as changes in task success rates become observable. Across five simulated settings and a physical Unitree G1 humanoid, experiments with behavioral cloning policies, diffusion policies, and vision-language-action (VLA) models show that BudgetMix reduces cumulative data collection cost by up to half while meeting all task success targets.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39999",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "机器人",
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 116,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Pavan Mantripragada, Tszyu Mickey Lin, Sehaj Singh, Cornelia Ferm\\\"uller, Yiannis Aloimonos",
-    "authorAvatar": "",
-    "title": "O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video",
-    "content": "arXiv:2612.39984v1 Announce Type: new \nAbstract: One-shot imitation aims to teach a robot a task from a single human video. Existing methods either learn a robot-specific mapping to imitate the demonstration or assume the object moves rigidly with the hand. We address both issues in two steps. A flow transfer pipeline extracts the object motion from a human demonstration and transfers it to a new scene with different objects, locations, and distractors. Unlike prior flow-based methods, our approach explicitly accounts for changes in scene composition and spatial configuration. O2RFlow then predicts how the robot's surface should move to produce that object motion. Trained once on an existing robot dataset, O2RFlow performs one-shot imitation of tasks involving rigid, articulated, and deformable objects on a robot absent from that dataset, and generalizes to an unseen task. We further show that predicting surface flow is more robust to a change of embodiment than predicting actions directly.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39984",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 115,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Jiaming Tan, Guodong Lv, Yixing Zhang, Xiangrui Wang, Daquan Zhou, Yuchao Yang, Yuqi Su",
-    "authorAvatar": "",
-    "title": "SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining",
-    "content": "arXiv:2612.39884v1 Announce Type: new \nAbstract: Training-time real-time chunking (RTC) incurs computational and time overhead, while inference-time RTC adds guidance latency. SwiftRTC preserves the original RTC update on existing world action models (WAMs) without retraining. AutoAct identifies action-independent context, frozen-context VJP (FC-VJP) restricts attention backpropagation to action queries, and cross-step overlap (XSO) executes the next video step concurrently with the current action update. Across OpenWAM, Phoenix-MWA, Flex-$\\pi$ and EWAM, SwiftRTC accelerates CUDA-graph-optimized RTC by 1.71$\\times$ to 2.40$\\times$ on RTX PRO 6000 and H800 GPUs, with bitwise agreement in deterministic FP32 reference tests. On a dual-arm AgileX PiPER robot at 30 Hz, SwiftRTC achieved a conveyor grasping success rate of 86.7% on the same Phoenix-MWA checkpoint, versus 53.3% for naive async and 13.3% for inference-time RTC.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39884",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "机器人",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 114,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Sheng Xu, Jianlong Deng, Rongli He",
-    "authorAvatar": "",
-    "title": "A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency",
-    "content": "arXiv:2612.39860v1 Announce Type: new \nAbstract: Dynamic SLAM methods based on epipolar constraints provide a simple and efficient solution for distinguishing dynamic features. However, such constraints tend to fail under geometrically degenerate motion scenarios, such as pure rotation, long-range linear motion, or coplanar scene structures, leading to misclassification of dynamic features, trajectory drift, and inaccurate map reconstruction. To address these challenges, a parallel SLAM framework is proposed, integrating semantic guidance, degeneracy-aware dynamic feature discrimination, and robust keyframe selection to handle degenerate motions. Without requiring inertial measurements, the proposed method relies solely on visual information to enable dynamic feature removal, avoiding IMU drift. Specifically, a lightweight object detection module is introduced using the fast and compact YOLO-FASTEST model, enabling efficient semantic perception to provide prior information for dynamic point removal. Furthermore, a multi-frame Bayesian motion consistency criterion is proposed that jointly considers camera motion priors and observation residuals of feature points to enable dynamic feature discrimination in degenerate scenarios. In addition, an adaptive multi-metric keyframe insertion strategy is designed, jointly considering pose change magnitude, image entropy variation, and the ratio of constrained pixels, to enhance keyframe selection under motion-degenerate scenes. Experimental results demonstrate that the proposed method achieves superior trajectory accuracy and map completeness under various dynamic interference conditions, while maintaining real-time performance.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39860",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 113,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Ping He, Lean Fang, Jiawei Chen, Seth Zoppelt, Christian Psenica",
-    "authorAvatar": "",
-    "title": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
-    "content": "arXiv:2612.39850v1 Announce Type: new \nAbstract: This paper proposes a trustworthy agentic AI framework that bounds agent behavior through four principles: narrowly scoped agents for specific design tasks, strictly constrained agent actions, robust review and correction mechanisms, and fully transparent and reproducible workflows. The proposed framework enables end-to-end agentic design workflows that are initiated by user prompts and autonomously execute geometry modification, mesh generation, numerical simulation, optimization, and post-processing. The agent achieves near-100\\% success rates in reproducibility and reliability tests, and its performance is insensitive to the LLM provider and version, with comparable reliability attained even by locally hosted LLMs. Other salient features include compatibility with remote computing environments, interactive visualization without transferring simulation data, extensibility to proprietary or in-house tools and applications, expert-guided design reasoning, and low LLM costs (only a few cents per task). The framework is demonstrated on a broad range of agent-automated analysis, design, and optimization tasks involving airfoils, wings, and customized full aircraft configurations. More advanced reasoning capabilities include mesh sensitivity analysis with experimental validation, rapid analysis of design tradeoffs, adaptive generation of surrogate-model training data, assessment of geometry parameterization complexity, and verification of optimized designs with refined meshes. The proposed framework is publicly available and lays the foundation for transforming next-generation aircraft design workflows through reliable, scalable, and autonomous AI agents.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39850",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "Agent",
-      "模型",
-      "机器人"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 112,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Masaki Nambata, Shota Yamazaki, Jo Nishiyama, Takuya Nanri",
-    "authorAvatar": "",
-    "title": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
-    "content": "arXiv:2612.39849v1 Announce Type: new \nAbstract: Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes. However, real-world datasets often contains redundant scenes, creating biased distributions in which safety-critical scenarios are highly rare. This limits models' exposure to safety-relevant scenarios and degrades their performance on safety-critical scenarios. Moreover, the optimal balance between the long tail and common driving scenes cannot be determined in advance because it depends on the definition of rarity, training stability, and model characteristics. To address this problem, we propose a training framework that dynamically optimizes model experience through ontology-based data sampling. The ontology represents driving decisions and their causal factors, allowing scenes to be evaluated not only by model performance but also by driving-relevant events. Using this representation, the framework updates the training dataset according to the learning status of the models. Our experiments show that our method improves the data-efficiency of training and performance in rare driving scenarios.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39849",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "模型",
-      "机器人"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 111,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Jinyi Sun, Zuxing Lu, Yangsong Zhang, Han Zhou, Kangjie Ye, Ivan Laptev, Xingxing Zuo",
-    "authorAvatar": "",
-    "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
-    "content": "arXiv:2612.39819v1 Announce Type: new \nAbstract: Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across body parts. However, existing generator-tracker approaches still face two key limitations: kinematic motion generators struggle to jointly support streaming and multi-track composition directly in robot space without retargeting artifacts, while whole-body controllers often degrade on unfamiliar generated compositions and lack autonomous recovery from falls. We present Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller (SSPARC), a unified framework that translates online multi-track language timelines directly into physically executable whole-body humanoid motion. Our generator operates natively in humanoid motion space via a part-aware causal autoencoder and an interval-aware rectified-flow denoiser, refined with root-smoothness fine-tuning to suppress token-boundary discontinuities. To close the distribution gap between generated references and physical control, we augment the controller's motion library with streams from the frozen generator and train a single unified whole-body policy through a differentiable world model, integrating hidden-reference fall recovery with a fall-state curriculum. On HumanML3D-G1, our generator approaches ground-truth text alignment (R@3 of 0.866 vs. 0.876) and reduces FID by over $40\\times$ relative to the strongest robot-native baseline (0.015 vs. 0.621). In physics simulation, SSPARC achieves 97.1% and 95.2% execution success on HumanML3D-G1 and BABEL-G1 with the lowest root-relative MPJPE (16.8 and 18.0 mm), and transfers zero-shot to a physical Unitree G1 for live streaming multi-track control, autonomous fall recovery, and motion resumption.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39819",
-    "sourceName": "ArXiv 机器人",
-    "tags": [
-      "机器人",
-      "商业航天",
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 110,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Goran Piskachev, Christophe Dupuy, Yao Ma",
-    "authorAvatar": "",
-    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-    "content": "arXiv:2612.39937v1 Announce Type: new \nAbstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39937",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型",
-      "行业"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 109,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Salman Khan",
-    "authorAvatar": "",
-    "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-    "content": "arXiv:2612.39907v1 Announce Type: new \nAbstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39907",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型",
-      "Agent"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 108,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Haji Gul, Debayan Banerjee, Ricardo Usbeck",
-    "authorAvatar": "",
-    "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-    "content": "arXiv:2612.39857v1 Announce Type: new \nAbstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects these signals purely through score composition over frozen CLIP encoders. GRAM defines a modular design space in which retrieval can be enriched via Structural Context Verbalization (jointly encoding one-hop neighborhoods), arbitrated via Relation-Conditioned Cross-Modal Alignment (a query-relation affinity gate), and refined via Graph-Constrained Reranking (neighborhood consistency). A validation-selection protocol identifies the operative subset of these mechanisms for each graph. The design provably recovers static late fusion as a special case and degrades gracefully under missing modalities. On two benchmarks, the selected configuration improves NDCG@5 over the strongest baseline by up to 9.3% relative on MKG-RAG-Bench-G and 3.2% on a 310k-triplet FB15k-237-IMG evaluation, while exactly preserving text-only performance. Per-query analysis shows that GRAM uniquely recovers up to 3.2 times as many queries as it loses. With a frozen multimodal generator and identical prompts, Exact Match improves by up to 15.6% relative to fusion. On queries uniquely retrieved by GRAM, the generator achieves up to 87.9% Exact Match versus 1.7% for fusion, indicating that answer quality is driven by retrieval correctness, not generator variance.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39857",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "商业航天",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 107,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Joan-Marc Fisa",
-    "authorAvatar": "",
-    "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-    "content": "arXiv:2612.39856v1 Announce Type: new \nAbstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism diagnostics from experimental attribution. Recomputing public September 2026 artifacts yields a pooled list-price cost reduction of 31.50% (percentile family bootstrap interval 25.74-36.75%) on gpt-4o-mini, and 75.08% (69.31-79.60%) on claude-sonnet-5. The corresponding equal-family means are 22.88% and 70.71%; these answer different questions. Approximately 41.08 percentage points of the Anthropic pooled result correspond to a descriptive net cache-pricing contrast, not an independently identified causal effect. Additional public November summaries report cost reductions from prefix reordering, response reuse and a model cascade; these are exploratory and do not establish quality non-inferiority. We identify explicit limits of line-based prefix reordering, replay equivalence and permissive answer matching. The contribution is a measurement and reproducibility framework, with results bounded to the published workloads and prices. No invoice reconciliation, general semantic-preservation guarantee or independent live replication is claimed.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39856",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 106,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Akshay J. Thomas, Eduardo Barocio",
-    "authorAvatar": "",
-    "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-    "content": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolute percentage errors of 0.18 percent for forward predictions and below 0.42 percent for well-posed inverse problems, and it correctly flagged ambiguous and under-determined inputs. Transferring a material card between two printing systems predicted independently measured thermal expansion coefficients with errors of 12.8 to 22.4 percent. These results show that when the scientific capability of an engineering agent resides in its physics layer, a small, locally deployable language model is sufficient to operate it. We call this automation intelligence: the intelligence is offloaded to decades of physics-based research rather than to the size of frontier models.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39837",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型",
-      "Agent"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 105,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Heiko Hamann",
-    "authorAvatar": "",
-    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-    "content": "arXiv:2612.39836v1 Announce Type: new \nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39836",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "机器人",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 104,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "He Wang, Yeye Liu, Jingbo Huang, Lining Liu, Junyu Wu, Yanjie Song, Xinwei Wang",
-    "authorAvatar": "",
-    "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-    "content": "arXiv:2612.39826v1 Announce Type: new \nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% while maintaining identical candidate opportunities.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39826",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型",
-      "商业航天"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 103,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Yen-Che Hsiao, Abhishek Dutta",
-    "authorAvatar": "",
-    "title": "Design and Analysis of Nano Medical Foundation Models",
-    "content": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39824",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "机器人",
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 102,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Akbir Khan",
-    "authorAvatar": "",
-    "title": "Safe Automated Research",
-    "content": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39815",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
-  },
-  {
-    "id": 101,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "Charalampos Koilakos, Alexandros Tzanakakis, Ilias Georgakopoulos-Soares",
-    "authorAvatar": "",
-    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-    "content": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
-    "sourceUrl": "https://arxiv.org/abs/2612.39780",
-    "sourceName": "ArXiv AI",
-    "tags": [
-      "模型"
-    ],
-    "likes": 85
+    "likes": 65
   },
   {
     "id": 151,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "郑廷旭",
+    "authorAvatar": "",
+    "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+    "content": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统\r\n· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进\r\n· 浙江完成首例植入式脑机接口临床应用\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "sourceUrl": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+    "sourceName": "爱范儿",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 150,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "郑廷旭",
+    "authorAvatar": "",
+    "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+    "content": "复古，也可以很潮\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "sourceUrl": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+    "sourceName": "爱范儿",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 149,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力",
+    "content": "IT之家 12 月 26 日消息，“百灵大模型”公众号今天（12 月 26 日）发布博文，宣布正式发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万词元（Token）上下文，主要面向复杂智能体任务。\n\nLing-3.3-flash 多模态语言模型采用混合专家（MoE）模式，总参数量为 560B，激活参数量为 25B。\n在 Artificial Analysis 智能指数上，它从上一代的 30 分升至 41 分。单任务平均输出 Token 数从 26.7 万降至 19.5 万，减少约 27%。\n架构上，模型采用 7∶1 混合注意力，由 7 层 KDA 和 1 层压缩稀疏注意力（CSA）组成。在相同硬件与时延要求下，处理 128K 至 256K Token 的代码生成任务时，最大请求吞吐量达上一代的 2.75 倍。8 卡 H20-3E 部署下，单请求平均生成速度均超过 250 tokens/s。\n\n应用方面，模型可生成 3D 游戏原型和交互网页，能根据参考图还原设计，也能用代码生成带配乐的动画。它还能跨应用协作，完成海报设计和合规初审。\n\n\n在评测中，企业工作流自动化评测 AutomationBench-AA 的目标完成度从 54.5% 升至 78.7%。终端任务评测 Terminal-Bench 的任务完成率从 35.4% 升至 61.1%。AA-Omniscience 评测中的幻觉率从 34.7% 降至 20.8%，相对降幅达 40%。\n\n该模型目前已上线 Hugging Face 与魔搭社区，并适配平头哥真武系列 AI 芯片。Ling Studio 同步提供在线体验和 API 服务。\nIT之家附上参考地址\n\nHugging Face\n\nModelScope\n\n在线体验",
+    "sourceUrl": "https://www.ithome.com/1/047/889.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "模型"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 148,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "全国首条 8 英寸硅光量产线在苏州通线，填补国内高端硅光集成制造领域空白",
+    "content": "IT之家 12 月 26 日消息，12 月 26 日，太湖光谷集成光路重大平台 —— 星钥光子 8 英寸硅光量产线在江苏苏州高新区通线。该产线为国内首条 8 英寸专业化硅光集成制造产线，通线后将填补国内高端硅光集成制造领域空白。\n\nIT之家查询获悉，苏州星钥光子科技有限公司于 2025 年 5 月由长光华芯、亨通光电、东辉光学等企业联合发起成立，硅光平台于 2026 年 3 月在苏州高新区开工，项目总投资 50 亿元，一期投资 12 亿元，预计 2027 年初投产。\n据长光华芯公布信息，星钥光子采用 8 英寸 90nm 工艺制程，布局低损耗氮化硅波导、锗 / 锗硅外延生长、多材料异质集成等特色关键工艺，构建覆盖硅光芯片制造核心流程的自主可控工艺平台。产线投用后，可提供多材料体系的先进硅光制造代工服务，预计年产 6 万片硅光芯片。\n\n星钥光子总经理丁辉文表示，硅光就是集成光路，把光子元器件集成在一起，可让带宽提高两个数量级、能耗降低两个数量级。中国科学院院士祝世宁把硅光比作大模型算力集群的“血管”，认为在人工智能算力网络中，硅光互连有望突破传统电互连的带宽瓶颈。\n长光华芯董事长、星钥光子董事长闵大勇透露，未来星钥光子还将建设 12 英寸集成光路产线，面向光通信、光互联、微显示、光传感、光计算、光量子等领域的创新及量产。\n据长光华芯官网此前开工信息，该项目计划于 2026 年底完成通线、预计 2027 年初投产。",
+    "sourceUrl": "https://www.ithome.com/1/047/891.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 147,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
+    "content": "IT之家 12 月 26 日消息，据韩媒《文化日报》报道，Anthropic 不加区分地使用图书训练 AI 引发争议之际，一项调查显示，韩国约四分之一的出版社收到过疑似用于 AI 训练的大宗图书订单。\n当地时间 23 日，大韩出版文化协会发布《AI 训练用图书大宗采购情况调查报告》，公布了上述调查结果。协会希望通过此次调查，摸清韩文图书被运往海外用于 AI 训练的具体交易情况。\n在接受调查的 121 家出版社中，28 家（占 23.1%）过去 3 年曾收到来自陌生客户的大宗图书订单。其中，学术及专业类出版社收到此类订单的比例最高，达 55.6%。\nIT之家从数据中获悉，收到订单的出版社中，78.6% 最终向买家供货，但只有 28.6% 在接单时意识到买家购书是为了训练 AI。\n至于为何未能察觉，部分出版社给出了这样的解释：“图书交易单价跟平时差不多，我们也信得过受托供货商的专业性。”“订单来自大型书店，当时还没听说过有人买书训练 AI。”“以为是给图书馆供货。”\n报告指出，出版社很难凭手头的信息确认买家购书是为了训练 AI。调查还发现，即便有所怀疑，考虑到自身经营状况以及与经销商的关系，出版社也很难拒绝这笔生意。\n在接受调查的 28 家经销商中，5 家（报告所列占比为 26.3%）过去 3 年曾收到此前没有业务往来的客户发来的大宗图书订单，其中 2 家最终供货。\n从能够核实的订单来看，买家采购的图书少则数百种，多则数千种，定价和供货折扣均与普通交易无异。\n\n图源：Pexels\n对于 AI 训练用图书交易最需要哪些政策或支持措施，62.8% 的受访出版社希望建立标准合同及授权许可体系，确保使用 AI 训练数据须获得授权，权利人也能得到合理报酬。这一选项的支持率最高。\n其次是为以 AI 训练为目的的图书采购和使用制定法律及制度规范（41.3%），以及加强对擅自扫描图书用于 AI 训练、侵犯著作权等行为的监管、查处和处罚力度（28.1%）。\n针对出版行业今后如何共同应对这一问题，协会提出建议：有必要出台相互配套的政策，既保障出版社依照自身享有的权利获得合理报酬，也让经销商有明确的交易标准可循，清楚自身的责任范围。\n相关阅读：\n\n《韩国多家出版社收到疑似用于 AI 训练的图书采购订单，有合同甚至禁止打听买家身份》",
+    "sourceUrl": "https://www.ithome.com/1/047/892.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "模型"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 146,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "乘联分会崔东树：2026 年 11 月中国汽车进口 2.4 万辆，同比下降 44%",
+    "content": "IT之家 12 月 26 日消息，乘联分会秘书长崔东树今日发文，2026 年 11 月进口车进口 2.4 万辆，同比下滑 44%，环比增 5%。2026 年 1-11 月进口汽车 33 万辆，同比下降 25%。\n此外，今年 1-11 月进口车零售 33 万辆，同比下滑 33%；11 月 2.6 万辆，同比下降 36%。\n\n其中，2026 年 11 月进口最高的前 5 国家是：\n\n日本 8,887 辆\n\n韩国 5,719 辆\n\n德国 3,360 辆\n\n英国 2,213 辆\n\n斯洛伐克 1,402 辆\n\n2026 年 1-11 月进口最高的前 5 国家是：\n\n日本 153,904 辆\n\n德国 77,145 辆\n\n美国 30,242 辆\n\n英国 24,544 辆\n\n斯洛伐克 23,064 辆\n\nIT之家获悉，2026 年 11 月雷克萨斯的进口豪车市场份额 48.3%，高于 2025 年的 37.7% 约 11 个百分点。宝马、迈巴赫、路虎的表现总体相对稍好。\n相关阅读：\n\n《乘联分会崔东树：1-11 月中国汽车出口 1092 万辆增 49%，全年预计超 1200 万辆》",
+    "sourceUrl": "https://www.ithome.com/1/047/893.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 145,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+    "content": "IT之家 12 月 26 日消息，据央视新闻报道，全国数据工作会议于本月 25 日举行，会议提出，2027 年我国将深化全国一体化数据市场建设。\n据国家数据局负责人介绍：面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、安全治理等方面的细化指引；加快出台关于完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理。\n\nIT之家从报道中获悉，会议还提出，推动建立公共数据资源开发利用责任制，着力破解公共数据供不出的难题；配合财政部积极推进企业数据资产入表，稳慎推动数据资产化；组织制定《国家数据基础设施建设行动计划》，支持中小企业、科研机构依托数据基础设施安全高效传输数据，用好全国一体化算力网，降低人工智能开发应用门槛。\n此外，今年新成立的国家数据集团表示，将及时响应数据要素市场和技术发展变化，与各地加强数据资源开发利用战略合作，与产业各方“一起做加法”，深化数据要素服务，加快数据基础设施建设，加强关键核心技术攻关，着力在数据领域发挥战略性、引领性、支撑性作用。",
+    "sourceUrl": "https://www.ithome.com/1/047/894.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 144,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+    "content": "IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。\n\n据 CNET Japan 报道，此次适用豁免的对象是未设驾驶席、仅能以不高于 6 km/h 的速度手动驾驶的自动驾驶车辆。符合条件的车型无需配备方向盘、油门和刹车踏板等驾驶操作装置，车道偏离警告等面向驾驶员的提示装置，以及后视镜等与驾驶员视野有关的标准也不再适用。无人驾驶卡车还可豁免碰撞试验、车窗玻璃强度等部分乘员保护要求。\n此前，没有人工驾驶操控装置的车辆需逐辆申请特别许可。修订后的标准引入联合国世界车辆法规协调论坛（UN / WP.29）2026 年 6 月通过的相关修订，使此类车辆可以按车型整体获得认证。\n本次法规调整还将一项面向 L3 和 L4 级自动驾驶系统的联合国新国际标准纳入日本法规，新车型自 2027 年 1 月 30 日起适用，持续生产车型则自 2028 年 9 月 1 日起适用。\n按照要求，车企须在产品推出前提交结构化的安全论证和组织安全管理体系，上市后还需持续监测，并向主管部门报告安全事件。IT之家注意到，日本政府此前提出目标，到 2030 财年部署 1 万辆自动驾驶服务车辆，涵盖出租车、公交车和干线运输卡车。\n不过，硬件规定放宽并不意味着 Cybercab 已在日本获批。目前，日本尚未批准 Cybercab 或 FSD 供公众使用。特斯拉自 2025 年起在日本道路上测试 FSD 原型车，特斯拉日本公司今年 12 月还请求政府简化审查流程，并认可海外批准结果。\n相关阅读：\n\n《美国无方向盘无踏板自动驾驶车辆联邦法规即将落地，特斯拉 Cybercab 合规路径将明确》",
+    "sourceUrl": "https://www.ithome.com/1/047/895.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 143,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+    "content": "IT之家 12 月 26 日消息，今天（12 月 26 日）在武汉光谷希尔顿酒店举办的“2026 上海海思开发者大会”上，华为旗下上海海思面向轻智能终端，发布型号为 Hi3322V 的 RISC-V 芯片。\n\nIT之家查询华为海思官网，附上官方规格信息如下：\n\n\n模块\n\n规格与能力\n\n\nCPU\n\nRISC-V LINX 双核架构：主核 MCPU 266MHz + 连接核 BCPU 64MHz；主核可深度睡眠，连接核维持无线连接\n\n\nAI 算力\n\n内置 Nano NPU，主频 200MHz，INT8 算力 50 GOPS；支持端侧语音智能处理、多路精准拾音、降噪与智能唤醒\n\n\nGPU 与显示\n\n海思自研仿 3D GPU（2.5D 图形引擎）；支持矢量绘制 8 倍抗锯齿、多图层合成、高斯模糊、JPEG/H.264 解码；2-Lane MIPI-DSI / QSPI 显示接口\n\n\n音频\n\nHiFi3 DSP，官网标称 300MHz；Audio ADC / DAC，支持降噪与回声消除、音频编码、四轨混音及低功耗硬件唤醒\n\n\n无线通信\n\n星闪 2.0（SLE 2.0）、BT / BLE 双模蓝牙 6.0\n\n\n操作系统\n\n支持 LiteOS 与 OpenHarmony；HiDiTing 平台适配 OpenHarmony 5.1，可对接鸿蒙应用生态\n\n\n外设接口\n\nUSB2.0、CAN、UART、I2C、QSPI、SDIO、DVP 摄像头等\n\n\n安全\n\n内置 TEE 安全环境\n\n\n封装与环境\n\nTFBGA，5.9mm×7.4mm；工作温度-30℃～+85℃\n\n\n配套方案\n\nHiDiTing（谛听）模组平台：Hi3322 SoC + Hi2131 Cat1 通信芯片 + Hi2871W GNSS 定位芯片\n\n\n\n该芯片集成双核 RISC-V CPU、自研仿 3D GPU、Nano NPU、HiFi3 音频 DSP，并支持 OpenHarmony 系统与星闪 2.0 通信。\n\n产品框图\n海思称其“一颗芯片顶五颗”，主打智能手表、带屏 AI 音箱、桌面日历屏、家电小屏和两轮车中控等场景。\n规格方面，主核频率 266MHz，连接核频率 64MHz。主核可深度休眠，连接核持续维持无线连接。Nano NPU 基于达芬奇架构，INT8 算力为 50 GOPS，关键词检测耗时 1.1ms，行业参考 CPU 方案为 2.91ms。\n图形方面，GPU 为 2.5D 图形引擎，支持矢量绘制 8 倍抗锯齿、多图层合成和高斯模糊，可支撑 60fps 动效与圆形屏幕。通信方面，芯片支持星闪 2.0 与蓝牙 6.0 双模，并内置 TEE 安全环境。\n系统生态方面，芯片支持 LiteOS 与 OpenHarmony，OpenHarmony 应用已超过 100 款。配套的 HiDiTing 模组平台搭载 Hi2131 Cat1 通信芯片和 Hi2871W GNSS 定位芯片。\n价格方面，海思称，这颗芯片价格不到 2 美元（IT之家注：现汇率约合 13.4 元人民币），对标市场上 3 至 4 美元（现汇率约合 20.1 至 26.8 元人民币）的方案。",
+    "sourceUrl": "https://www.ithome.com/1/047/896.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 142,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
+    "content": "IT之家 12 月 26 日消息，据新华社今日报道，英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度大气环流形势能力的同时，能更好呈现狭窄雨带等小尺度天气现象的细节。\n该局与英国艾伦 · 图灵研究所联合开发的新版天气预报模型 FastNet v2.0 采用间距约为 31 公里的全球网格。\n与此前版本模型相比，新版模型增加了总降水量等预报要素。此外，新版模型采用了一种特定数学方法，在按不同尺度区分天气特征的同时，能够保留其位置信息；而此前模型在训练过程中，虽能分析不同尺度天气特征，但在分析过程中会丢失相关的位置信息。以雨带为例，这种数学方法有助于模型在训练时获得对雨带大小、位置、走向等更准确预测的能力。\n英国气象局的评估显示，与该局目前用于业务运行的网格间距为 10 公里的全球天气预报模型相比，新版模型对几乎所有参评气象要素的预报误差都有所降低，衡量预报误差的指标“均方根误差”总体降低约 13%。不过，新版模型目前仅涵盖现行业务模型预报的部分重要气象要素。\nIT之家从报道获悉，研究人员还以今年 10 月影响英国的一场风暴为例，对比了新版模型与另一款天气预报模型从提前 5 天起作出的预报。结果显示，两款模型都准确预测了风暴的位置和大尺度结构，但新版模型对风速和降水量的预报呈现出更多细节，预测的峰值也更接近气象再分析数据，有助于更好评估风暴可能造成的影响。\n\n延伸阅读\nFastNet 由英国气象局与艾伦 · 图灵研究所联合开发，名字取自英国气象局《航运预报》中的法斯耐特（Fastnet）海区。它采用图神经网络，从数十年历史大气数据中学习天气演变规律，而非像传统数值预报那样求解大气物理方程，因此能以更低算力更快生成预报。\n该模型此前已历经多个版本：v1 用于验证机构能否成功构建并训练全球机器学习天气预报模型，v1.1 引入物理原理以提升预报的物理合理性，v2.0 则扩展为可同时生成全球与英国区域预报的模型家族。\n文中提到的“特定数学方法”指双树复小波变换（DT-CWT），相关研究由 Chappell 等人于 2026 年发表，可对大气场在尺度、位置与方向上进行联合约束，测试显示可将预报的有效分辨率提升约 35% 至 40%。\n文中所举风暴为 2026 年 10 月 24 日至 25 日影响英国的“风暴 Boelo”；用于对比的另一款模型是欧洲中期天气预报中心（ECMWF）的 AIFS Single v2。",
+    "sourceUrl": "https://www.ithome.com/1/047/897.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 141,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业",
+    "content": "IT之家 12 月 26 日消息，12 月 26 日，在中南大学举办的科技创新与产业创新深度融合大会上，中国工程院院士、中南大学教授周宏灏（IT之家注读音：hào）向中南大学教育基金会捐赠 4469 万元，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。\n\n中南大学官网显示，周宏灏，男，汉族，1939 年 5 月出生，湖南长沙人。1962 年毕业于武汉医学院医疗系，1983 年赴香港大学医学院进修临床药理学，随后进入美国范德比尔特大学临床药理室担任高级研究员，1991 年回国创建我国第一所遗传药理研究所。1995 年 3 月任湖南医科大学副校长，2002 年 2 月任中南大学临床药理研究所所长。2005 年 12 月当选为中国工程院院士。\n\n作为我国遗传药理学、药物基因组学和个体化医学的开拓者与奠基人，他始终朝着“让用药更精准、让治疗更安全”的方向求索，率先提出并推动“量体裁衣”个体化药物治疗，创建我国首个个体化用药咨询中心，研制出首张个体化用药基因芯片，积极推动我国个体化医学分子检测的规范化和标准化国家管理，为精准医学落地临床铺就道路。",
+    "sourceUrl": "https://www.ithome.com/1/047/898.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 140,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "IT之家",
+    "authorAvatar": "",
+    "title": "2026 年贺岁档全国总票房破 16 亿元，《复仇者联盟 5》电影领衔",
+    "content": "IT之家 12 月 26 日消息，@灯塔专业版 今天（12 月 26 日）发布微博，称截至 12 月 26 日，2026 年贺岁档（11 月 27 日 —12 月 31 日）档期总票房（含预售）突破 16 亿，《复仇者联盟 5》《王俊凯“当 · 潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。\n\n据IT之家了解，2026 年贺岁档从 11 月 27 日开始，到 12 月 31 日结束，共计 35 天。截至目前，2026 年贺岁档有近 70 部新片定档，题材多元、风格各异，覆盖不同年龄观众的观影喜好，包括《西游记之真假美猴王》《魔法秘境》《复仇者联盟 5》。\n从贺岁档战况来看，今年贺岁档平均票价涨到 43.3 元，相比去年涨了 3 元，但总体票房相比去年有大幅回落，甚至不如 2024 年的水平。\n\n延伸阅读\n《复仇者联盟 5》全名为《复仇者联盟 5：毁灭之日》（Avengers: Doomsday），由安东尼 · 罗素、乔 · 罗素执导，小罗伯特 · 唐尼、克里斯 · 埃文斯、克里斯 · 海姆斯沃斯等主演，片长 151 分钟，2026 年 12 月 16 日在中国大陆上映。\n《王俊凯“当 · 潮汐漫溢”演唱会》是王俊凯的首部演唱会电影，属音乐纪录类型，由其巡演北京站为核心素材剪辑而成，2026 年 12 月 12 日上映，片长 99 分钟。《悲惨世界》为法国出品的剧情历史片，改编自雨果同名小说，由弗雷德 · 卡瓦耶执导，文森特 · 林顿、塔哈 · 拉希姆等主演，2026 年 12 月 4 日在中国大陆上映，片长 179 分钟。\n作为对比，灯塔专业版数据显示，截至 2026 年 12 月 5 日 19 时，该贺岁档总票房为 3.33 亿元，当时位列前三的是《复仇者联盟 5》《泥面人》《魔法秘境》。",
+    "sourceUrl": "https://www.ithome.com/1/047/899.htm",
+    "sourceName": "IT之家",
+    "tags": [
+      "产品"
+    ],
+    "likes": 65
+  },
+  {
+    "id": 125,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "exploraz",
+    "authorAvatar": "",
+    "title": "Dolphin Progress Release 2612",
+    "content": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\nComments URL: https://news.ycombinator.com/item?id=51055724\nPoints: 101\n# Comments: 20",
+    "sourceUrl": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 124,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "rbanffy",
+    "authorAvatar": "",
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "content": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\nComments URL: https://news.ycombinator.com/item?id=51055742\nPoints: 60\n# Comments: 38",
+    "sourceUrl": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 123,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "drozd",
+    "authorAvatar": "",
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "content": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\nComments URL: https://news.ycombinator.com/item?id=51056331\nPoints: 35\n# Comments: 3",
+    "sourceUrl": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 122,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "sean_pedersen",
+    "authorAvatar": "",
+    "title": "FTLC is a _fast_ C and C++ compiler",
+    "content": "Article URL: https://github.com/rysana-os/ftlc\nComments URL: https://news.ycombinator.com/item?id=51056627\nPoints: 42\n# Comments: 21",
+    "sourceUrl": "https://github.com/rysana-os/ftlc",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 121,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "syas",
+    "authorAvatar": "",
+    "title": "You Are Not Google",
+    "content": "Article URL: https://thiesen.dev/posts/you-are-not-google/\nComments URL: https://news.ycombinator.com/item?id=51057654\nPoints: 56\n# Comments: 29",
+    "sourceUrl": "https://thiesen.dev/posts/you-are-not-google/",
+    "sourceName": "Hacker News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 85,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Amazon Showed Off A Reasoning Robot For Warehouse Work. The Evidence Is Still Amazon’s Own - Forbes",
+    "content": "Amazon Showed Off A Reasoning Robot For Warehouse Work. The Evidence Is Still Amazon’s Own  Forbes",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV2NOM0EyblRDUmR6RF94bWxQR28zUWd2dzgwcVItdWZyVDZFV20tRWM2dFFaREFNRncwM0R1ZW1XdC01VHRIVGlkUEdsc0dncEU5S280OG1BQ1NxSmZRcVNiMXZnLVB0MjFmMkFPeE1VRU1ta0tzdV9DMHl1ZGdUME1SMk1Qbms0Yi1PVDRqaDlkbTFPbGotQVY4SC1CMWVmbWRNS1Z6LWpYZlBYRHVQRDBCS0wzZ29YODlRcGswNVdSUTZyT0FBY0FXemdGTXNLM1VMS1JFSmhYUQ?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人",
+      "模型"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 77,
+    "timestamp": "07:56",
+    "date": "2026-12-26",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian",
+    "content": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message  The Guardian",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 101,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "Carrie Arnold",
     "authorAvatar": "",
@@ -798,8 +317,8 @@
     "likes": 80
   },
   {
-    "id": 214,
-    "timestamp": "23:37",
+    "id": 165,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "36氪",
     "authorAvatar": "",
@@ -815,8 +334,8 @@
     "likes": 65
   },
   {
-    "id": 213,
-    "timestamp": "23:37",
+    "id": 164,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "36氪",
     "authorAvatar": "",
@@ -830,13 +349,13 @@
     "likes": 65
   },
   {
-    "id": 212,
-    "timestamp": "23:37",
+    "id": 163,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "36氪",
     "authorAvatar": "",
     "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
-    "content": "引言｜4.0夯爆了，普通人一句话也能成片？\n打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。\n从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。\n\n视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation\n此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作���\n10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒，支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。\n\n                                                   表格：可灵4.0 vs 3.0 升级对比\n但这次升级究竟有多少真正落到了成片上？\n为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。\n先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但距离完全按照创作者意图稳定完成一部短片，还有一段距离。\n\n三平台797条口碑调研：画面已经能打，但用户更在意生成稳定性\n一款AI视频模型到底好不好用，不能只看官方放出的几支惊艳样片，还更得看看普通用户的实操体验，以及他们在实际使用中遇到了什么问题。\n这次，36氪独家整理了抖音、B站和小红书三个平台的7,168条公开评论，并对评论的相关性、评价对象、讨论主题和情感倾向进行统一标注。其中，797条明确指向可灵4.0模型，分别来自抖音306条、B站304条和小红书187条。\n从讨论主题来看，竞品对比是出现频率最高的内容，共222条，占27.9%；其次是生成效果，共165条，占20.7%；画质122条，占15.3%；价格与积分118条，占14.8%。在AI视频生成平台百花齐放的今天，用户关心的不只是「能不能生成一条好看的视频」，还包括「和其他模型相比到底好在哪里」以及「花了这么多积分，最后能不能拿到一条真正可用的成片」。\n但更值得关注的是，用户在不同功能上的评价，出现了明显的反差。\n超过70%的用户表示满意于视频生成效果；画质相关评论中，也有84条为正向，占68.9%。这说明4.0的整体视觉表现已经获得了不少用户认可。\n然而，到了更考验模型稳定性的环节，评价就没有那么乐观了。\n在106条涉及人物与一致性的评论中，有51条负面评论，占48.1%，接近一半；运动与物理相关的108条评论中，也有37条为负向，占34.3%。这组数据揭示了可灵4.0当前一个值得关注的矛盾：用户已经愿意为它的画面质感点赞，却仍然会因为一个不自然的动作、一处不连贯的表情，否定整条视频的完成度。\n因此，这次36氪的测评不再停留在单纯的光影、构图和画面质感，而是回到3.0此前暴露的问题，通过相同提示词和参考素材进行3.0与4.0对照实测，重点检验人物面容、服装、道具、动作以及连续叙事能否更加稳定。\n\n人物一致性：48%负面吐槽，AI能否真正记住角色？\n在本轮三平台评论统计中，人物一致性是用户吐槽最集中的问题之一。\n36氪对797条可灵4.0相关评论进行分类后发现，有106条提及人物与一致性问题，其中51条呈不满意态度，占48.1%。如果只看排除明确图像生成内容后的84条相关讨论，负向评论比例进一步达到53.6%。\n悬疑短片《备用替身》的评论区，就把这种落差表现得十分直观。这部使用可灵4.0制作的短片，\n\n视频来源：B站：https://www.bilibili.com/video/BV1BeaH63Eud/?vd_source=4a274905e647ace89148f2e26c938ff7\n有观众称赞短片的人物表现「无可挑剔」「真人感十足」，如果不提前知道是AI制作，很难看出画面与真人拍摄的区别。但另一方面，也有观众开始注意到更细微的表演破绽。\n一条获得68个赞的评论指出，人物被扇耳光后，虽然做出了扶眼镜的动作，却没有表现出相应的惊讶情绪。B站评论区也有观众直接评价「依旧AI式演技」，认为人物的表情过于流畅、完美，反而显得不够真实。\n带着这个问题，我们重新回到此前《霸王别姬》的原创测试。\n在可灵3.0的测试中，我们曾使用主体绑定功能维持虞姬的人物形象。但在舞剑场景中，双剑数量、水袖",
+    "content": "引言｜4.0夯爆了，普通人一句话也能成片？\n打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。\n从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。\n\n视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation\n此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。\n10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒���支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。\n\n                                                   表格：可灵4.0 vs 3.0 升级对比\n但这次升级究竟有多少真正落到了成片上？\n为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。\n先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但距离完全按照创作者意图稳定完成一部短片，还有一段距离。\n\n三平台797条口碑调研：画面已经能打，但用户更在意生成稳定性\n一款AI视频模型到底好不好用，不能只看官方放出的几支惊艳样片，还更得看看普通用户的实操体验，以及他们在实际使用中遇到了什么问题。\n这次，36氪独家整理了抖音、B站和小红书三个平台的7,168条公开评论，并对评论的相关性、评价对象、讨论主题和情感倾向进行统一标注。其中，797条明确指向可灵4.0模型，分别来自抖音306条、B站304条和小红书187条。\n从讨论主题来看，竞品对比是出现频率最高的内容，共222条，占27.9%；其次是生成效果，共165条，占20.7%；画质122条，占15.3%；价格与积分118条，占14.8%。在AI视频生成平台百花齐放的今天，用户关心的不只是「能不能生成一条好看的视频」，还包括「和其他模型相比到底好在哪里」以及「花了这么多积分，最后能不能拿到一条真正可用的成片」。\n但更值得关注的是，用户在不同功能上的评价，出现了明显的反差。\n超过70%的用户表示满意于视频生成效果；画质相关评论中，也有84条为正向，占68.9%。这说明4.0的整体视觉表现已经获得了不少用户认可。\n然而，到了更考验模型稳定性的环节，评价就没有那么乐观了。\n在106条涉及人物与一致性的评论中，有51条负面评论，占48.1%，接近一半；运动与物理相关的108条评论中，也有37条为负向，占34.3%。这组数据揭示了可灵4.0当前一个值得关注的矛盾：用户已经愿意为它的画面质感点赞，却仍然会因为一个不自然的动作、一处不连贯的表情，否定整条视频的完成度。\n因此，这次36氪的测评不再停留在单纯的光影、构图和画面质感，而是回到3.0此前暴露的问题，通过相同提示词和参考素材进行3.0与4.0对照实测，重点检验人物面容、服装、道具、动作以及连续叙事能否更加稳定。\n\n人物一致性：48%负面吐槽，AI能否真正记住角色？\n在本轮三平台评论统计中，人物一致性是用户吐槽最集中的问题之一。\n36氪对797条可灵4.0相关评论进行分类后发现，有106条提及人物与一致性问题，其中51条呈不满意态度，占48.1%。如果只看排除明确图像生成内容后的84条相关讨论，负向评论比例进一步达到53.6%。\n悬疑短片《备用替身》的评论区，就把这种落差表现得十分直观。这部使用可灵4.0制作的短片，\n\n视频来源：B站：https://www.bilibili.com/video/BV1BeaH63Eud/?vd_source=4a274905e647ace89148f2e26c938ff7\n有观众称赞短片的人物表现「无可挑剔」「真人感十足」，如果不提前知道是AI制作，很难看出画面与真人拍摄的区别。但另一方面，也有观众开始注意到更细微的表演破绽。\n一条获得68个赞的评论指出，人物被扇耳光后，虽然做出了扶眼镜的动作，却没有表现出相应的惊讶情绪。B站评论区也有观众直接评价「依旧AI式演技」，认为人物的表情过于流畅、完美，反而显得不够真实。\n带着这个问题，我们重新回到此前《霸王别姬》的原创测试。\n在可灵3.0的测试中，我们曾使用主体绑定功能维持虞姬的人物形象。但在舞剑场景中，双剑数量、水袖",
     "sourceUrl": "https://36kr.com/p/4121576025231369?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -845,8 +364,8 @@
     "likes": 65
   },
   {
-    "id": 211,
-    "timestamp": "23:37",
+    "id": 162,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "36氪",
     "authorAvatar": "",
@@ -860,8 +379,8 @@
     "likes": 65
   },
   {
-    "id": 210,
-    "timestamp": "23:37",
+    "id": 161,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "36氪",
     "authorAvatar": "",
@@ -875,8 +394,8 @@
     "likes": 65
   },
   {
-    "id": 204,
-    "timestamp": "23:37",
+    "id": 156,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "郑廷旭",
     "authorAvatar": "",
@@ -891,8 +410,8 @@
     "likes": 65
   },
   {
-    "id": 203,
-    "timestamp": "23:37",
+    "id": 155,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "刘学文",
     "authorAvatar": "",
@@ -906,8 +425,8 @@
     "likes": 65
   },
   {
-    "id": 202,
-    "timestamp": "23:37",
+    "id": 154,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "张子豪",
     "authorAvatar": "",
@@ -921,8 +440,8 @@
     "likes": 65
   },
   {
-    "id": 201,
-    "timestamp": "23:37",
+    "id": 153,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "爱范儿",
     "authorAvatar": "",
@@ -936,8 +455,8 @@
     "likes": 65
   },
   {
-    "id": 200,
-    "timestamp": "23:37",
+    "id": 152,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "爱范儿视频",
     "authorAvatar": "",
@@ -951,209 +470,13 @@
     "likes": 65
   },
   {
-    "id": 199,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”",
-    "content": "IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破。\n这意味着，在长期由少数国外公司主导的高端旋转导向领域，我国有了自主可控的技术路线和产品方案，将大幅提升复杂油气藏开发动用潜力，有力支撑保障国家能源安全。\n\nIT之家注：旋转导向钻井系统被誉为石油工程技术“皇冠上的明珠”，此前长期由少数几家国外油服公司主导。通俗地讲，它相当于给钻头装上了“方向盘”和“眼睛”。\n也可以形象地把它比作“贪吃蛇”，传感器紧挨钻头安装，“蛇头”向下钻进时灵活判断油气层，并随时调向，“蛇身”也顺着油层灵活“拐弯”，因而在复杂地层“咬住”油气的能力更强，对大幅提升钻井效率，提高油气层“命中率”和油气田开发效益具有决定性意义。\n这一系统此前长期由少数几家国外油服公司主导。中国石化经纬公司加大力度，提速技术攻关，成功研发了我国具有自主知识产权的全旋转近钻头导向系统，仅用两年时间实现首套样机成功入井实钻。\n据介绍，和国际现役最为先进的全旋转近钻头地质导向钻井系统相比，它跳出了国外既有技术路线，全球首创了“稳定 + 捷联”复合式测控平台，“蛇头”响应时间由秒级缩至毫秒级、测量精度提高一倍，看得更清、反应更快；新系统采用模块化设计，可根据陆地深层、海域深水、非常规油气和老油气田等不同井况作业需求，灵活组合功能模块，进一步提升经济性。",
-    "sourceUrl": "https://www.ithome.com/1/047/756.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 198,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
-    "content": "IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。\n据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池；独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 185FPS 游戏；影像有 200Mp 大底主摄 +50Mp 索尼潜望长焦等。\n\n作为对比，iQOO 16 手机于今年 9 月发布，零售价 5999 元起，首批搭载第六代骁龙 8 超级至尊版、6.85 英寸 2K 三星珠峰屏，升级为超感光 1/1.3”大底主摄，配备 8400mAh 蓝海大电池，支持 100W 有线充。\n\n▲ iQOO 16\n关于 iQOO 16R 手机的更多消息，IT之家也会持续关注并带来最新报道。",
-    "sourceUrl": "https://www.ithome.com/1/047/757.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 197,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
-    "content": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 早些时候上线官网的 iGame X870E VULCAN X OC V14 现已销售解禁。其定价为 3999 元，持平同配置的“白火神” iGame X870E VULCAN W OC V14。\n\n该主板采用 ATX 板型，基于 10 层 PCB，搭载 18+2+2 相 110A DrMOS 供电；配备独立时钟发生器芯片，支持 10600+MT/s DDR5 内存超频；拥有优化后的显示-控制模块，配备新一代按钮式显卡快拆结构。\n其提供 2 条 PCIe 插槽，分别为 Gen5 ×16 和 Gen3 ×4；五个 M.2 PCIe 插槽中 2 个支持 Gen5 ×4、3 个支持 Gen4 ×4；另有 2 个 SATA III。\n其有线网卡为瑞昱 RTL8126-CG，支持 5GbE；无线网卡为联发科技 MT7927，支持 Wi-Fi 7；音频端为瑞昱 ALC1220 CODEC + ESS ES9219Q DAC；提供 2 个后置 USB-C 40Gbps、1 个前置 USB-C 20Gbps。\n京东七彩虹 iGame X870E VULCAN X OC V14 主板 3999 元直达链接",
-    "sourceUrl": "https://www.ithome.com/1/047/761.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 196,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-    "content": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。\n由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。\n印西市因数据中心高度集中，被称为日本的“数据中心银座”。该市位于东京东北方向，距离东京约 32 公里，拥有数据中心所需的电力和光纤网络基础设施，近年来吸引了多家企业投资建设数据中心。\n\n此次引发争议的是英国 Colt Data Centre Services 建设的 Colt Tokyo Inzai 5 Data Centre。\n这是 Colt 在印西市建设的第五个数据中心，规划功率为 32MW，项目选址位于 AEON Mall Chiba New Town 原停车场，距离千叶新城中央站步行约 5 分钟。\n当地居民对项目选址和建筑规模表示担忧。54 岁的上班族谷川宗和（Munekazu Tanikawa）住在项目对面的一栋公寓楼内。他表示，数据中心建成后将高耸于自家阳台前方，并担心设施运行可能产生黑烟和废热。\n此外，他还提到，俄乌冲突期间数据中心曾成为交战双方关注的目标。如果事先知道附近将建设数据中心，他根本不会选择搬到这里住。\n\n目前，居民已就项目审批问题提起诉讼，要求将数据中心认定为工厂，而不是普通办公建筑。诉讼对象包括项目审批机构 Japan ERI 以及印西市政府。\n日本国土交通省一名官员向 Japan Wire 回应表示，政府无法为每一种建筑类型单独制定分类，希望开发商及相关人员根据设施的实际性质自行判断。这也意味着，数据中心究竟应当归入办公建筑还是工厂等类别，在一定程度上取决于开发商和审批机构的判断。\n印西市市长藤代健吾此前也曾在社交媒体上公开反对该项目。他表示，建设在该地块上的设施应当与周边社区环境相协调，而数据中心并不符合这一要求，并称市政府将与开发商进行沟通，探讨将项目迁往其他地点的可能性。不过，印西市最终还是接受了该项目。\n据路透社报道，日本数据中心建设热潮正在引发越来越多争议。随着 AI 计算需求增长，数据中心运营所需的电力、备用发电设施、冷却系统以及设备运行产生的热量和噪声，正成为居民关注的问题。日本约 60% 的数据中心集中在东京人口稠密地区，相关项目与住宅区之间的距离也因此受到更多关注。\n类似争议并非日本独有。IT之家此前报道，美国和欧洲多个地区的数据中心建设项目也面临当地居民反对。与此同时，随着 AI 算力需求持续增长，一些开发商开始探索在市中心摩天大楼以及铁路高架桥下方等空间建设数据中心的可能性。\n相关阅读：\n\n《AI 数据中心建到家门口，欧洲多地民众抗议》",
-    "sourceUrl": "https://www.ithome.com/1/047/762.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 195,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-    "content": "IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。\n领取链接：《DEATHLOOP》\nIT之家附《死亡循环》游戏简介：\n\n\n对于柯尔特来说，唯有赶在时间重置之前刺杀八名关键目标，从而结束时间循环，他才有机会逃脱。从每次循环中汲取教训：不断尝试新路径、发掘信息并寻找新的武器和能力。不惜一切代价打破循环。\n如果你一开始没能成功…… 那就，再死一次。\n每一次新循环都是改写过去的良机。从每次过往经历中汲取知识并灵活改变你的玩法，决定究竟该悄无声息地安然通关，还是该肆无忌惮地持枪冲锋陷阵。在每次循环中，你将会发现新秘密、发掘关于目标和黑礁岛的新信息，同时扩充你的军火库。配备一系列超凡能力和残暴武器后，你可以尽情使用它们，以引人注目且破坏力惊人的方式打倒敌人。明智选择你的装备，使你在这场致命的狩猎游戏中抢占生机。\n为单人游戏玩法注入多人游戏的致命元素\n你是英雄还是反派？在《DEATHLOOP》的主线剧情中，你将扮演柯尔特，在黑礁岛上四处追击目标，试图打破循环并重获自由。与此同时，你的劲敌朱莉安娜将会对你穷追不舍，朱莉安娜有可能是由另一名玩家所操控。如果你想尝试反派作风，你也可以扮演朱莉安娜悄然潜入其他玩家的战役剧情并追杀柯尔特。玩家可自行选择多人游戏模式，你也可选择由电脑控制自己战役剧情中的朱莉安娜。\n黑礁岛：天堂或囚牢……\n一直以来，Arkane 所打造的游戏世界不仅具有宏伟的艺术风格，且以其提供的多种通关途径和涌现式游戏玩法而闻名。《DEATHLOOP》将会呈现一个受启于上世纪 60 年代，具有复古未来风格的惊人环境。如游戏世界中的各人物一样，这个故事的舞台本身也极具个性。虽然黑礁岛是一个风格十足的奇境，但对柯尔特而言，这个岛屿却是他的囚牢。这个世界受堕落掌控：在这里，死亡毫无意义，犯罪分子永远在狂欢；而他，却受囚于这牢笼之中。\n\n该作配置需求如下：",
-    "sourceUrl": "https://www.ithome.com/1/047/763.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 194,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
-    "content": "IT之家 12 月 26 日消息，电动汽车充电网络运营商 Electrify America 宣布将于明年在纽约布鲁克林启用公司旗下首个位于美国东海岸的旗舰充电站。同时公司还计划于明年启动试点项目，推出新一代充电桩，最高充电功率可达 800 kW。\n根据公司发布的公告，后续其新建的充电站将同时支持现有的联合充电系统（CCS）和新一代北美充电标准（NACS）。公司计划每年新增约 700 个充电桩和 140 座充电站，同时还将持续扩建现有充电站，以减少用户排队等待时间。\n\n\n此外，Electrify America 还透露将在布鲁克林建设一座配备 20 个充电桩的室内旗舰充电站，该充电站计划于 2027 年第一季度开放，届时将成为公司在美国东海岸的首座此类站点。\n截至目前，Electrify America 已在美国和加拿大建成超过 1,200 座充电站，拥有 6,200 多个充电桩。除基础设施建设外，公司还投入大量资金开展不针对特定品牌的电动汽车推广活动、社区合作、科普宣传以及 STEM 课程开发，以提升公众对电动汽车的认知。",
-    "sourceUrl": "https://www.ithome.com/1/047/764.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 193,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-    "content": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图，从多个角度展示了三星 Galaxy Fit4 健身手环。\n\n此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。\n\n\n\n规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit 4 配备 1.7 英寸 AMOLED 显示屏，机身尺寸为 43.5×28.4×9.9 毫米，重量 17.4 克。内存为 32MB，支持蓝牙，不支持 Wi-Fi。表带为硅胶材质，防水等级 5 ATM，保修期 1 年。\n电池容量为 237mAh，高于 Fit3 的 210mAh。此前该电池在韩国 SafetyKorea 认证中显示为 230mAh，市场曾预期三星会按 240mAh 宣传。\n\n项目规格\n品牌Samsung (三星)\n保修期1 年\n包装内含充电器\n产品类型智能手表\n重量17.4 克\n尺寸 (高 / 宽 / 厚)43.5 × 28.4 × 9.9 毫米\n屏幕类型AMOLED\n电池容量237 mAh\n屏幕尺寸1.7 英寸\n蓝牙支持\n运行内存 (RAM)32 MB\n屏幕分辨率258 × 428\n防水防尘5 ATM\n表带材质硅胶\n表壳颜色黑色\n消息通知支持\n可更换表带可更换\nWi-Fi不支持",
-    "sourceUrl": "https://www.ithome.com/1/047/765.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 192,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
-    "content": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。\n目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演模组，该公司可能希望获得 SixM 名称的相关权利，之后借助商标权等法律手段，配合 DMCA《数字千年版权法》，进一步阻止这些多人游戏项目。\n\n当然，Take-Two 申请文件中对相关服务的描述，也可能透露下一代《GTA 6 Online》的部分功能方向。\n参考专利描述文件，其中提到用户可以修改和自定义游戏，并使用专门的软件管理服务器。平台还将为服务器运营者提供工具和技术支持，帮助他们建立自己的玩家社区、开发游戏模组。官方还将打造用于分享游戏脚本和虚拟物品的市场，允许第三方开发者上架地图、汽车、服装等产品。可以看出《GTA 6 Online》正朝向 RP 角色扮演化发展。\n目前，Take-Two 已经针对各类非官方《GTA 6》PC 移植版本发起多轮 DMCA 下架行动，业界推测《GTA 6 Online》可能要到 2027 年夏季才会推出。",
-    "sourceUrl": "https://www.ithome.com/1/047/766.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 191,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
-    "content": "IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天，就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。\n\nIT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。\n此外马斯克还表示已开始训练 3.6T 循环模型，并拥有独特的训练数据，预估会在 20 天内完成。\n围绕着 3.6T 循环模型，马斯克补充说明称 SpaceX 目前使用约 22 万块 GB300，训练一个 3.6T 参数、循环次数 k=2 的循环模型，目标迭代次数约为 130T，预计约 20 天完成。\n他将这一效率归功于“第一性原理”的 C/C++ 技术栈。他称，旧的 JAX 技术栈无法扩展到约 4.5 万块 GPU 以上，还存在不少其他问题。若沿用旧方案，同样的训练将耗时超过 6 个月。\n推文中的循环模型是指 Loop Transformer，是让同一组 Transformer 层在一次前向计算中重复执行多遍的架构。这样做不增加参数量，却增加了有效计算深度。\n普通 Transformer 每层都有独立权重，而 Loop Transformer 的做法是让数据反复穿过同一组网络层，每一轮都对输出进行打磨，类似说话前再三斟酌。由于各轮共用同一套权重，模型能以较小规模逼近更大系统的表现。",
-    "sourceUrl": "https://www.ithome.com/1/047/767.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "商业航天",
-      "模型"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 190,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "IT之家",
-    "authorAvatar": "",
-    "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
-    "content": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。\n\n\n公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Racers》由曾开发《Hunter: The Reckoning》的 High Voltage Software 打造，将玩家带入充满塑料积木质感与奇幻色彩的乐高世界。\n游戏中的 13 条赛道和竞争对手均取材于乐高经典主题，虽然其难以与同期的《马力欧赛车》《古惑狼赛车》或《Diddy Kong Racing》竞争，但鲜明的角色设计，以及玩家可以通过赢得比赛收集积木、组装专属赛车的玩法，仍然吸引了一批忠实玩家。\n\n事实上，许多游戏在正式发售时都无法完整实现最初规划的全部内容，而早在上世纪 90 年代，就有玩家对《Lego Racers》的最终对决设计感到疑惑：游戏封面重点宣传的最终对手 Rocket Racer，最终却只出现在一条赛道中。\n对此，Navigator Sharp 在 Reddit 上表示，原版开发团队实际上曾计划加入名为 Time Twisters 的主题，并希望以此串联游戏中的全部内容。他认为，能够帮助游戏补回部分最初构想，是一件令人欣慰的事。后续其将为游戏推出更多赛道。",
-    "sourceUrl": "https://www.ithome.com/1/047/768.htm",
-    "sourceName": "IT之家",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 179,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "tosh",
-    "authorAvatar": "",
-    "title": "Hy4.1 Flash",
-    "content": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash\nComments URL: https://news.ycombinator.com/item?id=51053113\nPoints: 89\n# Comments: 10",
-    "sourceUrl": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 178,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "floweronthehill",
-    "authorAvatar": "",
-    "title": "Ask HN: What fiction books have you been reading in 2026?",
-    "content": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?\nAs for myself, I've finally read A Tale of Two Cities, by Charles Dickens.\nThe Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.\nI attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.\nThe last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.\nComments URL: https://news.ycombinator.com/item?id=51053147\nPoints: 61\n# Comments: 126",
-    "sourceUrl": "https://news.ycombinator.com/item?id=51053147",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 177,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "enraged_camel",
-    "authorAvatar": "",
-    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "content": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758\nComments URL: https://news.ycombinator.com/item?id=51053188\nPoints: 121\n# Comments: 78",
-    "sourceUrl": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-    "sourceName": "Hacker News",
-    "tags": [
-      "模型"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 176,
-    "timestamp": "23:37",
+    "id": 129,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "azhenley",
     "authorAvatar": "",
     "title": "I Built a Ruby Compiler",
-    "content": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\nComments URL: https://news.ycombinator.com/item?id=51053272\nPoints: 70\n# Comments: 48",
+    "content": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\nComments URL: https://news.ycombinator.com/item?id=51053272\nPoints: 135\n# Comments: 82",
     "sourceUrl": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
     "sourceName": "Hacker News",
     "tags": [
@@ -1162,13 +485,13 @@
     "likes": 60
   },
   {
-    "id": 175,
-    "timestamp": "23:37",
+    "id": 128,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "aiNohY6g",
     "authorAvatar": "",
     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-    "content": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 78\n# Comments: 22",
+    "content": "Article URL: https://github.com/daedlock/hyperbox\nComments URL: https://news.ycombinator.com/item?id=51053511\nPoints: 160\n# Comments: 89",
     "sourceUrl": "https://github.com/daedlock/hyperbox",
     "sourceName": "Hacker News",
     "tags": [
@@ -1177,58 +500,13 @@
     "likes": 60
   },
   {
-    "id": 174,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "dr_hur",
-    "authorAvatar": "",
-    "title": "Recreation of the EIM-1 wedding alignment incident",
-    "content": "Article URL: https://heartofthelake.art/\nComments URL: https://news.ycombinator.com/item?id=51053701\nPoints: 24\n# Comments: 18",
-    "sourceUrl": "https://heartofthelake.art/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 173,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "aaryangajula18",
-    "authorAvatar": "",
-    "title": "/visualize (open-source skill to visualize anything)",
-    "content": "Article URL: https://aaryan1524.github.io/Visualize/\nComments URL: https://news.ycombinator.com/item?id=51053961\nPoints: 58\n# Comments: 10",
-    "sourceUrl": "https://aaryan1524.github.io/Visualize/",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 172,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "ryanseys",
-    "authorAvatar": "",
-    "title": "Show HN: Zr – Ruby compiler written in Ruby",
-    "content": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.\nMerry Christmas!\nComments URL: https://news.ycombinator.com/item?id=51054032\nPoints: 10\n# Comments: 1",
-    "sourceUrl": "https://github.com/ryanseys/zr",
-    "sourceName": "Hacker News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 171,
-    "timestamp": "23:37",
+    "id": 127,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "czottmann",
     "authorAvatar": "",
     "title": "End of an Era",
-    "content": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\nComments URL: https://news.ycombinator.com/item?id=51054158\nPoints: 27\n# Comments: 1",
+    "content": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\nComments URL: https://news.ycombinator.com/item?id=51054158\nPoints: 297\n# Comments: 265",
     "sourceUrl": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
     "sourceName": "Hacker News",
     "tags": [
@@ -1237,23 +515,53 @@
     "likes": 60
   },
   {
-    "id": 90,
-    "timestamp": "23:37",
+    "id": 126,
+    "timestamp": "07:56",
     "date": "2026-12-25",
-    "author": "\"AI robot\" - Google News",
+    "author": "crab2",
     "authorAvatar": "",
-    "title": "The Tech We're Most Excited To See At CES 2027 - SlashGear",
-    "content": "The Tech We're Most Excited To See At CES 2027  SlashGear",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGF2T2lvOVYtcHVVYjB4S09TbmNSWlhRRGpkX2htQlFYQlRzd2pkWjU4d0plWFZTVUtISkNmUnlUb1BRZWNpOWVCWDRMcnJMemtSbmtzQ2Zmb0d6aVdzVGhNTDgzUGlTeC1EWUhzSzhVOVE5VWhjOGpDaDZuck9TcQ?oc=5",
-    "sourceName": "Google News",
+    "title": "Evil Attractor States in LLMs",
+    "content": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\nComments URL: https://news.ycombinator.com/item?id=51054983\nPoints: 173\n# Comments: 108",
+    "sourceUrl": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "sourceName": "Hacker News",
     "tags": [
-      "产品"
+      "模型"
     ],
     "likes": 60
   },
   {
-    "id": 88,
-    "timestamp": "23:37",
+    "id": 94,
+    "timestamp": "07:56",
+    "date": "2026-12-25",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "Could SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare - WKMG",
+    "content": "Could SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare  WKMG",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORV9qS2tha2prQWY5eEkzTzU1clY1MlhGek51VHRoalN2cF9PZWRISU5vbkU1eXBYNm1OVGM3NTc2MXdQSUJlM3hWdXExZXJnamhFbEEzS3pvakVXMGdJbUxYSFhsNFV6eERMOTdjX0Q3ZVhRUE0tWUhpeE16eVN0QlV3YVE4ZUJ6Y29SdHMtUE42cklETURNbFpCVExmWWdXM2dEQmZnazF2VVlKWUlHb19iRzhENmlsQlF3akNGMV9rdHFMMkdDb1BLRldKcU14aC1HWkR0Yw?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 90,
+    "timestamp": "07:56",
+    "date": "2026-12-25",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "Video: 400 Figure humanoid robots learn to wash dishes together - Notebookcheck",
+    "content": "Video: 400 Figure humanoid robots learn to wash dishes together  Notebookcheck",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHZsV0JSY28zMjVpeF9Ia1RWQTBtTWhMd0tKakNwa3FTcHJtNnFjRWZQV3ptNHQ1YkpxR0NaUlQ2V0J1VGdDaExnZ3VmTUR1eGYxRXdsNlRBXzF4N2ZUcVAyLTdPdGpvWmNzcHFrSWc5ejIyMlFtVUptT0xVM2JzUmRaWUdaR1dLMVhiYWh1UkFLN3JBNzR0aWFrTzJmTDBydzk3MEMyNDlXWTg?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "机器人"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 89,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1267,44 +575,14 @@
     "likes": 60
   },
   {
-    "id": 87,
-    "timestamp": "23:37",
+    "id": 88,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "Sergey Levine says robots are 'progressing faster' than he expected - The Next Web",
-    "content": "Sergey Levine says robots are 'progressing faster' than he expected  The Next Web",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFU3bm1NbTBtUENIdzFFb0ZRREJpeU9JVkY1SzVOTExvSEd4TW95WWtEYmYyQjY3TlhaMS0zMWdCaXpZaUUyaGs0UW9vN0kwUHpvajV4bHY0RHQ5V0xsTFFsZHNNRnpJNmNYcDI1amVYZ19ic3Q5ZjA1LTAzUmdJSktMRnp2cGs?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 83,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "The Ultimate CES 2027 Guide: Hottest AI Panels, Parties And Robots - Forbes",
-    "content": "The Ultimate CES 2027 Guide: Hottest AI Panels, Parties And Robots  Forbes",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGhsSzlEZkU4M2lpaE9kb05DUzZxa0xfS3BlQTZJRXdKR3pYMWd6aE9QRFBpeFd2ZmlvMXZ3bWpqYkpMUG9zNWxqeHZieFF3MVdFVXBIZHVpVzNRSzRFNXJOU1FNWi1yWWhoZERDTHRzbUdZbW9sRmptWWUxc2F2eUV0Z2NRR3VCT25idy11Um9xdEVTUE5KTUo3UlNaalFJYkJDVUkxOERkNmxkOVBfTzhJdzNJT2RvUHc?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 79,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Pope Leo XIV warns of AI risks in Christmas Day message - Mashable",
-    "content": "Pope Leo XIV warns of AI risks in Christmas Day message  Mashable",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+    "title": "The Tech We're Most Excited To See At CES 2027 - SlashGear",
+    "content": "The Tech We're Most Excited To See At CES 2027  SlashGear",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGF2T2lvOVYtcHVVYjB4S09TbmNSWlhRRGpkX2htQlFYQlRzd2pkWjU4d0plWFZTVUtISkNmUnlUb1BRZWNpOWVCWDRMcnJMemtSbmtzQ2Zmb0d6aVdzVGhNTDgzUGlTeC1EWUhzSzhVOVE5VWhjOGpDaDZuck9TcQ?oc=5",
     "sourceName": "Google News",
     "tags": [
       "产品"
@@ -1312,23 +590,23 @@
     "likes": 60
   },
   {
-    "id": 78,
-    "timestamp": "23:37",
+    "id": 81,
+    "timestamp": "07:56",
     "date": "2026-12-25",
-    "author": "\"artificial intelligence\" - Google News",
+    "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
-    "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian",
-    "content": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message  The Guardian",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+    "title": "Japan chip plan 'secured the predictability' firms need, PM says - The Next Web",
+    "content": "Japan chip plan 'secured the predictability' firms need, PM says  The Next Web",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjhEek5KUHJwS2F4eV9vRHh0cTAzb2MyNDJqc1ZUTFVHMWROV3hlSXF0S1FNM0VmOW1pcm51M29jcXpLSG9yQ1NueDhhZXlzOEttYWpNQnZya0lqRlZOcC1aZkN2aDBqb1RUZkZHZDJuSm1jLWZycl95dWs5SU5nRlJEQmw?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "产品"
+      "行业"
     ],
     "likes": 60
   },
   {
-    "id": 77,
-    "timestamp": "23:37",
+    "id": 76,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -1342,23 +620,38 @@
     "likes": 60
   },
   {
-    "id": 76,
-    "timestamp": "23:37",
+    "id": 75,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
-    "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times",
-    "content": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China  The New York Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+    "title": "Pope Leo XIV warns of AI risks in Christmas Day message - Mashable",
+    "content": "Pope Leo XIV warns of AI risks in Christmas Day message  Mashable",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "行业"
+      "产品"
     ],
     "likes": 60
   },
   {
-    "id": 75,
-    "timestamp": "23:37",
+    "id": 74,
+    "timestamp": "07:56",
+    "date": "2026-12-25",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
+    "content": "AI is accelerating cyberattacks. The playbook looks familiar  CNBC",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 73,
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -1372,38 +665,8 @@
     "likes": 60
   },
   {
-    "id": 73,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
-    "content": "Iran threatens US AI infrastructure if war resumes. What is at stake?  Al Jazeera",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 72,
-    "timestamp": "23:37",
-    "date": "2026-12-25",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions - The New York Times",
-    "content": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions  The New York Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "产品"
-    ],
-    "likes": 60
-  },
-  {
     "id": 71,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-25",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -1417,8 +680,8 @@
     "likes": 60
   },
   {
-    "id": 162,
-    "timestamp": "23:37",
+    "id": 112,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "Evan Ackerman",
     "authorAvatar": "",
@@ -1433,8 +696,8 @@
     "likes": 80
   },
   {
-    "id": 161,
-    "timestamp": "23:37",
+    "id": 111,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "Joanna Goodrich",
     "authorAvatar": "",
@@ -1448,8 +711,8 @@
     "likes": 80
   },
   {
-    "id": 152,
-    "timestamp": "23:37",
+    "id": 102,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "Lee Vinsel",
     "authorAvatar": "",
@@ -1463,8 +726,8 @@
     "likes": 80
   },
   {
-    "id": 181,
-    "timestamp": "23:37",
+    "id": 131,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "Lauren Goode",
     "authorAvatar": "",
@@ -1478,8 +741,8 @@
     "likes": 70
   },
   {
-    "id": 180,
-    "timestamp": "23:37",
+    "id": 130,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "Ej Dickson ",
     "authorAvatar": "",
@@ -1493,8 +756,8 @@
     "likes": 70
   },
   {
-    "id": 218,
-    "timestamp": "23:37",
+    "id": 169,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "36氪",
     "authorAvatar": "",
@@ -1509,8 +772,8 @@
     "likes": 65
   },
   {
-    "id": 217,
-    "timestamp": "23:37",
+    "id": 168,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "36氪",
     "authorAvatar": "",
@@ -1524,13 +787,13 @@
     "likes": 65
   },
   {
-    "id": 216,
-    "timestamp": "23:37",
+    "id": 167,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "36氪",
     "authorAvatar": "",
     "title": "京东抄底「救追觅」，价格50亿",
-    "content": "文｜任彩茹\n编辑｜乔芊\n过去数月内，“救追觅”这件事又急迫，又无解——地方国资希望外部的市场化资金先进入，但后者也希望前者能先注资、给些安全感，“就这样僵持。”\n直到京东被拉进局内。据36氪了解，此前一段时间，京东已经在考虑救追觅一事，但因为资金缺口大、需要足够多的前置条件，一级市场的投资人们普遍认为，“能不能搞成还不一定。”\n12月21日，俞浩出现在北京机场。次日，京东宣布决定向追觅科技注资，僵持局面终于打破，追觅等来了解决短期现金流的一笔钱。\n一位接近交易人士告诉36氪，��觅此次融资的投前估值仅为50亿元，京东拟投资20亿元，其中5亿是可转债形式，会较快到账，其余15亿元则要在追觅拿到额外的10亿元投资后才会注入。\n对京东来说，这是一次“抄底”。据36氪了解，4年前追觅的估值已经达到200亿，今年上半年喊出的估值是700亿。引入京东注资的50亿估值，足见俞浩的困境之急迫。而京东能做的也只是救急，一位知情人士告诉我们，这笔钱只能解决当前的流动性问题，它还需要更多资金。\n追觅能“起死回生”吗？单从它做核心业务的能力来说，在现金流困难得以解决的前提下，许多投资人和供应商对追觅的主业是绝对乐观的——这次“义举”对京东而言或许会是一笔成功投资。\n除了传闻中的“中间人牵线”等因素，客观上，京东考虑注资救追觅的角度也很简单。今年12月，京东对德国消费电子零售集团CECONOMY发起退市收购要约，CE在11个市场运营者1000多家消费电子门店，这是京东出海故事在Joybuy以外的重要一块拼图，“断供”问题出现前，追觅的产品在CE旗下的渠道卖得不错。\n回头看追觅的发展，无论是过去的辉煌，还是今天的困境，都系于俞浩的“疯狂”。\n在2022年接受《暗涌waves》采访时，俞浩提到“现在追觅所在的是一个百亿级赛道，这场仗打完了，我会选一个万亿级竞争对手。”当时的追觅还只是一家做扫地机器人的公司，在那年618大促里实现同比增长900%的佳绩。\n信心与野心的一个背景是，俞浩在成长道路的关键节点上一直能收获正反馈。在那场采访中，他说自己从在江苏农村读小学，到去镇上读初中、县城读高中，刚开始肯定不是第一，但基本上半年之后，就能找到其中窍门、成为第一名。“第一名是一种习惯，会上瘾。”\n有接触过俞浩的投资人评价他：“绝对是中国少见的创业者，有极高的conviction（信念）且不吝展示，而且他真的做出了成绩，不是吗？”\n穿越到2025年，俞浩信心满满，开始大上杠杆——公司和他个人拿出约50亿元回购老股，其后收购嘉美包装的成本又超过20亿元，这些钱背后大多是个人负债、银行贷款，由追觅或它旗下的公司股权提供质押。\n即便在今年4月，俞浩仍然说“还不知道追觅的边界在哪里。”直到5月自媒体兽爷的“崩老头”一文，让潜在投资方纷纷抽身，追觅的“加杠杆”模式彻底坍塌。\n这中间，我们与不少一级市场投资人聊起追觅时，先后涉及三个主要话题：\n一关于高增长。在追觅相对聚焦主业期间，外界对这家公司的内部管理、高价挖对手的人等都颇有不满，但真正去接触追觅的投资人往往会说“无论怎样，它的业绩增长真的非常有说服力。”\n二关于疯狂。再到2025年下半年，在“无边界生态”的方向下，追觅孵化的“神奇”BU越扩越多，一度超过200个，包括奶茶、潮玩等在内，与主业完全不相关的诸多子业务面向市场独立融资。“太神了”、“看热闹，但也看不懂”，是大家对它的新感受。\n三关于疯狂过后的主业。被抽贷后，追觅陷入现金流困境，但“主业究竟表现如何”成为重新衡量这家公司的标尺。一位接近追觅人士告诉36氪，今年1到7月份，追觅在全球的营收大约200亿，原本全年有希望做到500亿。\n“但就是杠杆加狠了，一环扣一环，火烧连营一样，毁在杠杆上。这样折腾一番，500亿够呛了。”该人士说。\n疯狂过后的这段混乱时期，追觅经历了什么？\n今年6月左右起，各个业务的供应商去追觅总部围追堵截，协商欠款解决方案。一位供应商当时告诉我们，“吃喝住都在追觅，我们就住在他们办公室了。”后来，他得到一份总计100万元的分期付款承诺，但第一期打款后，就没再收到款项。这当然并非个例。\n在这些“无边界”的业务里，供应商们曾看到种种问题。譬如BU负责人令人咋舌的腐败方式，因为在俞浩高举高打的风格下，一个新业务在起步期有无数种花钱理由，选择哪些供应商也没有严格的筛选标准。\n这都意味着私利的空间。“负责人完全可以糊弄俞浩，在这毕竟当着一号位，俞浩又不懂，最后大不了还能回去上班呗。”\n现金流受困后，有孵化器的负责人苦于被供应商追堵，“不敢回家，天天在酒店住着，公司的法务在他家。”——过去几个月发生在追觅身上的事情，很多都像这样堪称“电影情节”。\n“不过这些经营层面的问题是细节，哪家公司没有面临过呢？随着公司的发展去消化它们是有可能的。”一位与追觅有密切接触的投",
+    "content": "文｜任彩茹\n编辑｜乔芊\n过去数月内，“救追觅”这件事又急迫，又无解——地方国资希望外部的市场化资金先进入，但后者也希望前者能先注资、给些安全感，“就这样僵持。”\n直到京东被拉进局内。据36氪了解，此前一段时间，京东已经在考虑救追觅一事，但因为资金缺口大、需要足够多的前置条件，一级市场的投资人们普遍认为，“能不能搞成还不一定。”\n12月21日，俞浩出现在北京机场。次日，京东宣布决定向追觅科技注资，僵持局面终于打破，追觅等来了解决短期现金流的一笔钱。\n一位接近交易人士告诉36氪，追觅此次融资的投前估值仅为50亿元，京东拟投资20亿元，其中5亿是可转债形式，会较快到账，其余15亿元则要在追觅拿到额外的10亿元投资后才会注入。\n对京东来说，这是一次“抄底”。据36氪了解，4年前追觅的估值已经达到200亿，今年上半年喊出的估值是700亿。引入京东注资的50亿估值，足见俞浩的困境之急迫。而京东能做的也只是救急，一位知情人士告诉我们，这笔钱只能解决当前的流动性问题，它还需要更多资金。\n追觅能“起死回生”吗？单从它做核心业务的能力来说，在现金流困难得以解决的前提下，许多投资人和供应商对追觅的主业是绝对乐观的——这次“义举”对京东而言或许会是一笔成功投资。\n除了传闻中的“中间人牵线”等因素，客观上，京东考虑注资救追觅的角度也很简单。今年12月，京东对德国消费电子零售集团CECONOMY发起退市收购要约，CE在11个市场运营者1000多家消费电子门店，这是京东出海故事在Joybuy以外的重要一块拼图，“断供”问题出现前，追觅的产品在CE旗下的渠道卖得不错。\n回头看追觅的发展，无论是过去的辉煌，还是今天的困境，都系于俞浩的“疯狂”。\n在2022年接受《暗涌waves》采访时，俞浩提到“现在追觅所在的是一个百亿级赛道，这场仗打完了，我会选一个万亿级竞争对手。”当时的追觅还只是一家做扫地机器人的公司，在那年618大促里实现同比增长900%的佳绩。\n信心与野心的一个背景是，俞浩在成长道路的关键节点上一直能收获正反馈。在那场采访中，他说自己从在江苏农村读小学，到去镇上读初中、县城读高中，刚开始肯定不是第一，但基本上半年之后，就能找到其中窍门、成为第一名。“第一名是一种习惯，会上瘾。”\n有接触过俞浩的投资人评价他：“绝对是中国少见的创业者，有极高的conviction（信念）且不吝展示，而且他真的做出了成绩，不是吗？”\n穿越到2025年，俞浩信心满满，开始大上杠杆——公司和他个人拿出约50亿元回购老股，其后收购嘉美包装的成本又超过20亿元，这些钱背后大多是个人负债、银行贷款，由追觅或它旗下的公司股权提供质押。\n即便在今年4月，俞浩仍然说“还不知道追觅的边界在哪里。”直到5月自媒体兽爷的“崩老头”一文，让潜在投资方纷纷抽身，追觅的“加杠杆”模式彻底坍塌。\n这中间，我们与不少一级市场投资人聊起追觅时，先后涉及三个主要话题：\n一关于高增长。在追觅相对聚焦主业期间，外界对这家公司的内部管理、高价挖对手的人等都颇有不满，但真正去接触追觅的投资人往往会说“无论怎样，它的业绩增长真的非常有说服力。”\n二关于疯狂。再到2025年下半年，在“无边界生态”的方向下，追觅孵化的“神奇”BU越扩越多，一度超过200个，包括奶茶、潮玩等在内，与主业完全不相关的诸多子业务面向市场独立融资。“太神了”、“看热闹，但也看不懂”，是大家对它的新感受。\n三关于疯狂过后的主业。被抽贷后，追觅陷入现金流困境，但“主业究竟表现如何”成为重新衡量这家公司的标尺。一位接近追觅人士告诉36氪，今年1到7月份，追觅在全球的营收大约200亿，原本全年有希望做到500亿。\n“但就是杠杆加狠了，一环扣一环，火烧连营一样，毁在杠杆上。这样折腾一番，500亿够呛了。”该人士说。\n疯狂过后的这段混乱时期，追觅经历了什么？\n今年6月左右起，各个业务的供应商去追觅总部围追堵截，协商欠款解决方案。一位供应商当时告诉我们，“吃喝住都在追觅，我们就住在他们办公室了。”后来，他得到一份总计100万元的分期付款承诺，但第一期打款后，就没再收到款项。这当然并非个例。\n在这些“无边界”的业务里，供应商们曾看到种种问题。譬如BU负责人令人咋舌的腐败方式，因为在俞浩高举高打的风格下，一个新业务在起步期有无数种花钱理由，选择哪些供应商也没有严格的筛选标准。\n这都意味着私利的空间。“负责人完全可以糊弄俞浩，在这毕竟当着一号位，俞浩又不懂，最后大不了还能回去上班呗。”\n现金流受困后，有孵化器的负责人苦于被供应商追堵，“不敢回家，天天在酒店住着，公司的法务在他家。”——过去几个月发生在追觅身上的事情，很多都像这样堪称“电影情节”。\n“不过这些经营层面的问题是细节，哪家公司没有面临过呢？随着公司的发展去消化它们是有可能的。”一位与追觅有密切接触的投资",
     "sourceUrl": "https://36kr.com/p/4124877276877568?f=rss",
     "sourceName": "36氪",
     "tags": [
@@ -1539,8 +802,8 @@
     "likes": 65
   },
   {
-    "id": 215,
-    "timestamp": "23:37",
+    "id": 166,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "36氪",
     "authorAvatar": "",
@@ -1554,38 +817,8 @@
     "likes": 65
   },
   {
-    "id": 209,
-    "timestamp": "23:37",
-    "date": "2026-12-24",
-    "author": "刘学文",
-    "authorAvatar": "",
-    "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
-    "content": "现实里春华秋实四季轮转，数字里天光云影永远存在。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "sourceUrl": "https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign",
-    "sourceName": "爱范儿",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 208,
-    "timestamp": "23:37",
-    "date": "2026-12-24",
-    "author": "爱范儿",
-    "authorAvatar": "",
-    "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
-    "content": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "sourceUrl": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
-    "sourceName": "爱范儿",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 207,
-    "timestamp": "23:37",
+    "id": 159,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "梁梦麟",
     "authorAvatar": "",
@@ -1599,8 +832,8 @@
     "likes": 65
   },
   {
-    "id": 206,
-    "timestamp": "23:37",
+    "id": 158,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "郑廷旭",
     "authorAvatar": "",
@@ -1614,8 +847,8 @@
     "likes": 65
   },
   {
-    "id": 205,
-    "timestamp": "23:37",
+    "id": 157,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "李华",
     "authorAvatar": "",
@@ -1629,8 +862,8 @@
     "likes": 65
   },
   {
-    "id": 93,
-    "timestamp": "23:37",
+    "id": 95,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -1644,23 +877,8 @@
     "likes": 60
   },
   {
-    "id": 89,
-    "timestamp": "23:37",
-    "date": "2026-12-24",
-    "author": "\"AI robot\" - Google News",
-    "authorAvatar": "",
-    "title": "Robot fingertip senses sticky note, tightens grip on filling cup - Interesting Engineering",
-    "content": "Robot fingertip senses sticky note, tightens grip on filling cup  Interesting Engineering",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRvallROXNwTTFwS0lScTNFZjZiQTE4NzVTTkJXUG9hbWlReWhtNlhvVERMeS1JWkZfV0NrUzl2OV9SS3gtanpaMWVEMEZvMFJqNV9lSlVUNnlVeUc5akxYMU5jWG1uWGpyOVhWUmFoRXFfQmgtMVpTZXFHNkxObkJ3THhWWUtmZFRWc083enM0R1R3dFE?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "机器人"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 85,
-    "timestamp": "23:37",
+    "id": 84,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1674,8 +892,8 @@
     "likes": 60
   },
   {
-    "id": 84,
-    "timestamp": "23:37",
+    "id": 83,
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1690,7 +908,7 @@
   },
   {
     "id": 80,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-24",
     "author": "\"artificial intelligence\" - Google News",
     "authorAvatar": "",
@@ -1704,8 +922,53 @@
     "likes": 60
   },
   {
-    "id": 164,
-    "timestamp": "23:37",
+    "id": 79,
+    "timestamp": "07:56",
+    "date": "2026-12-24",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
+    "content": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It  WSJ",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 78,
+    "timestamp": "07:56",
+    "date": "2026-12-24",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test - The New York Times",
+    "content": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test  The New York Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 72,
+    "timestamp": "07:56",
+    "date": "2026-12-24",
+    "author": "\"artificial intelligence\" - Google News",
+    "authorAvatar": "",
+    "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks - The Motley Fool",
+    "content": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks  The Motley Fool",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTmNZckZJQ05aRUFFT0JPTzlvUjdwWE1NeS1uckVweDlnTEk4X20zSGhscDFJa1lLWEdZS2lhcXlIX3hlcTBVSVpkLVlYN185SE5EcVNNZXhlWXFlWlRVd0xGY2JhSU9FdVluelAwNWlHaE82cXFxcEs4WDRocVdGVXhJNGZKcDZVaV92YlFJazd2X0NYT1dWYm01d0pYLXAzdzVBeGF5a09GVFJrRE51UnhDZzZLckVBTUdVZmo1TktxbTBrVkFQYnJqQnNrOFFwVFNWanBiZzRzRmg3WkVQU01VR1k?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "行业"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 114,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "The Lee Company",
     "authorAvatar": "",
@@ -1721,8 +984,8 @@
     "likes": 80
   },
   {
-    "id": 163,
-    "timestamp": "23:37",
+    "id": 113,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Tereza Pultarova",
     "authorAvatar": "",
@@ -1736,8 +999,8 @@
     "likes": 80
   },
   {
-    "id": 157,
-    "timestamp": "23:37",
+    "id": 107,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Jonathan O'Callaghan",
     "authorAvatar": "",
@@ -1751,8 +1014,8 @@
     "likes": 80
   },
   {
-    "id": 156,
-    "timestamp": "23:37",
+    "id": 106,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -1766,8 +1029,8 @@
     "likes": 80
   },
   {
-    "id": 155,
-    "timestamp": "23:37",
+    "id": 105,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Lillian Perlmutter, James O'Donnell",
     "authorAvatar": "",
@@ -1781,8 +1044,8 @@
     "likes": 80
   },
   {
-    "id": 154,
-    "timestamp": "23:37",
+    "id": 104,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "James O'Donnell",
     "authorAvatar": "",
@@ -1796,8 +1059,8 @@
     "likes": 80
   },
   {
-    "id": 153,
-    "timestamp": "23:37",
+    "id": 103,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Casey Crownhart",
     "authorAvatar": "",
@@ -1811,8 +1074,8 @@
     "likes": 80
   },
   {
-    "id": 183,
-    "timestamp": "23:37",
+    "id": 133,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Isabella Ward",
     "authorAvatar": "",
@@ -1826,8 +1089,8 @@
     "likes": 70
   },
   {
-    "id": 182,
-    "timestamp": "23:37",
+    "id": 132,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "Amiee Flynn-Curran",
     "authorAvatar": "",
@@ -1841,23 +1104,8 @@
     "likes": 70
   },
   {
-    "id": 219,
-    "timestamp": "23:37",
-    "date": "2026-12-23",
-    "author": "36氪",
-    "authorAvatar": "",
-    "title": "36氪研究院 | 2026年中国量子科技产业研究报告",
-    "content": "当前，新一轮科技革命与产业变革加速演进，量子科技作为具备颠覆性潜力的前沿方向，已成为全球科技竞争的战略制高点，各国纷纷出台专项规划、持续加大资源投入，抢占技术与产业先机。我国将量子科技纳入“十五五”未来产业前瞻布局，并明确提出推动量子科技等产业成为“新的经济增长点”。从产业进展看，量子计算多路线并行攻关，量子通信网络持续落地，量子精密测量产品加速小型化迭代，产业链配套与自主替代稳步推进；国内量子科技正逐步走出实验室单点指标比拼的阶段，向工程化迭代、场景验证与商业化探索过渡。与此同时，赛道成熟度分化明显，技术路线尚未收敛，供应链自主、标准互通、商业化落地等多重挑战并存。\n在此背景下，36氪研究院在对多家头部量子科技企业及产业专家开展深度访谈的基础上，形成《2026年中国量子科技产业研究报告》，并联合北京量子信息科学研究院（简称“北京量子院”）发布。报告系统梳理我国量子科技产业发展脉络与生态格局，深度解析各细分赛道产业链上下游发展动向，同步搭建量子计算企业竞争力评价指标体系、量子科技国资投资机构评价体系，并结合典型企业实践，研判行业未来发展趋势，旨在为行业参与者提供兼具系统性与前瞻性的研究参考。\n从实验室阶段迈向应用价值探索，形成“局部领跑、整体并跑”格局\n相较欧美国家，我国量子科技产业起步相对滞后，但发展迅速。从发展脉络来看，国内量子科技先后历经起步培育、技术积累、并跑与突破、部分领跑与产业化探索四个阶段，发展重心由基础实验研究转向应用价值验证，已在光量子与超导体系的量子优越性验证、量子通信工程化等方向形成局部优势，整体上呈现“局部领跑、整体并跑”的战略格局。\n\n                                                   图示：我国量子科技发展历程\n量子科技迎政策支持、生态完善、应用探索三重动力，规模有望突破800亿\n受益于量子科技硬件工程化能力迭代、下游科研与���业场景验证加速推进，叠加政策配套与资本持续赋能，2025年我国量子科技核心产业规模为159.03亿元，同比增长38%。根据行业公开数据、36氪研究院对企业调研及产业专家访谈构建测算框架，综合考量各细分赛道技术成熟度、商业化落地进展与下游需求释放节奏，预计2030年我国量子科技核心产业规模有望达到802亿元，2026-2030年年复合增长率达39.5%，发展前景广阔。\n\n                   图示：我国2024-2030E量子科技产业规模及预测（单位：人民币/亿元）\n从比特数竞速到多维实力角逐：量子计算企业综合竞争力评价体系构建\n当前，量子计算正处于从含噪声中等规模量子（NISQ）向容错量子计算过渡的关键阶段，多条技术路线并行发展、尚未收敛。赛道竞争已经跳出单一物理参数比拼，转向硬件性能提升、全栈交付能力、资本支撑、场景验证与技术话语权等的综合角逐。从企业进展看，超导路线上相干科技已构建覆盖从量子芯片、测控系统、整机到云服务的产品体系；离子阱路线上华翊量子的HYQ-B100量子计算机可实现超1000离子囚禁，支持300比特量子模拟，双比特门保真度超99.5%，并已向中国移动研究院完成整机交付；中性原子路线上纳开量子推出专用中性原子量子模拟计算机“纳开·SpecLab”，已实现标准化产品批量交付。结合量子计算产业发展特征及趋势，36氪研究院面向量子计算整机企业，搭建包含系统级有效算力、全栈工程化供给能力、应用与生态验证、资本韧性与资金效率、技术话语权与人才密度五大一级指标的评价体系，系统性研判整机企业的技术实力与长期成长潜力。\n\n以耐心资本赋能区域产业培育：量子科技国资投资机构综合评价体系构建\n国资投资机构承担着聚焦战略性产业投资、引领产业结构升级、培育新兴产业、引导社会资本投向国家重点领域等战略使命。量子科技技术路线尚未收敛、商业化节点不明确，单纯依赖市场化资本难以支撑企业跨越从实验室到工程化的长周期缺口，制度化耐心资本的缺位恰恰是这一赛道最突出的资本供给短板。为全面、科学地评价国资机构在量子科技赛道的综合投资布局与影响力，36氪研究院结合国资机构定位与量子科技产业发展特征，围绕战略定力与布局、投资存活与跨轮接续、区域生态与产业集聚、场景赋能与生态协同、专业度与合规风控五大维度构建评价体系，为系统评价国资机构在量子科技领域的战略布局深度、投后生态赋能能力与产业培育贡献提供参考。\n\n未来，产业竞争核心将从单一指标比拼转向工程交付与场景验证\n未来，我国量子科技产业将沿着产业重心转变、供应链自主、标准完善、AI融合四大方向持续演进。产业重心由原理验证转向工程化落地与场景验证，三大赛道呈现差异化发展节奏：量子计算维持多路线并行，持续推进容错纠错技术攻关，软件栈与量子云平台生态不断成熟，更加聚焦真实业务负载的价值兑现；量",
-    "sourceUrl": "https://36kr.com/p/4124909538497286?f=rss",
-    "sourceName": "36氪",
-    "tags": [
-      "产品"
-    ],
-    "likes": 65
-  },
-  {
-    "id": 94,
-    "timestamp": "23:37",
+    "id": 97,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
@@ -1871,13 +1119,28 @@
     "likes": 60
   },
   {
-    "id": 91,
-    "timestamp": "23:37",
+    "id": 96,
+    "timestamp": "07:56",
+    "date": "2026-12-23",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket - Yahoo Finance UK",
+    "content": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket  Yahoo Finance UK",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnA2YnNPWWhDbkVyR0p2WWctNDNrN3FFRmtFNHh1RjJfWXM4d1o1bGxKakJXVW9TWVFJY2dnejU3M3JXa0VEay04UUYxVUdiallPZ2w0Q1M3c2NERnliMm9iQlBGVzJvUlZfaERiZHJraXRrazJKblZIUlNWb0ZvNDYzTktDenc?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 93,
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
     "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch - Space",
-    "content": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch  Space\nSpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success  Space\nCould SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare  WKMG",
+    "content": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch  Space",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZG9kQWVIUW9xRkdLMnJqQWlQbEVsUlNuTHdJY3oyM0tRV0d4MWY5c1VsRWZSTUZrQnVndm5XUDRrbWFNSGZiOTRWbHUtMlh4QUFqWjM5YmUzMTFHY2RWcnJhRkV0VU9LQ1BuWWVIZzh6S2VsQzVzYkJOYll0UTBCQmZwdWwtR1hVVXNlQnNFQkdodXdPTVROQlVzTEVab3daZHpmOGtJdUFDRWxxUklISXBKeXJhVTh1RVQzVG1Yem9pSERZUmwtMkJ2R0tyWmRf?oc=5",
     "sourceName": "Google News",
     "tags": [
@@ -1886,8 +1149,38 @@
     "likes": 60
   },
   {
+    "id": 92,
+    "timestamp": "07:56",
+    "date": "2026-12-23",
+    "author": "\"space launch rocket\" - Google News",
+    "authorAvatar": "",
+    "title": "Highlights: SpaceX Starship completes unprecedented double catch in major step toward ‘holy grail of rocketry’ - CNN",
+    "content": "Highlights: SpaceX Starship completes unprecedented double catch in major step toward ‘holy grail of rocketry’  CNN",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "商业航天"
+    ],
+    "likes": 60
+  },
+  {
+    "id": 87,
+    "timestamp": "07:56",
+    "date": "2026-12-23",
+    "author": "\"AI robot\" - Google News",
+    "authorAvatar": "",
+    "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour - ABC News & Headlines – Australian Broadcasting Corporation",
+    "content": "AI chatbot children's toy pulled from sale after inappropriate behaviour  ABC News & Headlines – Australian Broadcasting Corporation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzRROTUyZWs1VEtyR1BnRklYakhOUkp3R2RTYWxvMzJVUnUtQ2xHTU4tOWtqYjZhRmtTZ1F5R2NsU2dDaTRUSDFMVGZlRWozUXd6YnQzeFV5ZDVxc3NLNFd6SXdpd0tPT0tZd0ltMXZBRVNnTzZ5N0VOdHY1LWlzMmh0cGNBeXBCRzBIXzk5aE9TUEtEUlVudWdza3JCb1BTQ0hrQ1l6aFBpaHMySktac3hn?oc=5",
+    "sourceName": "Google News",
+    "tags": [
+      "产品"
+    ],
+    "likes": 60
+  },
+  {
     "id": 86,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1902,7 +1195,7 @@
   },
   {
     "id": 82,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-23",
     "author": "\"AI robot\" - Google News",
     "authorAvatar": "",
@@ -1916,23 +1209,8 @@
     "likes": 60
   },
   {
-    "id": 74,
-    "timestamp": "23:37",
-    "date": "2026-12-23",
-    "author": "\"artificial intelligence\" - Google News",
-    "authorAvatar": "",
-    "title": "CNY business leaders on artificial intelligence: ‘It’s going to change everything’ - Syracuse.com",
-    "content": "CNY business leaders on artificial intelligence: ‘It’s going to change everything’  Syracuse.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm5rVHlPRklxSFVCeENnNEswT24wWUd2SnBleFZwMWpIX2R6MGJMaEE5eXFWYjNiZUNZbHNwODMtX0VDOWhTOWxzTFowTGlIY2F3SU1rMG5pSl9wRVVINlpjQ3FHTEhqclBvQ190ckVNWkhFRGRXZzBETUpuQ2tIQkFLUFdYalZfeVFwYU9XYWFURzNQSFYxMGJmUkNuTlNvSUl3LWo3eXItUkR3VnRxY2xveDBYUE0wNlRicGtKU1o1ZUE?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "行业"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 165,
-    "timestamp": "23:37",
+    "id": 115,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "Matthew Hutson",
     "authorAvatar": "",
@@ -1950,8 +1228,8 @@
     "likes": 80
   },
   {
-    "id": 160,
-    "timestamp": "23:37",
+    "id": 110,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "The Editors",
     "authorAvatar": "",
@@ -1965,8 +1243,8 @@
     "likes": 80
   },
   {
-    "id": 159,
-    "timestamp": "23:37",
+    "id": 109,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "Daniel Grushkin",
     "authorAvatar": "",
@@ -1980,8 +1258,8 @@
     "likes": 80
   },
   {
-    "id": 158,
-    "timestamp": "23:37",
+    "id": 108,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "Thomas Macaulay",
     "authorAvatar": "",
@@ -1995,8 +1273,8 @@
     "likes": 80
   },
   {
-    "id": 185,
-    "timestamp": "23:37",
+    "id": 135,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "Angela Watercutter",
     "authorAvatar": "",
@@ -2010,8 +1288,8 @@
     "likes": 70
   },
   {
-    "id": 184,
-    "timestamp": "23:37",
+    "id": 134,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "Lily Hay Newman",
     "authorAvatar": "",
@@ -2025,14 +1303,14 @@
     "likes": 70
   },
   {
-    "id": 96,
-    "timestamp": "23:37",
+    "id": 100,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "SpaceX could make history as Starship flies in orbit. Watch flight 16 end - USA Today",
-    "content": "SpaceX could make history as Starship flies in orbit. Watch flight 16 end  USA Today",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXU3eUhTMzBQbVRPTVhLWEZlTzlXZGZwQXNhZnBQUWxleUhfR2l4Q3JQX3kxa3F2bnRBczFhbUdQRFpXTnJrRk1ZTmczNFR6UEhucjRZOVVhZW1XVDNNVncwSnoxX1hKVlc1WnRvLW1Lam9qT0JETXVwazJfM1ItdzdiZkVpREk4aVV6Y2k1akRacGtrdVQtVDVKTVhGb0JIQXhRaU9B?oc=5",
+    "title": "SpaceX nails historic double catch and first full orbital recovery - New Atlas",
+    "content": "SpaceX nails historic double catch and first full orbital recovery  New Atlas",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEp6RngwRDRKbDRBUXRPamhGZTZPcUZESXhXblZfamdtZjZkNGJXb3c1QXdjVDR2Smh1bjg1UUttWlptZTJFUnZoMmFfUkxqVHFIeDBTcTZSenBCazJIMF8tZWFmeEhXQzI3Zkpvd0R1X1dPUi1qVW91cU9RdElZbVF3RHNPUFJCcGc?oc=5",
     "sourceName": "Google News",
     "tags": [
       "商业航天"
@@ -2040,14 +1318,14 @@
     "likes": 60
   },
   {
-    "id": 95,
-    "timestamp": "23:37",
+    "id": 99,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "Planned Falcon 9 launch at Vandenberg Space Force Base aborted Wednesday - KSBY News",
-    "content": "Planned Falcon 9 launch at Vandenberg Space Force Base aborted Wednesday  KSBY News",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZGx4NXpwcTZPd3VoVVhHM2Nnd3VnWlhWWnFwNjJjS0lnWUEzTS1zXzZYQ2RpMmVkQUpmd0pFSGQyU3REeVVtRnhvYzJlMzNQbW1Mb0t0dWhFTVNveV9ELTM4TEJhTklzTnB2NlM5Y1hoZG5NT1pNUXZ3WXZVX1VERk42UE9JSkh6SGVwSy1EM1YybDBGNE8xdjlHRnJ0UWQ1SmF5Y1B0MF9zdU5GblFiTEhkdjNiek0?oc=5",
+    "title": "SpaceX Starship launches from Texas, catches booster before first Florida liftoff - Florida Today",
+    "content": "SpaceX Starship launches from Texas, catches booster before first Florida liftoff  Florida Today",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOExPbWFmVkJNZEpOWUFyV0wxYzJqbjN1blhaOEZBdzhkS2tSOTJrMTl1cHFhX0VYSXBXWFFNdHVfeW1vOWNTYmJHQ3VZaWNxN2x4UVRzVVhiZ1FDZXlzempua3RmZ3JPTDNuVjMwb1VDSm02bm9NbFlNYzRoMlZ4dU9rdndoaThIY0QxSjZiakVlbVNuYzFaVFRySVpSUXU5VVZpNmF3X3VkWktKRTVOa0VieEJnQzZNdzBHMTFqSjhxQlZqUlp5cVRkOHFrTmtXTlFYUWxlWkdWSUIyNVdIa0ppSzVDbGRRbjVMb2VXREtXRG95YUE?oc=5",
     "sourceName": "Google News",
     "tags": [
       "商业航天"
@@ -2055,14 +1333,14 @@
     "likes": 60
   },
   {
-    "id": 92,
-    "timestamp": "23:37",
+    "id": 98,
+    "timestamp": "07:56",
     "date": "2026-12-22",
     "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket - Ars Technica",
-    "content": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket  Ars Technica",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDZpZWgtbHQ0clVMTmptMmVSR0Y1WW9sb3NvVkV0UVpXSERDbDZRaklmdWFORzJsYm1aWkRKbzZrMmdFN1NwSFhFdl9Rai1QQlB3NDhtU0V6WUQwYnNlWHJVWlBNOHhyVk1hQk5qQmJocUhhOF9IQTU4Zkdlbnp4U2NGU3VZN1dGclZlWUhETzhzM3hlLUgyYkJlTWw?oc=5",
+    "title": "SpaceX launch latest: Elon Musk's firm achieves world-first 'double-catch' as Starship returns to Earth - Sky News",
+    "content": "SpaceX launch latest: Elon Musk's firm achieves world-first 'double-catch' as Starship returns to Earth  Sky News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT1NHVmpUTWZqTGxzWWFSUHN3YzE4ZEdVM1RtRnp5RGNQVF9iR09uU1d1emFKcEU1VW9lcF9aQUJzS01KWXcwVHdtSVVnSFdTSXZOR2tKU1JwV21FeUhoejBidHJFcGJRTndLUzBQb3pzV1p2UTYzSEJMYWZzU3FHQXhGYnZOaGtWb3cwRmxQdVdzSlhCMjhxR084Q2hmSlFZcHhNOVFXT2FXeEhlM215eXRyLVdtTlRrYzBpSGZELW4tUTZzMUNiRW5XVFBYZw?oc=5",
     "sourceName": "Google News",
     "tags": [
       "商业航天"
@@ -2070,23 +1348,23 @@
     "likes": 60
   },
   {
-    "id": 81,
-    "timestamp": "23:37",
+    "id": 91,
+    "timestamp": "07:56",
     "date": "2026-12-22",
-    "author": "\"AI robot\" - Google News",
+    "author": "\"space launch rocket\" - Google News",
     "authorAvatar": "",
-    "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale - Figure",
-    "content": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale  Figure",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWp5aDJNdHQ3cmdna2tpelR5V2luY0hUUFVLTlp5NlV1emdIQ3A3cHRqZ2xpNnN5cTZsQ24tU1VFa0xlY2hyaDRfUWFILWg0Yi0xbFB5X1JpbUZMOXo5c0FCOVNxV2hac2hQYmdTU1RFb1lTWE04eWJsdVF5T202RWRhcW01YXIxQVQtT3h4U2V2S2V6OFI0dVh2ckc?oc=5",
+    "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success - Space",
+    "content": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success  Space",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekE0aUxwV3lRaVpHOUhXWXBGUDJNVHJ4NVREYmhlSmkzQ2p6UzBKb1oxNElVcnJsTnZVOHdpaTFnX2RBZVg5Q1dGV0laZUZ6Z3RTMWx0OEl3WmpMTHZTaHdhcXUtM2dINzNQdjJsZ09hREc2NkNLM2pKRkdqWUo3SDllUzBGNjBKa1ptZ3VHV1l5UkRNb0VFMk5nOTBYRXFOWWljVkswelJVaGFURWp6UDg3LUxSS3BKR05yb0s3ekZGTHZX?oc=5",
     "sourceName": "Google News",
     "tags": [
-      "模型"
+      "商业航天"
     ],
     "likes": 60
   },
   {
-    "id": 168,
-    "timestamp": "23:37",
+    "id": 118,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "Edd Gent",
     "authorAvatar": "",
@@ -2100,8 +1378,8 @@
     "likes": 80
   },
   {
-    "id": 167,
-    "timestamp": "23:37",
+    "id": 117,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "Matthew S. Smith",
     "authorAvatar": "",
@@ -2115,8 +1393,8 @@
     "likes": 80
   },
   {
-    "id": 166,
-    "timestamp": "23:37",
+    "id": 116,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "Abir Chermiti",
     "authorAvatar": "",
@@ -2131,8 +1409,8 @@
     "likes": 80
   },
   {
-    "id": 189,
-    "timestamp": "23:37",
+    "id": 139,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "Molly Taft",
     "authorAvatar": "",
@@ -2146,8 +1424,8 @@
     "likes": 70
   },
   {
-    "id": 188,
-    "timestamp": "23:37",
+    "id": 138,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "Caroline Haskins",
     "authorAvatar": "",
@@ -2161,8 +1439,8 @@
     "likes": 70
   },
   {
-    "id": 187,
-    "timestamp": "23:37",
+    "id": 137,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "John Semley",
     "authorAvatar": "",
@@ -2176,8 +1454,8 @@
     "likes": 70
   },
   {
-    "id": 186,
-    "timestamp": "23:37",
+    "id": 136,
+    "timestamp": "07:56",
     "date": "2026-12-21",
     "author": "Paresh Dave",
     "authorAvatar": "",
@@ -2191,8 +1469,8 @@
     "likes": 70
   },
   {
-    "id": 169,
-    "timestamp": "23:37",
+    "id": 119,
+    "timestamp": "07:56",
     "date": "2026-12-19",
     "author": "Lucas Laursen",
     "authorAvatar": "",
@@ -2207,8 +1485,8 @@
     "likes": 80
   },
   {
-    "id": 170,
-    "timestamp": "23:37",
+    "id": 120,
+    "timestamp": "07:56",
     "date": "2026-12-18",
     "author": "Joanna Goodrich",
     "authorAvatar": "",
@@ -2222,38 +1500,8 @@
     "likes": 80
   },
   {
-    "id": 97,
-    "timestamp": "23:37",
-    "date": "2026-12-15",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "The satellite launch market is broken—how might we fix it? - Ars Technica",
-    "content": "The satellite launch market is broken—how might we fix it?  Ars Technica",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWYzSmowM0toSDhhY0RYcUIxWE1SUTdiQk5TRkU2MWZVSVY5Uld6amtjVDZ4MmpySkdabF9aOHBjUndXZFlKS0MzTUR4NVpSeXFYWk5iNklCYnR3dm5vQ3hOanBtNVQzUmt5N2FsbEhNMTNFcnhvN0RLUUYxTnlXUGhhZkRpLVlXMFlURDBHV2FzbDFBdkE1cFVBelBkd1RGdndMVWdrVDI?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 100,
-    "timestamp": "23:37",
-    "date": "2026-12-13",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets - Spaceflight Now",
-    "content": "SpaceX launches satellites for the Space Force to aid tracking airborne targets  Spaceflight Now",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
     "id": 61,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-11",
     "author": "theorchid",
     "authorAvatar": "",
@@ -2268,7 +1516,7 @@
   },
   {
     "id": 35,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-11",
     "author": "sfkgtbor",
     "authorAvatar": "",
@@ -2283,7 +1531,7 @@
   },
   {
     "id": 68,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-12-06",
     "author": "supermatt",
     "authorAvatar": "",
@@ -2297,38 +1545,8 @@
     "likes": 200
   },
   {
-    "id": 99,
-    "timestamp": "23:37",
-    "date": "2026-11-28",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network - Spaceflight Now",
-    "content": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network  Spaceflight Now",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdkRRY0w4aXdNS1BpSm9xc2xpOHMtcVpsd3Y2Ny1kSVlxN1dIRTRQQTVrLWZ0bjFPN3FvdFVld016NnN2T3Nud0lSTnhTT3gxNEYxQ0d1bUJSSnFFRERTZ04wSFktWXh0UGJxQXY1ZkdKdkVIU1B0djB6MWs3OHppdy1rd1k0NGVZakloWnlZV1FpSnFoX0llbG5jTHBhVlA4SHhpOTVtbGZTNUlNc1JoaXNJTTk?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
-    "id": 98,
-    "timestamp": "23:37",
-    "date": "2026-11-24",
-    "author": "\"space launch rocket\" - Google News",
-    "authorAvatar": "",
-    "title": "Watch live today: Amazon launching 1st batch of internet satellites since Vulcan Centaur failure - Space",
-    "content": "Watch live today: Amazon launching 1st batch of internet satellites since Vulcan Centaur failure  Space",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1NhTElEekZkMHVsR3NNYVlrZWVvTUgyQkNsYUVBdlg1dWlMdW5PamFBcXFzdnlETEp5RVljbzZ4UEp4OFppeUcyMF81eVdzcFdmbDR5eWR3N3pvTlJCVFEydUdhVFhZeXQ1NTA5dElPclh6MzFBZmRtaWp2SHZYUTRTa3F1NWxYYUtCNklhN1p6TkdGU1Nib2E4LWhHdHl0aEV2b3RJbDF2X0s0T1NaRVh5dFIzbzhF?oc=5",
-    "sourceName": "Google News",
-    "tags": [
-      "商业航天"
-    ],
-    "likes": 60
-  },
-  {
     "id": 53,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-11-14",
     "author": "ls612",
     "authorAvatar": "",
@@ -2343,7 +1561,7 @@
   },
   {
     "id": 44,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-11-03",
     "author": "nharada",
     "authorAvatar": "",
@@ -2358,7 +1576,7 @@
   },
   {
     "id": 36,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-09-22",
     "author": "OfficialTurkey",
     "authorAvatar": "",
@@ -2373,7 +1591,7 @@
   },
   {
     "id": 48,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-09-11",
     "author": "nickabe",
     "authorAvatar": "",
@@ -2388,7 +1606,7 @@
   },
   {
     "id": 33,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-09-03",
     "author": "kibae",
     "authorAvatar": "",
@@ -2403,7 +1621,7 @@
   },
   {
     "id": 65,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-08-03",
     "author": "MaxMussio",
     "authorAvatar": "",
@@ -2418,7 +1636,7 @@
   },
   {
     "id": 39,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-07-09",
     "author": "logickkk1",
     "authorAvatar": "",
@@ -2433,7 +1651,7 @@
   },
   {
     "id": 58,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-06-16",
     "author": "itsmarcelg",
     "authorAvatar": "",
@@ -2448,7 +1666,7 @@
   },
   {
     "id": 69,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-06-07",
     "author": "poisonfountain",
     "authorAvatar": "",
@@ -2463,7 +1681,7 @@
   },
   {
     "id": 55,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-06-06",
     "author": "maltalex",
     "authorAvatar": "",
@@ -2479,7 +1697,7 @@
   },
   {
     "id": 60,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-06-04",
     "author": "tristanj",
     "authorAvatar": "",
@@ -2494,7 +1712,7 @@
   },
   {
     "id": 12,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-06-03",
     "author": "lordleft",
     "authorAvatar": "",
@@ -2509,7 +1727,7 @@
   },
   {
     "id": 9,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-05-27",
     "author": "theorchid",
     "authorAvatar": "",
@@ -2524,7 +1742,7 @@
   },
   {
     "id": 7,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-05-15",
     "author": "reasonableklout",
     "authorAvatar": "",
@@ -2539,7 +1757,7 @@
   },
   {
     "id": 37,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-04-23",
     "author": "rd",
     "authorAvatar": "",
@@ -2554,7 +1772,7 @@
   },
   {
     "id": 1,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-03-11",
     "author": "usefulposter",
     "authorAvatar": "",
@@ -2569,7 +1787,7 @@
   },
   {
     "id": 8,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-02-24",
     "author": "Qem",
     "authorAvatar": "",
@@ -2584,7 +1802,7 @@
   },
   {
     "id": 5,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-02-12",
     "author": "scottshambaugh",
     "authorAvatar": "",
@@ -2599,7 +1817,7 @@
   },
   {
     "id": 40,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2026-02-05",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -2614,7 +1832,7 @@
   },
   {
     "id": 67,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-10-09",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -2629,7 +1847,7 @@
   },
   {
     "id": 34,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-08-07",
     "author": "rd",
     "authorAvatar": "",
@@ -2644,7 +1862,7 @@
   },
   {
     "id": 41,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-07-23",
     "author": "hakonjdjohnsen",
     "authorAvatar": "",
@@ -2659,7 +1877,7 @@
   },
   {
     "id": 62,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-07-15",
     "author": "SwoopsFromAbove",
     "authorAvatar": "",
@@ -2674,7 +1892,7 @@
   },
   {
     "id": 4,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-06-02",
     "author": "tabletcorry",
     "authorAvatar": "",
@@ -2689,7 +1907,7 @@
   },
   {
     "id": 70,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-05-06",
     "author": "felixrieseberg",
     "authorAvatar": "",
@@ -2704,7 +1922,7 @@
   },
   {
     "id": 43,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-03-12",
     "author": "meetpateltech",
     "authorAvatar": "",
@@ -2720,7 +1938,7 @@
   },
   {
     "id": 66,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2025-01-25",
     "author": "gradus_ad",
     "authorAvatar": "",
@@ -2735,7 +1953,7 @@
   },
   {
     "id": 63,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-09-12",
     "author": "fofoz",
     "authorAvatar": "",
@@ -2750,7 +1968,7 @@
   },
   {
     "id": 10,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-08-29",
     "author": "iancarroll",
     "authorAvatar": "",
@@ -2765,7 +1983,7 @@
   },
   {
     "id": 14,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-08-20",
     "author": "bx376",
     "authorAvatar": "",
@@ -2780,7 +1998,7 @@
   },
   {
     "id": 49,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-08-03",
     "author": "pedrodelfino",
     "authorAvatar": "",
@@ -2795,7 +2013,7 @@
   },
   {
     "id": 3,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-07-23",
     "author": "atgctg",
     "authorAvatar": "",
@@ -2810,7 +2028,7 @@
   },
   {
     "id": 32,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-05-13",
     "author": "Lealen",
     "authorAvatar": "",
@@ -2825,7 +2043,7 @@
   },
   {
     "id": 2,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2024-02-27",
     "author": "todsacerdoti",
     "authorAvatar": "",
@@ -2840,7 +2058,7 @@
   },
   {
     "id": 6,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2023-12-06",
     "author": "dmotz",
     "authorAvatar": "",
@@ -2855,7 +2073,7 @@
   },
   {
     "id": 64,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2023-12-03",
     "author": "plibither8",
     "authorAvatar": "",
@@ -2870,7 +2088,7 @@
   },
   {
     "id": 31,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2023-03-14",
     "author": "e0m",
     "authorAvatar": "",
@@ -2885,7 +2103,7 @@
   },
   {
     "id": 38,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2023-02-09",
     "author": "squidhunter",
     "authorAvatar": "",
@@ -2900,7 +2118,7 @@
   },
   {
     "id": 46,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2022-11-16",
     "author": "zikohh",
     "authorAvatar": "",
@@ -2915,7 +2133,7 @@
   },
   {
     "id": 23,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2022-10-15",
     "author": "abrax3141",
     "authorAvatar": "",
@@ -2930,7 +2148,7 @@
   },
   {
     "id": 24,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2022-05-07",
     "author": "carlycue",
     "authorAvatar": "",
@@ -2945,7 +2163,7 @@
   },
   {
     "id": 29,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2021-09-22",
     "author": "7d7n",
     "authorAvatar": "",
@@ -2960,7 +2178,7 @@
   },
   {
     "id": 18,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2021-09-02",
     "author": "cratermoon",
     "authorAvatar": "",
@@ -2975,7 +2193,7 @@
   },
   {
     "id": 52,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2020-05-30",
     "author": "tosh",
     "authorAvatar": "",
@@ -2990,7 +2208,7 @@
   },
   {
     "id": 13,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2020-01-04",
     "author": "ckcheng",
     "authorAvatar": "",
@@ -3005,7 +2223,7 @@
   },
   {
     "id": 11,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2019-11-13",
     "author": "jbredeche",
     "authorAvatar": "",
@@ -3020,7 +2238,7 @@
   },
   {
     "id": 30,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2019-10-10",
     "author": "hughzhang",
     "authorAvatar": "",
@@ -3035,7 +2253,7 @@
   },
   {
     "id": 27,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2019-07-30",
     "author": "oldgun",
     "authorAvatar": "",
@@ -3050,7 +2268,7 @@
   },
   {
     "id": 47,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2019-07-01",
     "author": "dankohn1",
     "authorAvatar": "",
@@ -3065,7 +2283,7 @@
   },
   {
     "id": 42,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2019-02-13",
     "author": "grzm",
     "authorAvatar": "",
@@ -3080,7 +2298,7 @@
   },
   {
     "id": 15,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2018-10-15",
     "author": "superfx",
     "authorAvatar": "",
@@ -3095,7 +2313,7 @@
   },
   {
     "id": 17,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2018-05-10",
     "author": "e15ctr0n",
     "authorAvatar": "",
@@ -3111,7 +2329,7 @@
   },
   {
     "id": 56,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2018-03-23",
     "author": "middle1",
     "authorAvatar": "",
@@ -3126,7 +2344,7 @@
   },
   {
     "id": 21,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2018-03-01",
     "author": "matant",
     "authorAvatar": "",
@@ -3141,7 +2359,7 @@
   },
   {
     "id": 51,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2018-02-06",
     "author": "mpweiher",
     "authorAvatar": "",
@@ -3156,7 +2374,7 @@
   },
   {
     "id": 22,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2017-12-14",
     "author": "flor1s",
     "authorAvatar": "",
@@ -3171,7 +2389,7 @@
   },
   {
     "id": 20,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2017-09-02",
     "author": "nshr",
     "authorAvatar": "",
@@ -3186,7 +2404,7 @@
   },
   {
     "id": 26,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2017-03-20",
     "author": "jasikpark",
     "authorAvatar": "",
@@ -3201,7 +2419,7 @@
   },
   {
     "id": 54,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2017-02-27",
     "author": "runesoerensen",
     "authorAvatar": "",
@@ -3216,7 +2434,7 @@
   },
   {
     "id": 59,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2016-11-17",
     "author": "phenylene",
     "authorAvatar": "",
@@ -3231,7 +2449,7 @@
   },
   {
     "id": 25,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2016-10-15",
     "author": "georgehdd",
     "authorAvatar": "",
@@ -3246,7 +2464,7 @@
   },
   {
     "id": 16,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2016-10-08",
     "author": "BucketSort",
     "authorAvatar": "",
@@ -3261,7 +2479,7 @@
   },
   {
     "id": 28,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2016-05-18",
     "author": "hurrycane",
     "authorAvatar": "",
@@ -3277,7 +2495,7 @@
   },
   {
     "id": 45,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2016-03-17",
     "author": "doener",
     "authorAvatar": "",
@@ -3292,7 +2510,7 @@
   },
   {
     "id": 57,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2015-12-22",
     "author": "clessg",
     "authorAvatar": "",
@@ -3307,7 +2525,7 @@
   },
   {
     "id": 19,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2015-04-16",
     "author": "seanlevan",
     "authorAvatar": "",
@@ -3322,7 +2540,7 @@
   },
   {
     "id": 50,
-    "timestamp": "23:37",
+    "timestamp": "07:56",
     "date": "2014-12-03",
     "author": "r721",
     "authorAvatar": "",
